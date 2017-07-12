@@ -1,0 +1,1 @@
+In die Ämterlaufbahn einzusteigen macht neben der vielfältigen Berufswelt den Kern des Spiels aus. Neben dem jährlichen Amtseinkommen bieten Ämter noch zusätzlich individuelle Vorteile, die mit der Höhe des Amtes zahlreicher und stärker werden.
