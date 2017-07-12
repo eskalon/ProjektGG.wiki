@@ -1,12 +1,15 @@
-Willkommen auf der Homepage der ProjektGG Wiki!
+**Willkommen im ProjektGG-Wiki!**
 
 
-### Was ist ProjektGG ?
+### Was ist ProjektGG?
 
-ProjektGG zielt darauf ab das 2002 erschienene "Die Gilde" (oder auch "Europa 1400") mitsamt aller Erweiterungen aus der Gold-Edition und auch vielen sowie kleinen als auch großen Verbesserungen des Spiels komplett neu aufzusetzen um sowohl das Spielgeschehen im Allgemeinen lebendiger und flüssiger zu machen.
-Fokus wird hier auch sehr auf den Multiplayer-Modus gesetzt, der im Spiel aktuell eher durch sein Instabilität glänzt und leider ausschließlich über ein lokales Lan-Netzwerk funktioniert.
+ProjektGG zielt darauf ab, das 2002 erschienene _[Die Gilde](https://de.wikipedia.org/wiki/Die_Gilde)_ (oder auch _Europa 1400_) mitsamt aller Erweiterungen aus der Gold-Edition nachzubauen sowie mit vielen kleinen und größeren Verbesserungen zu versehen. Dadurch soll das Spielgeschehen, insbesondere im Multiplayer, für den Spieler angenehmer und bugfreier gestaltet werden.
+Der Fokus liegt hier ganz klar auf dem Multiplayer-Modus des Spiels, der im "Vorgänger" leider von Instabilität gezeichnet ist und ausschließlich über ein lokales LAN-Netzwerk funktioniert.
 
-### Warum diese Wiki ?
+### Warum dieses Wiki?
 
-Diese Wiki wird nach und nach mit Einträgen gefüllt, die sich auf das Original-Spiel beziehen und die als Gedächtnisstütze und Nachschlagewerk zum Neuaufbau des Spiels dienen soll. Vermehrt werden auch Einträge entstehen die bereits einen von uns neu eingeführten Teilbereich, oder einen schon bestehenden, jedoch völlig überarbeiteten Bereich des Spiels darstellen. Deswegen raten wir davon ab diese Wiki als Nachschlagewerk für das originale Gilde zu nehmen, da vieles was hier gefunden werden kann nicht in Gilde existiert oder vom Original abweicht.
+Dieses Wiki soll einen Überblick über die geplanten Features von ProjektGG liefern und dadurch quasi als "Bauplan" der Entwicklung dienen. Es wird nach und nach mit Einträgen gefüllt werden, die einerseits als Gedächtnisstütze und Nachschlagewerk zum Neuaufbau des Spiels dienen sowie andererseits eine Dokumentation der bisherigen Entwicklung darstellen. Teile des Wikis spiegeln dabei Inhalte des Orginialspiels wieder, andere Seiten bestehen ausschließlich aus ProjektGG-eigenen Verbesserungen. Das Ziel des Wikis ist es, der Entwicklung von ProjektGG einen klaren Fokus zu setzen sowie einen Überblick über den aktuellen und den geplanten Stand des Spiels zu bieten.
 
+### Die Umsetzung
+
+ProjectGG verwendet als Grundlage das Java-Framework [libGDX](https://libgdx.badlogicgames.com/) in Verbindung mit dem Entity-Component-System [artemis-odb](https://github.com/junkdog/artemis-odb). Mehr zur Technik dahinter ist [hier](https://github.com/Meidimax99/ProjektGG/wiki/Technik-dahinter) zu finden.
