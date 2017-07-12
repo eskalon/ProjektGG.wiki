@@ -1,6 +1,6 @@
 Eine kurze Übersicht über die Berufe.
 
-### Einstiegsberufe:
+### Einstiegsberufe
 * Schmied 
 * Steinmetz
 * Tischler
@@ -12,7 +12,7 @@ Eine kurze Übersicht über die Berufe.
 * Gaukler
 * Lehrer
 * Schuster 
-### Weiterführende Berufe: 
+### Weiterführende Berufe
 * Wirt
 * Händler
 * Geldleiher
