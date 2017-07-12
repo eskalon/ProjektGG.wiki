@@ -10,10 +10,12 @@ Eine kurze Übersicht über die Berufe.
 * Dieb
 * Friedhofswärter
 * Gaukler
-
+* Lehrer
+* Schuster 
 ### Weiterführende Berufe: 
 * Wirt
 * Händler
 * Geldleiher
 * Gardist
 * Räuber
+* Baumeister
