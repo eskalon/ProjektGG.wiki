@@ -3,5 +3,5 @@ In die Ämterlaufbahn einzusteigen macht neben der vielfältigen Berufswelt den 
 ### Grundlegendes
 
 * Es gibt eine Ämterhierarchie, d.h. um ein bestimmtes Amt zu belegen, muss der Spieler bereits ein Amt der _Stufe_ darunter inne gehabt haben.
-* Es gibt drei _Ebenen_ von Ämtern: Normale Ämter, Gehobene Ämter, Landesebene. Zum Besetzen der normalen Ämter ist mindestens ein Bürger-Titel erforderlich, zum Besetzen der höheren Ebenen mindestens ein Patrizier-Titel.
+* Es gibt drei _Ebenen_ von Ämtern, zu deren Besetzung jeweils ein gewisser Mindest-Rang nötig ist: Normale Ämter (Bürger), Gehobene Ämter (Patrizier), Landesebene (Edelmann).
 
