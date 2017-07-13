@@ -1,3 +1,6 @@
 Eine to-Do Liste
 
-* to-do Liste füllen
+* Icons erstellen
+* Hintergrundbilder erstellen
+* Menülayouts planen
+* Stadtplan erstellen
