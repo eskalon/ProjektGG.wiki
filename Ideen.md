@@ -1,1 +1,1 @@
-Hier finden sich all die Ideen, die, ohne sie in Gedanken groß weiter auszuführen, für einen späteren Zeitpunkt der Entwicklung aufgehoben werden und in Erinnerung gehalten werden sollen.
+Hier finden sich all die Ideen, die, ohne sie in Gedanken groß weiter auszuführen, für einen späteren Zeitpunkt der Entwicklung aufgehoben und in Erinnerung gehalten werden sollen.
