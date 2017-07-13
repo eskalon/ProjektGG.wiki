@@ -4,3 +4,4 @@ Eine to-Do Liste
 * Hintergrundbilder erstellen
 * Menülayouts planen
 * Stadtplan erstellen
+* Restliche Items für Gaukler, Prediger
