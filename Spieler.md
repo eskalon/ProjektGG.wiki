@@ -1,18 +1,18 @@
 Eine Übersicht über den Spieler und seine Attribute.
 
-* Auswählbare Eigenschaften
+* **Auswählbare Eigenschaften**
    * Vor- und Nachname
    * Geschlecht
    * Wappen
    
-* Charakter-Eigenschaften
+* **Charakter-Eigenschaften**
    * Attraktivität (Beliebtheit)
    * Feilschen (Handel)
    * Redekunst (Gericht & Ämter)
    * Kampf (Zweikämpfe, etc.)
    * Zwielicht (Straftaten)
 
-* Sonstige Eigenschaften
+* **Sonstige Eigenschaften**
    * [[Amt|Amtsübersicht]]
    * Geld
    * [[Höchste innegehabte Amtsstufe|Amtsübersicht]]
