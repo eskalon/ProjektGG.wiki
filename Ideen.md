@@ -4,3 +4,4 @@ Hier finden sich all die Ideen, die, ohne sie in Gedanken groß weiter auszufüh
 * Beruf des Fischers ?
 * Seeweg als möglicher Handelsweg -> Alternative zu Karren
 * Verbesserungsmöglichkeiten des Karrens
+gub
