@@ -9,3 +9,4 @@
    * [[Ideen]]
    * [[Items]]
    * [[Marktplatz]]
+   * [[Spieler]]
