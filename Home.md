@@ -3,8 +3,7 @@
 
 ### Was ist ProjektGG?
 
-ProjektGG zielt darauf ab, das 2002 erschienene _[Die Gilde](https://de.wikipedia.org/wiki/Die_Gilde)_ (oder auch _Europa 1400_) mitsamt aller Erweiterungen aus der Gold-Edition nachzubauen sowie mit vielen kleinen und größeren Verbesserungen zu versehen. Dadurch soll das Spielgeschehen, insbesondere im Multiplayer, für den Spieler angenehmer und bugfreier gestaltet werden.
-Der Fokus liegt hier ganz klar auf dem Multiplayer-Modus des Spiels, der im "Vorgänger" leider von Instabilität gezeichnet ist und ausschließlich über ein lokales LAN-Netzwerk funktioniert.
+Mit ProjektGG versucht unser Team, einen geistigen Nachfolger von _[Die Gilde](https://de.wikipedia.org/wiki/Die_Gilde)_ (auch bekannt als _Europa 1400_) zu entwickeln. Dazu wollen wir das ursprüngliche Spielprinzip mit zahlreichen kleinen und größeren Verbesserungen versehen, ohne dabei das eigentliche "Spielgefühl" zu beeinträchtigen. Der Fokus liegt hier ganz klar auf dem Multiplayer-Modus des Spiels, der für den Spieler angenehmer zu benutzen und bugfreier gestaltet werden soll.
 
 ### Warum dieses Wiki?
 
