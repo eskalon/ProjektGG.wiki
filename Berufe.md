@@ -5,19 +5,20 @@ Diese Berufe sind direkt beim Start des Spiels für den Nutzer auswählbar.
 * Schmied 
 * Steinmetz
 * Tischler
-* Parfüm
+* Parfümist
 * Alchimist
-* Prediger
+* Prediger/Mönch
 * Dieb
-* Friedhofswärter
 * Gaukler
 * Lehrer
 * Schuster 
+* Fischer
+
 ### Weiterführende Berufe
 Diese Berufe können erst als zweite Profession, also nach (Fast-)Vollendung des ersten Berufs, ausgewählt werden.
 * Wirt
 * Händler
 * Geldleiher
 * Gardist
-* Räuber
+* Wegelagerer
 * Baumeister
