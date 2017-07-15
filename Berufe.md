@@ -13,7 +13,6 @@ Diese Berufe sind direkt beim Start des Spiels für den Nutzer auswählbar.
 * Gaukler
 * Lehrer
 * Fischer
-* Arzt
 
 ### Weiterführende Berufe
 Diese Berufe können erst als zweite Profession, also nach (Fast-)Vollendung des ersten Berufs, ausgewählt werden.
