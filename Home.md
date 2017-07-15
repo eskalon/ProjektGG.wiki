@@ -1,5 +1,4 @@
-**Willkommen im ProjektGG-Wiki!**
-
+![Projekt GG Header](https://www.dropbox.com/s/a8rbml1ss9jnsga/project_gg_banner.png?raw=1)
 
 ### Was ist ProjektGG?
 
