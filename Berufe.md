@@ -7,20 +7,19 @@ Diese Berufe sind direkt beim Start des Spiels für den Nutzer auswählbar.
 * Steinmetz
 * Tischler
 * Parfümist
-* Alchimist
-* Prediger/Mönch
+* Quacksalber (zwei Ausrichtungen: 'Magische' Tränke + Arzt)
+* Priester/Mönch
 * Dieb
 * Gaukler
 * Lehrer
-* Schuster 
 * Fischer
 * Arzt
 
 ### Weiterführende Berufe
 Diese Berufe können erst als zweite Profession, also nach (Fast-)Vollendung des ersten Berufs, ausgewählt werden.
-* Wirt
+* Wirt (eines Gasthauses)
 * Händler
-* Geldleiher
-* Gardist
+* Geldleiher/Bankier
+* (Gardist)
 * Wegelagerer
 * Baumeister
