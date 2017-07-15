@@ -2,6 +2,7 @@ Der Marktplatz ist der wichtigste Platz in der Stadt, da auf ihm der öffentlich
 
 ### Grundlegendes
 * Die Preise fluktuieren abhängig von zahlreichen Faktoren wie Angebot, Nachfrage, Jahreszeit, Besteuerung und Spielereignissen.
+* Dadurch soll es möglich sein, als Spieler einen merklichen Einfluss auf den Markt zu nehmen, u.a. durch Steuergesetze und durch die eigene Produktion.
 * Unterschiedliche Waren werden an unterschiedlichen Ständen angeboten:
    * Holz und Eisen
    * Steinmetz
