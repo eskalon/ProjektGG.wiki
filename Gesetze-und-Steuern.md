@@ -27,3 +27,4 @@ Eine Übersicht über die im Spiel veränderbaren Gesetze (Game-Rules):
 * Staatsglauben
 * Ablass
 * Kirchenzehnt
+* außerkirchliche Musik
