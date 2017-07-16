@@ -2,6 +2,7 @@
 * **[[Home]]**
 * **Umsetzung**
    * [[Technik dahinter]]
+   * [[Netzwerkarchitektur]]
 * **Planung**
    * [[Amtsübersicht]]
    * [[Berufe]]
