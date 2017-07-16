@@ -14,3 +14,4 @@ Hier finden sich all die Ideen, die, ohne sie in Gedanken groß weiter auszufüh
 * Weitere Verbesserungsmöglichkeiten des Karrens
 * Weitere Dienstleistungsberufe wie Friseur/Magier/Arzt
 * "Rohstoffberufe" wie z.B. Holzfäller/Bauer (außerhalb der Stadt, dafür höherer Verdienst)
+* Charaktereigenschaften mit den AP-Verbesserungen zusammenlegen (dann hätte jeder einen Startwert, den er auch noch verbessern kann)
