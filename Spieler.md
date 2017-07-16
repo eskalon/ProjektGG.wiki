@@ -11,6 +11,7 @@ Eine Übersicht über den Spieler und seine Attribute.
 * Redekunst (Gericht & Ämter)
 * Kampf (Zweikämpfe, etc.)
 * Zwielicht (Straftaten)
+* Handwerksfähigkeiten (Produktivität)
 
 **Sonstige Eigenschaften:**
 * [[Amt|Amtsübersicht]]
