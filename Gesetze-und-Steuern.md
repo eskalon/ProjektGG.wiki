@@ -24,3 +24,6 @@ Eine Übersicht über die im Spiel veränderbaren Gesetze (Game-Rules):
 * Bücher
 * Hexerei
 * Verwendung von Tränken (minder schwere Form der Hexerei)
+* Staatsglauben
+* Ablass
+* Kirchenzehnt
