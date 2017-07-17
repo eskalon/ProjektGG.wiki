@@ -1,4 +1,4 @@
-Eine kurze Übersicht über die verfügbaren Berufe.
+Eine kurze Übersicht über die verfügbaren Professionen.
 Das Hauptaugenmerk liegt darauf, die langen Rohstoffketten innerhalb eines Betriebs aufzulösen und in andere Betriebe zu verlagern. D.h. der Bankier braucht Bretter, die der Tischler herstellt. Außerdem soll die Anzahl der Dienstleistungsbetriebe ausgeweitet werden. Diese Berufe zeichnen sich dann nicht nur die produzierten Güter sondern die verfügbaren Aktionen aus.
 
 ### Einstiegsberufe
