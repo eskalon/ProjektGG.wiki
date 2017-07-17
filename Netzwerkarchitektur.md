@@ -2,7 +2,9 @@ ProjektGG verwendet eine Lockstep-Architektur, wie sie meist in Real-Time-Strate
 
 Um einem zu großen Gefühl der Unresponsiveness entgegenzuwirken und auch Spieler mit höherer Latenz zu unterstützen, werden Aktionen immer erst zwei Turns in der Zukunft ausgeführt. D.h. das Spiel hat über einen Turn Zeit, seine Aktionen an den Server zu senden und die Aktionen aller Spieler (inklusive des eigenen) zurückgesendet zu bekommen. Das Spiel rendert so gerade Turn 100, sendet seine Aktion aber so ab, dass sie erst in Turn 102 ausgeführt wird.
 
+![](http://www.gamasutra.com/features/20010322/terrano_01.jpg)
+
 
 ### Weiterführende Links:
 
-* [Die Inspiration für unseren Ansatz](http://www.gamasutra.com/view/feature/131503/1500_archers_on_a_288_network_.php)
+* [Die Inspiration für unseren Ansatz und die Quelle des Bildes](http://www.gamasutra.com/view/feature/131503/1500_archers_on_a_288_network_.php)
