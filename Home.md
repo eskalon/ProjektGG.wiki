@@ -2,7 +2,7 @@
 
 ### Was ist ProjektGG?
 
-ProjektGG ist eine mittelalterliche Wirtschafts- und Politiksimulation und stellt sich damit in eine Reihe von Spiele-Klassikern wie _[Die Gilde](https://de.wikipedia.org/wiki/Die_Gilde)_. Der Spieler lebt im [Bamberg](https://de.wikipedia.org/wiki/Bamberg) des Spätmittelalter und versucht politische und wirtschaftliche Bedeutung in seiner Stadt zu gewinnen. Der Fokus liegt hier ganz klar auf dem Multiplayer-Modus des Spiels, in dem verschiedene Spieler miteinander bzw. gegeneinander aktiv werden können.
+ProjektGG ist eine mittelalterliche Wirtschafts- und Politiksimulation und reiht sich damit ein hinter Spielen wie _[Die Gilde](https://de.wikipedia.org/wiki/Die_Gilde)_ und _[Patrizier](https://de.wikipedia.org/wiki/Patrizier_(Computerspiel))_. Der Spieler lebt im [Bamberg](https://de.wikipedia.org/wiki/Bamberg) des Spätmittelalter und versucht politische und wirtschaftliche Bedeutung in seiner Stadt zu gewinnen. Der Fokus liegt hier ganz klar auf dem Multiplayer-Modus des Spiels, in dem verschiedene Spieler miteinander bzw. gegeneinander aktiv werden können.
 
 ### Warum dieses Wiki?
 
