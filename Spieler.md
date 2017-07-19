@@ -16,7 +16,7 @@ Eine Übersicht über den Spieler und seine Attribute.
 **Sonstige Eigenschaften:**
 * [[Amt|Amtsübersicht]]
 * Geld
-* Sozialer Status (Bürgerrecht, Patrizier, Freiherr)
+* Sozialer Status (Bürger, Patrizier, Ritter (niederer Adel), Freiherr)
 * [[Höchste innegehabte Amtsstufe|Amtsübersicht]]
 * [[Erworbene Professionen|Professionen]]
 * Beliebtheit bei anderen Personen (Modifizierbar durch Bestechung, Geschenke, etc.)
