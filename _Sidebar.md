@@ -10,4 +10,6 @@
    * [[Items]]
    * [[Marktplatz]]
    * [[Professionen]]
+   * [[Rathaus]]
    * [[Spieler]]
+   * [[Stadt]]
