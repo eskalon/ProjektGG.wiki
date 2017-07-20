@@ -3,7 +3,7 @@ In die Ämterlaufbahn einzusteigen macht neben der vielfältigen Berufswelt den 
 ### Grundlegendes
 
 * Es gibt eine Ämterhierarchie, d.h. um ein bestimmtes Amt zu belegen, muss der Spieler bereits ein Amt der _Stufe_ darunter inne gehabt haben.
-* Es gibt drei _Ebenen_ von Ämtern, zu deren Besetzung jeweils ein gewisser Mindest-Rang nötig ist: Normale Ämter (Bürger), Gehobene Ämter (Patrizier), Landesebene (Edelmann).
+* Es gibt drei _Ebenen_ von Ämtern, zu deren Besetzung jeweils ein gewisser Mindest-Rang nötig ist: Normale Ämter (Bürger), Gehobene Ämter (Patrizier), Landesebene (Ritter).
 * Ämter der gehobenen Laufbahn verbrauchen 1 AP pro Runde, Ämter auf Landesebene 2 AP.
 * Es gibt 6 Kammern/Kabinette. Das höchste Amt in einer Kammer (grün umrandet) wird immer per Kabinettsabstimmung gewählt, d.h. alle Mitglieder der Kammer stimmen über die Kandidaten ab.
 * Alle anderen Ämter in der Kammer werden (bis auf die drei Stadträte) vom darüber gelegenen Amtsträger bestimmt. Gibt es zwei oder mehr Amtsträger über einem Amt, so entscheiden diese zusammen. Bei Stimmgleichheit entscheidet das Los.
