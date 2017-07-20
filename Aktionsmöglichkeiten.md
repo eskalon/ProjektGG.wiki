@@ -15,7 +15,7 @@ Jeder Spieler bekommt pro Runde eine bestimmte Anzahl an AP, mit denen er versch
 * Halten einer Rede auf dem Marktplatz: Verbessert die Beziehung zu den anderen Stadtbewohnern
 * Schmähgedichte ans Schwarze Brett heften
 
-**Diebesgilde/Verbrecherbande**
+**Diebesgilde/Verbrecherbande**\
 Verbrecherbanden können angeheuert werden, gewisse unlautere Aktionen auszuführen:
 * Verprügeln
 * Gift-Anschlag
