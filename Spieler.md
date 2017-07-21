@@ -7,11 +7,18 @@ Eine Übersicht über den Spieler und seine Attribute.
    
 **Charakter-Eigenschaften:**
 * Attraktivität (Beliebtheit)
+* Agilität (Bonus AP)
 * Feilschen (Handel)
-* Redekunst (Gericht & Ämter)
-* Kampf (Zweikämpfe, etc.)
-* Zwielicht (Straftaten)
 * Handwerksfähigkeiten (Produktivität)
+* Kampf (Zweikämpfe, etc.)
+* Redekunst (Gericht & Ämter)
+* Zwielicht (Straftaten)
+
+**Traits:**
+Schwer bzw. gar nicht änderbare Stat-Buffs.
+* Unbestechlich <-> Korrupt
+* Gläubig <-> Mistrauisch
+* Freundlich
 
 **Sonstige Eigenschaften:**
 * [[Amt|Amtsübersicht]]
