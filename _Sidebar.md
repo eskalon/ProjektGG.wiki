@@ -1,9 +1,8 @@
 # Inhaltsverzeichnis
 * **[[Home]]**
-* **Umsetzung**
-   * [[Technik dahinter]]
+* **[[Umsetzung|Technik dahinter]]**
    * [[Netzwerkarchitektur]]
-* **Planung**
+* **[[Planung|Feature-Überblick]]**
    * [[Aktionsmöglichkeiten]]
    * [[Amtsübersicht]]
    * [[Gesetze und Steuern]]
