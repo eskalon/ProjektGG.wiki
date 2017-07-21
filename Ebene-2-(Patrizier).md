@@ -9,7 +9,7 @@
 > Kämmerer, Richter
 
 * **Kämmerer:** Der Kämmerer wird vom Bürgermeister ernannt und nimmt dadurch eine hervorgehobene Stellung im Stadtrat ein. Ihm obliegt es, das Geld der Stadt zu verwalten (oder zu veruntreuen) sowie die Pachtgebühren der Stadt festzulegen. Außerdem kann er den Wucherzinssatz festlegen.\
-* **Richter:** Zusammen mit dem vorsitzenden Richter stimmen die Richter in Strafverfahren über das Schicksal der Angeklagten ab. Außerdem besitzen sie strafrechtliche Immunität.
+* **Richter:** Zusammen mit dem vorsitzenden Richter stimmen die Richter in Strafverfahren über das Schicksal der Angeklagten ab.
 
 ### Stufe VI
 > Bürgermeister, Vorsitzender Richter
