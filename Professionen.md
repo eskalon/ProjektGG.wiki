@@ -8,10 +8,10 @@ Diese Berufe sind direkt beim Start des Spiels für den Nutzer auswählbar.
 * Tischler
 * Parfümist
 * Quacksalber (zwei Ausrichtungen: 'Magische' Tränke + Arzt)
-* Priester/Mönch
+* Priester
 * Dieb
-* Gaukler
-* Lehrer
+* Gaukler/Scharlatan
+* Lehrer(/Schreiber)
 * Fischer
 
 ### Weiterführende Berufe
@@ -22,5 +22,4 @@ Diese Berufe können erst als zweite Profession, also nach (Fast-)Vollendung des
 * (Gardist)
 * Wegelagerer
 * Baumeister
-* Musiker (mal schauen, wie wir den gut einbauen, eventuell Geldzuwachs ähnlich wie bei den Theaterstücken vom Gaukler)
-* Prostituierte?
+* Musiker (eventuell Geldzuwachs ähnlich wie bei den Theaterstücken vom Gaukler)
