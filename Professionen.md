@@ -13,6 +13,7 @@ Diese Berufe sind direkt beim Start des Spiels für den Nutzer auswählbar.
 * Gaukler/Scharlatan
 * Lehrer(/Schreiber)
 * Fischer
+* Bauer (außerhalb der Stadt angesiedelt)
 
 ### Weiterführende Berufe
 Diese Berufe können erst als zweite Profession, also nach (Fast-)Vollendung des ersten Berufs, ausgewählt werden.
