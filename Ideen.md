@@ -5,8 +5,6 @@ Hier finden sich all die Ideen, die, ohne sie in Gedanken groß weiter auszufüh
    * Geschenke eher an die Eltern, da diese auch zwangsverheiraten können
    * verschiedene Stufen der Partnerwahl, wie z.B. Verlobung
    * "Nein"-sagen bei der Hochzeit, wenn man dem Partner zu wenig Aufmerksamkeit schenkt
-* Preis-Graphen an den Märkten
-* Besuch-Option (Spieler können sich besuchen; direkt als "Early-Game"-Aktion)
 * evtl. Freimaurer (Geheimgesellschaft; analog zu Stammtischen)
 * Kirchenebene als Parallele zu (weltlicher) Ämterlaufbahn:
    * Verschiedene Ämter/Persönlichkeiten der Kirche, die zwar nicht selbst erlangt aber beeinflusst werden können
@@ -15,7 +13,5 @@ Hier finden sich all die Ideen, die, ohne sie in Gedanken groß weiter auszufüh
 * Interaktionsmöglichkeiten für Flüsse hinzufügen (Fluss vergiften, etc.)
 * Seeweg als möglicher Handelsweg -> Alternative zu Karren
 * Weitere Verbesserungsmöglichkeiten des Karrens
-* Weitere Dienstleistungsberufe wie Friseur/Magier/Arzt
-* "Rohstoffberufe" wie z.B. Holzfäller/Bauer (außerhalb der Stadt, dafür höherer Verdienst)
 * Charaktereigenschaften als schwer veränderlich -> entscheidend für den Spielstil
 * Hygiene -> man muss sich regelmäßig darum kümmern, ansonsten sinkt Beliebtheit/Ehepartner anwerben wird schwerer
