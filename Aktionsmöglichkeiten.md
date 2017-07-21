@@ -2,12 +2,12 @@ Jeder Spieler bekommt pro Runde eine bestimmte Anzahl an AP, mit denen er versch
 
 **Aktionen im eigenen Haus**
 * Bespitzelung: Deckt [[Straftaten|Gesetze und Steuern]] des anderen Spielers auf
-* Verbesserung von eigenen Fähigkeiten
-* Bestechung
+* Verbesserung der eigenen [[Fähigkeiten|Spieler]]
+* Bestechung (Zeitlich begrenzter Beliebtheits-Buff)
 * Erpressung
 
 **Fremdes Haus**
-* Besuchen: Ein freundliches Gespräch unter Spielern, bei dem die eine oder andere Information den Besitzer wechseln kann
+* Besuchen: Ein freundliches Gespräch unter Spielern, bei dem die eine oder andere Information den Besitzer wechseln sowie eine Beziehung dauerhaft verbessert werden kann
 
 **Andere Orte**
 * Handel am [[Marktplatz]] sowie direkt in den Betrieben
