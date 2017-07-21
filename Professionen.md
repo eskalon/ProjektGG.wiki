@@ -23,3 +23,4 @@ Diese Berufe können erst als zweite Profession, also nach (Fast-)Vollendung des
 * Wegelagerer
 * Baumeister
 * Musiker (mal schauen, wie wir den gut einbauen, eventuell Geldzuwachs ähnlich wie bei den Theaterstücken vom Gaukler)
+* Prostituierte?
