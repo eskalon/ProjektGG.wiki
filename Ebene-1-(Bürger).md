@@ -13,6 +13,6 @@
 
 Die Ämter der dritten Stufe sind die höchsten in ihrem jeweiligen Kabinett und wählen die Mitglieder des Stadtrats. Sie sind außerdem die ersten Ämter, die spezifische Aktionen mit sich bringen.
 
-* **Ratsassistent:** Betriebsprüfung (= Aufdecken von Steuerhinterziehung)\
-* **Ratsinformant:** Bespitzelung auf Stadtkosten\
+* **Ratsassistent:** Betriebsprüfung (= Aufdecken von Steuerhinterziehung)
+* **Ratsinformant:** Bespitzelung auf Stadtkosten
 * **Hauptmann:** Verhaftungen, Hausdurchsuchungen anordnen
