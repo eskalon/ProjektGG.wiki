@@ -1,14 +1,14 @@
 ### Stufe IV
 > Stadträte, Schöffe, Kerkermeister
 
-* **Stadtrat:** Die Stadträte sind, wie der Name schon sagt, Teil des Stadtrats und damit an den legislativen Prozessen der Stadt maßgeblich mit beteiligt. Dadurch können sie Einfluss auf die [[finanziellen Regelungen|Gesetze und Steuern]] und das [[Strafgesetz|Gesetze und Steuern]] nehmen.\
-* **Schöffe:** Führt die Loswahl bei Pattsituationen bei Kabinettswahlen durch.\
+* **Stadtrat:** Die Stadträte sind, wie der Name schon sagt, Teil des Stadtrats und damit an den legislativen Prozessen der Stadt maßgeblich mit beteiligt. Dadurch können sie Einfluss auf die [[finanziellen Regelungen|Gesetze und Steuern]] und das [[Strafgesetz|Gesetze und Steuern]] nehmen.
+* **Schöffe:** Führt die Loswahl bei Pattsituationen bei Kabinettswahlen durch.
 * **Kerkermeister:** Verwaltet das Stadtgefängnis und hat Aktionen wie "Folter" zur Verfügung.
 
 ### Stufe V
 > Kämmerer, Richter
 
-* **Kämmerer:** Der Kämmerer wird vom Bürgermeister ernannt und nimmt dadurch eine hervorgehobene Stellung im Stadtrat ein. Ihm obliegt es, das Geld der Stadt zu verwalten (oder zu veruntreuen) sowie die Pachtgebühren der Stadt festzulegen. Außerdem kann er den Wucherzinssatz festlegen.\
+* **Kämmerer:** Der Kämmerer wird vom Bürgermeister ernannt und nimmt dadurch eine hervorgehobene Stellung im Stadtrat ein. Ihm obliegt es, das Geld der Stadt zu verwalten (oder zu veruntreuen) sowie die Pachtgebühren der Stadt festzulegen. Außerdem kann er den Wucherzinssatz festlegen.
 * **Richter:** Zusammen mit dem vorsitzenden Richter stimmen die Richter in Strafverfahren über das Schicksal der Angeklagten ab.
 
 ### Stufe VI
