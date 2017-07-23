@@ -1,7 +1,10 @@
 # Inhaltsverzeichnis
 * **[[Home]]**
+
 * **[[Umsetzung|Technik dahinter]]**
+   * [[Entity Handling]]
    * [[Netzwerkarchitektur]]
+
 * **[[Planung|Feature-Überblick]]**
    * [[Aktionsmöglichkeiten]]
    * [[Amtsübersicht]]
