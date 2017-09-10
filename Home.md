@@ -10,4 +10,4 @@ Dieses Wiki soll einen Überblick über die geplanten Features von ProjektGG lie
 
 ### Die Umsetzung
 
-ProjectGG verwendet als Grundlage das Java-Framework [libGDX](https://libgdx.badlogicgames.com/) in Verbindung mit dem Entity-Component-System [artemis-odb](https://github.com/junkdog/artemis-odb). Mehr zur Technik dahinter ist [[hier|Technik dahinter]] zu finden.
+ProjectGG verwendet als Grundlage das Java-Framework [libGDX](https://libgdx.badlogicgames.com/) sowie eine angepasste Version von [Kryonet](https://github.com/crykn/kryonet). Mehr zur Technik dahinter ist [[hier|Technik dahinter]] zu finden.
