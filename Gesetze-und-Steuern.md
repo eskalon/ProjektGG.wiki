@@ -23,4 +23,3 @@ Die geistlichen Regelungen werden von den Würdenträgern der Kirche bestimmt. A
 * Kosten eines Ablasses (der Straftaten "wieder gut macht"); Kosten sind zusätzlich abhängig von der Schwere eines Vergehens; ein Ablassbrief kann erst nach einer gewissen Zeitspanne nach einer begangenen Tat erworben werden
 * Höhe des Kirchenzehnts (wird zusammen mit der Erbschaftssteuer erhoben); ob der Kirchenzehnt überhaupt bezahlt werden muss, entscheidet der Kanzler
 * Verbot des Besitzes von Büchern
-* Verbot außerkirchliche Musik
