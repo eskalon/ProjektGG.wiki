@@ -21,5 +21,5 @@ Die tatsächlichen Werte, die bspw. bei einem Handel oder vor Gericht Anwendung 
 * **Sozialer Status:** Nichtbürger, Bürger, Patrizier, Ritter (niederer Adel), Freiherr (titulierter Adel)
 * **[[Höchste innegehabte Amtsstufe|Amtsübersicht]]**
 * **[[Erworbene Professionen|Professionen]]**
-* **Ansehen:** kann durch das Innehaben eines Amtes sowie Amtsentscheidungen verbessert werden; sinkt durch offenkundig fälschliche Amtsentscheidungen (bspw. falsche Verurteilungen; schikanöse Hausdurchsuchungen) sowie begangene Straftaten ab
-* **Beliebtheit bei anderen Personen:** Anfangs abhängig von (a) Ähnlichen Eigenschaften, (b) dem Ansehen einer Person und (c) einem zufälligen Modifier; danach modifizierbar durch Bestechung, Geschenke, Gegenstimmen zur Abwahl, etc.
+* **Ansehen:** gibt wieder, ob einer Person Vertrauen entgegen gebracht wird; beeinflusst hauptsächlich die Beliebtheit zu anderen Personen, fließt aber bei Gerichtsentscheidungen sowie Wahlen stärker ein; kann durch das Innehaben eines Amtes sowie Amtsentscheidungen verbessert werden; sinkt durch offenkundig fälschliche Amtsentscheidungen (bspw. falsche Verurteilungen; schikanöse Hausdurchsuchungen) sowie begangene Straftaten ab
+* **Beliebtheit bei anderen Personen:** Anfangs abhängig von (a) Ähnlichen Eigenschaften, (b) dem Ansehen einer Person und (c) einem zufälligen Modifier; danach modifizierbar durch Bestechung, Geschenke, Gegenstimmen zur Abwahl, vorgetragene Reden am Marktplatz, Schmähgedichte etc.
