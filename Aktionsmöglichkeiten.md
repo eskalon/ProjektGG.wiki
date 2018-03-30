@@ -16,7 +16,7 @@ Jeder Spieler bekommt pro Runde eine bestimmte Anzahl an AP, mit denen er versch
 * Schmähgedichte ans **Schwarze Brett** heften
 * Beichte in der **Kirche**
 
-### Diebesgilde/Verbrecherbande
+### Zwielichtiges Eck
 Verbrecherbanden können angeheuert werden gewisse unlautere Aktionen auszuführen:
 * **Verprügeln**
 * **Gift- bzw. Brandanschlag**
