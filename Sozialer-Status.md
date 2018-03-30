@@ -4,3 +4,5 @@ Der Spieler kann verschiedene Soziale Status erreichen:
 * **Patrizier:**
 * **Ritter:** niederer Adel
 * **Freiherr:** titulierter Adel
+
+Die Status können im [[Rathaus]] gekauft werden, sobald die entsprechenden Voraussetzungen erfüllt wurden.
