@@ -15,4 +15,4 @@
 > Bürgermeister, Vorsitzender Richter
 
 * **Bürgermeister:** Der Bürgermeister ist der höchste Vertreter der Stadt. Er hat eine Amtszeit von drei Jahren, d.h. sein Amt wird nach drei Jahren neu ausgeschrieben, und er besitzt strafrechtliche Immunität. Als Teil des Stadtrates ist er selbstverständlich ebenfalls an den [[legislativen Prozessen der Stadt|Gesetze und Steuern]] beteiligt.
-* **Vorsitzender Richter:** Der Bürgermeister ist der höchste Vertreter der Judikativen. Er hat eine Amtszeit von fünf Jahren, d.h. sein Amt wird nach fünf Jahren neu ausgeschrieben, und er besitzt strafrechtliche Immunität. Er stimmt zusammen mit den anderen Richtern über das Schicksal der Angeklagten ab und ist alleine dafür zuständig, das verhängte Strafmaß festzulegen.
+* **Vorsitzender Richter:** Der Vorsitzende Richter ist der höchste Vertreter der Judikativen. Er hat eine Amtszeit von fünf Jahren, d.h. sein Amt wird nach fünf Jahren neu ausgeschrieben, und er besitzt strafrechtliche Immunität. Er stimmt zusammen mit den anderen Richtern über das Schicksal der Angeklagten ab und ist alleine dafür zuständig, das verhängte Strafmaß festzulegen.
