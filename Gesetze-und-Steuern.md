@@ -17,7 +17,7 @@ Die weltlichen Gesetze werden grundsätzlich vom gesamten Stadtrat beschlossen.
 * Wucherzinssatz (bestimmt, ab welchem Zinssatz der Zinsgeber wegen Wuchers belangt werden kann; d.h. ab wann der Kämmerer Strafzahlungen verlangen kann)
 
 ### Geistliche Regelungen
-Die geistlichen Regelungen werden von den Würdenträgern der Kirche bestimmt. Anwendung finden immer die Regeln der Konfession, die der des Landesherren entspricht. Die [[geistlichen Ämter|Kirchenebene]], die die entsprechenden Entscheidungen treffen, können selbst nicht erlangt werden, können aber beeinflusst werden.
+Zu den geistlichen Regelungen vertreten die Würdenträgern der einzelnen Konfessionen bestimmte Positionen. Der Kanzler kann dann entscheiden, ob die einzelnen Regelungen Anwendung finden. Dazu orientiert er sich an den Meinungen derjenigen Religion, die der Landesherr innehat. Die entsprechenden maßgebenden [[geistlichen Ämter|Kirchenebene]] können selbst nicht erlangt, aber (zumindest in Maßen) beeinflusst werden.
 * Verfolgung von Hexerei
 * Verwendung von Tränken (minder schwere Form der Hexerei)
 * Kosten eines Ablasses (der Straftaten "wieder gut macht"); Kosten sind zusätzlich abhängig von der Schwere eines Vergehens; ein Ablassbrief kann erst nach einer gewissen Zeitspanne nach einer begangenen Tat erworben werden
