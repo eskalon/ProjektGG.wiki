@@ -3,7 +3,7 @@
 
 * **Stadtrat:** Die Stadträte sind, wie der Name schon sagt, Teil des Stadtrats und damit an den legislativen Prozessen der Stadt maßgeblich mit beteiligt. Dadurch können sie Einfluss auf die [[finanziellen Regelungen|Gesetze und Steuern]] und das [[Strafgesetz|Gesetze und Steuern]] nehmen.
 * **Schöffe:** Führt die Loswahl bei Pattsituationen in Kabinettswahlen durch.
-* **Kerkermeister:** Verwaltet das Stadtgefängnis und hat Aktionen wie "Folter" zur Verfügung.
+* **Kerkermeister:** Verwaltet das Stadtgefängnis (und damit die Haftbedingungen eingekerkerter Straftäter) und kann, wenn  während eines Gerichtsprozesses eine Kooperationserzwingung notwendig wird, die angewendeten Foltermethoden auswählen
 
 ### Stufe V
 > Kämmerer, Richter
