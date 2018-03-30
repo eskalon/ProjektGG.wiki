@@ -10,7 +10,7 @@ Jeder Spieler bekommt pro Runde eine bestimmte Anzahl an AP, mit denen er versch
 * **Besuchen:** Ein freundliches Gespräch unter Spielern, bei dem die eine oder andere Information den Besitzer wechseln sowie eine Beziehung dauerhaft verbessert werden kann
 
 ### Andere Orte
-* Handel am **[[Marktplatz]]** sowie direkt in den Betrieben
+* Handel am **[[Marktplatz]]** sowie direkt in den Betrieben; beim Handeln können gefälschte Gewichte eingesetzt werden, um die Gewinnmarge zu erhöhen
 * Bewerbung zu um und Ausführung von [[Ämtern|Amtsübersicht]] im **Ratshaus**
 * Halten einer Rede auf dem **Marktplatz**: Verbessert die Beziehung zu den anderen Stadtbewohnern
 * Schmähgedichte ans **Schwarze Brett** heften
