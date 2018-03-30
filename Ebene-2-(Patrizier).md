@@ -8,11 +8,11 @@
 ### Stufe V
 > Kämmerer, Richter
 
-* **Kämmerer:** Der Kämmerer wird vom Bürgermeister ernannt und nimmt dadurch eine hervorgehobene Stellung im Stadtrat ein. Ihm obliegt es, das Geld der Stadt zu verwalten (oder zu veruntreuen) sowie die Pachtgebühren der Stadt festzulegen. Außerdem kann er einzelnen Zinsgebern Strafzahlungen auferlegen, wenn diese des Zinswucher schuldig sind.
+* **Kämmerer:** Der Kämmerer wird vom Bürgermeister ernannt und nimmt dadurch eine hervorgehobene Stellung im Stadtrat ein. Ihm obliegt es, das Geld der Stadt zu verwalten (oder zu veruntreuen) sowie die Pachtgebühren der Stadt festzulegen. Außerdem kann er einzelnen Zinsgebern Strafzahlungen auferlegen, wenn diese des Zinswucher schuldig sind. Des Weiteren ist er Teil des Stadtrates.
 * **Richter:** Zusammen mit dem vorsitzenden Richter stimmen die Richter in Strafverfahren über das Schicksal der Angeklagten ab.
 
 ### Stufe VI
 > Bürgermeister, Vorsitzender Richter
 
-* **Bürgermeister:** Der Bürgermeister ist der höchste Vertreter der Stadt. Er hat eine Amtszeit von drei Jahren, d.h. sein Amt wird nach drei Jahren neu ausgeschrieben, und er besitzt strafrechtliche Immunität.
+* **Bürgermeister:** Der Bürgermeister ist der höchste Vertreter der Stadt. Er hat eine Amtszeit von drei Jahren, d.h. sein Amt wird nach drei Jahren neu ausgeschrieben, und er besitzt strafrechtliche Immunität. Als Teil des Stadtrates ist er selbstverständlich ebenfalls an den [[legislativen Prozessen der Stadt|Gesetze und Steuern]] beteiligt.
 * **Vorsitzender Richter:** Der Bürgermeister ist der höchste Vertreter der Judikativen. Er hat eine Amtszeit von fünf Jahren, d.h. sein Amt wird nach fünf Jahren neu ausgeschrieben, und er besitzt strafrechtliche Immunität. Er stimmt zusammen mit den anderen Richtern über das Schicksal der Angeklagten ab und ist alleine dafür zuständig, das verhängte Strafmaß festzulegen.
