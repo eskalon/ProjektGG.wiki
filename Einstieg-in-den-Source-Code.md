@@ -1,7 +1,7 @@
 Dieser Eintrag soll den Einstieg in den Source Code erleichtern, indem eine kleiner Überblick darüber gegeben wird, wie ProjektGG und insb. der Teil, der auf libGDX basiert, funktioniert. 
 
 ### Der Ausgangspunkt des Spiels: [`DesktopLauncher`](https://github.com/eskalon/ProjektGG/blob/master/desktop/src/de/gg/desktop/DesktopLauncher.java)
-In der `main(...)`-Methode der `DesktopLauncher`-Klasse beginnt das Spiel. Hier werden die Kommandozeilen-Argumente ausgelesen, das Fenster eingerichtet und eine Instanz des Spiels erstellt:
+In der `main(...)`-Methode der `DesktopLauncher`-Klasse beginnt das Spiel. Hier werden die Kommandozeilen-Argumente ausgelesen, das Fenster eingerichtet und – ganz wichtig – eine Instanz des Spiels erstellt:
 ```java
 new LwjglApplication(new ProjektGG(options.has("debug"), !options.has("novid")), config);
 ```
