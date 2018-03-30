@@ -115,10 +115,10 @@ public void pushScreen(String name) {
 }
 ```
 
-Ein `BaseScreen` (letztlich auch nur ein `Screen`, aber dazu unten mehr) muss zuerst zum Spiel hinzugefügt werden (und wird dann mit relevanten Variablen "gefüttert") und dabei muss ein Name für den Screen vergeben werden. 
-Um den Screen dann später zum gerade aktiven Screen zu machen, kann dann die `pushScreen(String)`-Methode mit dem Namen des Screens als Parameter aufgerufen werden. Diese Methode kümmert sich auch darum, die Assets eines Screens zu laden (über `assetManager.load(pushedScreen);`), sofern diese nicht bereits anderweitig geladen wurden (bspw. durch einen LoadingScreen (s.u.)).
+Ein `BaseScreen` (letztlich auch nur ein `Screen`, aber dazu [[hier|Screens]] mehr) muss zuerst zum Spiel hinzugefügt werden (und wird dann mit relevanten Variablen "gefüttert") und dabei muss ein Name für den Screen vergeben werden. 
+Um den Screen dann später zum gerade aktiven Screen zu machen, kann dann die `pushScreen(String)`-Methode mit dem Namen des Screens als Parameter aufgerufen werden. Diese Methode kümmert sich auch darum, die Assets eines Screens zu laden (über `assetManager.load(pushedScreen);`), sofern diese nicht bereits anderweitig geladen wurden (bspw. durch einen [[LoadingScreen|Screens]]).
 
 Zum Spiel hinzugefügt werden die `Screens` in der **`create()`-Methode** von `ProjektGG`, die dafür zuständig ist, das komplette Spiel zu initialisieren. D.h. hier werden alle wichtigen Variablen (`spriteBatch`, `AssetManager`, `gameCamera`, `eventBus`, etc.) gesetzt.
 
-### Die einzelnen Screens
-[WIP]
+### Wie geht's weiter?
+Als nächste Station bietet sich der [[Artikel zu den Screens|Screens]] an, der einen Überblick über die einzelnen `Screens` und ihre Funktionen liefert.
