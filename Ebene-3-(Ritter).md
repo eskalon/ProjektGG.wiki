@@ -7,4 +7,4 @@
 ### Stufe VII
 > Kanzler
 
-* **Kanzler:** Strafrechtliche Immunität
+* **Kanzler:** Strafrechtliche Immunität; entscheidet ob der Kirchenzehnt entrichtet werden muss
