@@ -1,30 +1,25 @@
 Eine Übersicht über den Spieler und seine Attribute.
 
-**Auswählbare Eigenschaften:**
-* Vor- und Nachname
-* Geschlecht
-* Wappen
+### Zu Beginn auswählbare Eigenschaften:
+* **Vor- und Nachname**
+* **Geschlecht**
+* **Wappen**
    
-**Charakter-Eigenschaften:**
-* Attraktivität (Beliebtheit)
-* Agilität (Bonus AP)
-* Feilschen (Handel)
-* Handwerksfähigkeiten (Produktivität)
-* Kampf (Zweikämpfe, etc.)
-* Redekunst (Gericht & Ämter)
-* Zwielicht (Straftaten)
+### Fertigkeiten:
+Die tatsächlichen Werte, die bspw. bei einem Handel oder vor Gericht Anwendung finden, setzen sich aus der entsprechenden Fähigkeit des Agierenden (z.B. Feilschen), der Fähigkeit des jeweiligen Gegenübers sowie einem kleinen, zufälligen Modifier zusammen.
+* **Agilität** (Bonus AP)
+* **Feilschen** (Handel)
+* **Handwerkskunst** (Produktivität)
+* **Kampf** (Zweikämpfe, etc.)
+* **Redekunst** (Gericht & Ämter)
+* **Zwielichtigkeit** (Straftaten)
 
-**Traits:**
-Schwer bzw. gar nicht änderbare Stat-Buffs.
-* Unbestechlich <-> Korrupt
-* Gläubig <-> Mistrauisch
-* Freundlich
-
-**Sonstige Eigenschaften:**
-* [[Amt|Amtsübersicht]]
-* Geld
-* [[AP (Aktionspunkte)|Aktionsmöglichkeiten]]
-* Sozialer Status: Nichtbürger, Bürger, Patrizier, Ritter (niederer Adel), Freiherr (titulierter Adel)
-* [[Höchste innegehabte Amtsstufe|Amtsübersicht]]
-* [[Erworbene Professionen|Professionen]]
-* Beliebtheit bei anderen Personen (Modifizierbar durch Bestechung, Geschenke, etc.)
+### Sonstige Eigenschaften:
+* **[[Amt|Amtsübersicht]]**
+* **Geld**
+* **[[AP (Aktionspunkte)|Aktionsmöglichkeiten]]**
+* **Sozialer Status:** Nichtbürger, Bürger, Patrizier, Ritter (niederer Adel), Freiherr (titulierter Adel)
+* **[[Höchste innegehabte Amtsstufe|Amtsübersicht]]**
+* **[[Erworbene Professionen|Professionen]]**
+* **Ansehen:** kann durch das Innehaben eines Amtes sowie Amtsentscheidungen verbessert werden; sinkt durch offenkundig fälschliche Amtsentscheidungen (bspw. falsche Verurteilungen; schikanöse Hausdurchsuchungen) sowie begangene Straftaten ab
+* **Beliebtheit bei anderen Personen:** Anfangs abhängig von (a) Ähnlichen Eigenschaften, (b) dem Ansehen einer Person und (c) einem zufälligen Modifier; danach modifizierbar durch Bestechung, Geschenke, Gegenstimmen zur Abwahl, etc.
