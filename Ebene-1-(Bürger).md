@@ -13,6 +13,6 @@
 
 Die Ämter der dritten Stufe sind die höchsten in ihrem jeweiligen Kabinett und wählen die Mitglieder des Stadtrats. Sie sind außerdem die ersten Ämter, die spezifische Aktionen mit sich bringen.
 
-* **Ratsassistent:** Betriebsprüfung (= Aufdecken von Steuerhinterziehung); der Ratsassistent erhält einen Teil der hinterzogenen Gelder, die er während seiner Amtszeit aufdecken kann
+* **Ratsassistent:** Betriebsprüfung, um die Verwendung gefälschter Gewichte aufzudecken; Finanzprüfungen (einzelner Bürger), um das "Verstecken" von Geldern (zum Hintergehen der Erbschaftssteuer) aufzudecken
 * **Ratsinformant:** Dem Ratsinformanten stehen zwei Spitzel zur Verfügung, die er auf Kosten der Stadt nach seinem Belieben einsetzen kann
 * **Hauptmann:** Der Hauptmann kann auf Grundlage von mehr oder mindern vertrauenswürdigen Hinweisen Hausdurchsuchungen anordnen; Die Anforderungen an die Vertrauenswürdigkeit der Hinweise steigen mit dem öffentlichen Ansehen eines Spielers; Von den Durchsuchungen gänzlich ausgeschlossen sind alle Amtsträger mit einem Amt über Stufe 4
