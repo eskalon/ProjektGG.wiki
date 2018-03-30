@@ -10,6 +10,7 @@
       * [[Ebene 2 (Patrizier)]]
       * [[Ebene 3 (Ritter)]]
    * [[Gesetze und Steuern]]
+   * [[Straftaten]]
    * [[Ideen]]
    * [[Items]]
    * [[Marktplatz]]
