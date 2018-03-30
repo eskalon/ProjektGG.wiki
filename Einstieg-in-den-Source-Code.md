@@ -1,12 +1,12 @@
 Dieser Eintrag soll den Einstieg in den Source Code erleichtern, indem eine kleiner Überblick darüber gegeben wird, wie ProjektGG und insb. der Teil, der auf libGDX basiert, funktioniert. 
 
-### Der Ausgangspunkt des Spiels: `DesktopLauncher`
+### Der Ausgangspunkt des Spiels: [`DesktopLauncher`](https://github.com/eskalon/ProjektGG/blob/master/desktop/src/de/gg/desktop/DesktopLauncher.java)
 In der `main(...)`-Methode der `DesktopLauncher`-Klasse beginnt das Spiel. Hier werden die Kommandozeilen-Argumente ausgelesen, das Fenster eingerichtet und eine Instanz des Spiels erstellt:
 ```java
 new LwjglApplication(new ProjektGG(options.has("debug"), !options.has("novid")), config);
 ```
 
-### Die Hauptklasse: `ProjektGG`
+### Die Hauptklasse: [`ProjektGG`](https://github.com/eskalon/ProjektGG/blob/master/core/src/de/gg/core/ProjektGG.java)
 `ProjektGG` ist die Klasse, in der der Hauptteil der Arbeit abläuft. Zum weiteren Verständnis ist es wichtig zu wissen, dass libGDX-Anwendungen eine `Game`-Klasse besitzen, die dann dafür zuständig ist, einzelne `Screens` zu rendern. `Screens` sind dabei eine, auf dem Bildschirm dargestellte "Situation", d.h. es gibt z.B. einen Hauptmenu-Screen, einen Settings-Screen und einen Ingame-Map-Screen. `ProjektGG` erweitert diese `Game`-Klasse und übernimmt damit die folgenden Methoden, die im Großen und Ganzen nur dafür zuständig sind, den aktuell gerenderten Screen auswählbar zu machen:
 ```java
 /** The currently shown screen. */
