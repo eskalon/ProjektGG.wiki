@@ -7,7 +7,7 @@ Die weltlichen Gesetze werden grundsätzlich vom gesamten Stadtrat beschlossen.
 * Strafbarkeit der [[Beleidigung|Straftaten]]
 * Körperliche [[Strafen|Straftaten]] (d.h. Hiebe)
 * Gerichtliche Zweikampf zur Streitbeilegung (kann dann vom Kläger als Alternative zum Richterurteil angeboten werden)
-* Folter zur Kooperationserzwingung erlauben
+* Folter als Mittel der Kooperationserzwingung erlauben
 
 **Finanzgesetze:**
 * Importzölle (werden beim Einführen von Handelsgütern erhoben)
