@@ -22,6 +22,6 @@ Die geistlichen Regelungen werden von den Würdenträgern der Kirche bestimmt. A
 * Verfolgung von Hexerei
 * Verwendung von Tränken (minder schwere Form der Hexerei)
 * Kosten eines Ablasses (der Straftaten "wieder gut macht"); Kosten sind zusätzlich abhängig von der Schwere eines Vergehens
-* Höhe des Kirchenzehnts (wird zusammen mit der Umsatzsteuer entrichtet)
+* Höhe des Kirchenzehnts (wird zusammen mit der Umsatzsteuer entrichtet); ob der Kirchenzehnt überhaupt bezahlt werden muss, entscheidet der Kanzler
 * Verbot des Besitzes von Büchern
 * Verbot außerkirchliche Musik
