@@ -6,7 +6,7 @@ Diese Berufe sind direkt beim Start des Spiels für den Nutzer auswählbar.
 * **Schmied**
 * **Steinmetz**
 * **Tischler**
-* **Brauer**
+* **Wirt (eines Gasthauses):** Vermietet Zimmer; Verkauft selbst hergestelltes Essen und Brauerzeugnisse
 * **Jäger:** außerhalb der Stadt angesiedelt; Verkauft neben Fleisch auch Leder, Pelze, Knochen und abgerichtete Hunde (die als Verteidigung in Haus untergebracht werden können)
 * **Quacksalber:** Stellt mehr oder minder magische Tränke her; fungiert auch als Arzt
 * **Priester:** Neben Gottesdiensten und Ablassbriefen verdient der Priester sein Geld durch Weihwasser, Kerzen, etc.
@@ -16,9 +16,8 @@ Diese Berufe sind direkt beim Start des Spiels für den Nutzer auswählbar.
 
 ### Weiterführende Berufe
 Diese Berufe können erst als zweite Profession, also nach (Fast-)Vollendung des ersten Berufs, ausgewählt werden. Grund dafür sind entweder das hohe erforderliche Startkapital oder die notwendigen Ressourcen.
-* **Wirt (eines Gasthauses):** Vermietet Zimmer; Verkauft Essen und Brauerzeugnisse
 * **Schneider:** Stellt aus Leinen sowie Leder und Pelzen (des Jägers) Kleidungsstücke her, die er anschließend auf dem Markt verkauft
 * **Händler:** Kauft und verkauft verschiedenste Güter inner- und außerhalb der Stadt
-* **Bankier:** Verleiht Geld
+* **Bankier:** Verleiht Geld; Wechselt das Geld für den Händler
 * **Wegelagerer:** Überfällt Transporte (außerhalb der Stadt) und agiert damit als Gegenspieler des Händlers; kann außerdem äußerst riskante Entführungen vornehmen; kann Schutzgeld (v.a. von Händlern) erpressen
 * **Baumeister:** Kann von seinen Angestellten Gebäude aus Holzlatten und Steinen errichten lassen; Diese Häuser kosten dementsprechend keinen Anfangspreis; lohnt sich v.a. bei teureren Gebäuden
