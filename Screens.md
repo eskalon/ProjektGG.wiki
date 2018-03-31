@@ -20,4 +20,4 @@ Dieser Eintrag liefert einen Überblick über alle Screens, die in ProjektGG ver
 * **SplashScreen:** Dieser Screen wird als aller erstes gezeigt, und beinhaltet nur den Schriftzug "ProjektGG". Nach ihm wird der `LoadingScreen` angezeigt.
 
 ### Wie geht's weiter?
-[WIP]
+Nachdem nun die Grundlagen der libGDX-Engine und ihrer Umsetzung in der `ProjektGG`- und den `Screen`-Klassen erläutert wurden, bietet sich als nächstes ein Überblick über die Handhabung der eigentlichen Spielmechanik über das Netzwerk an: Die [[Netzwerkarchitektur]]
