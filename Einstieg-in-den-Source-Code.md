@@ -7,7 +7,7 @@ new LwjglApplication(new ProjektGG(options.has("debug"), !options.has("novid")),
 ```
 
 ### Die Hauptklasse: [`ProjektGG`](https://github.com/eskalon/ProjektGG/blob/master/core/src/de/gg/core/ProjektGG.java)
-`ProjektGG` ist die Klasse, in der der Hauptteil der Arbeit abläuft. Zum weiteren Verständnis ist es wichtig zu wissen, dass libGDX-Anwendungen eine `Game`-Klasse besitzen, die dann dafür zuständig ist, einzelne `Screens` zu rendern. `Screens` sind dabei eine, auf dem Bildschirm dargestellte "Situation", d.h. es gibt z.B. einen Hauptmenu-Screen, einen Settings-Screen und einen Ingame-Map-Screen. `ProjektGG` erweitert diese `Game`-Klasse und übernimmt damit die folgenden Methoden, die im Großen und Ganzen nur dafür zuständig sind, den aktuell gerenderten Screen auswählbar zu machen:
+`ProjektGG` ist die Klasse, in der der Hauptteil der Arbeit abläuft. Zum weiteren Verständnis ist es wichtig zu wissen, dass libGDX-Anwendungen eine `Game`-Klasse besitzen, die dafür zuständig ist, einzelne `Screens` zu rendern. `Screens` sind dabei eine auf dem Bildschirm dargestellte, "in sich schlüssige Situation", d.h. es gibt z.B. einen Hauptmenu-Screen, einen Settings-Screen und einen Ingame-Map-Screen. `ProjektGG` erweitert diese `Game`-Klasse und übernimmt damit die folgenden Methoden, die im Großen und Ganzen nur dafür zuständig sind, den Screen, der gerade angezeigt wird, auswählbar zu machen:
 ```java
 /** The currently shown screen. */
 protected Screen screen;
@@ -16,10 +16,10 @@ protected Screen screen;
 public void create ();
 
 /** Called when the {@link Application} is resized. This can happen at any point during a non-paused 
-* state but will never happen before a call to {@link #create()}.
-* 
-* @param width the new width in pixels
-* @param height the new height in pixels */
+ * state but will never happen before a call to {@link #create()}.
+ * 
+ * @param width the new width in pixels
+ * @param height the new height in pixels */
 public void resize (int width, int height) {
 	if (screen != null) screen.resize(width, height);
 }
@@ -30,7 +30,7 @@ public void render () {
 }
 
 /** Called when the {@link Application} is paused, usually when it's not active or visible on screen. 
-* An Application is also paused before it is destroyed. */
+ * An Application is also paused before it is destroyed. */
 public void pause () {
 	if (screen != null) screen.pause();
 }
@@ -51,8 +51,8 @@ public Screen getScreen () {
 }
 
 /** Sets the current screen. {@link Screen#hide()} is called on any old screen, and {@link Screen#show()}
-* is called on the new screen, if any.
-* @param screen may be {@code null} */
+ * is called on the new screen, if any.
+ * @param screen may be {@code null} */
 public void setScreen (Screen screen) {
 	if (this.screen != null) 
 		this.screen.hide();
@@ -70,12 +70,17 @@ public void setScreen (Screen screen) {
 
 ```java
 /**
-* Adds a screen to the game.
-* 
-* 
-* @param name The name of the screen.
-* @param screen The screen.
-*/
+ * A map with all initialized screens.
+ */
+private Map<String, BaseScreen> screens = new ConcurrentHashMap<>();
+
+/**
+ * Adds a screen to the game.
+ * 
+ * 
+ * @param name The name of the screen.
+ * @param screen The screen.
+ */
 public void addScreen(String name, BaseScreen screen) {
 	screen.init(this, this.getAssetManager());
 
@@ -83,15 +88,15 @@ public void addScreen(String name, BaseScreen screen) {
 }
 
 /**
-* Pushes a screen to be the active screen. The screen has to be added to
-* the game beforehand via {@link #addScreen(String, BaseScreen)}.
-* <p>
-* {@link Screen#hide()} is called on the previously {@linkplain Game#screen
-* active screen} and {@link Screen#show()} is called on the new active
-* screen.
-* 
-* @param name The name of the pushed screen.
-*/
+ * Pushes a screen to be the active screen. The screen has to be added to
+ * the game beforehand via {@link #addScreen(String, BaseScreen)}.
+ * <p>
+ * {@link Screen#hide()} is called on the previously {@linkplain Game#screen
+ * active screen} and {@link Screen#show()} is called on the new active
+ * screen.
+ * 
+ * @param name The name of the pushed screen.
+ */
 public void pushScreen(String name) {
 	BaseScreen pushedScreen = this.screens.get(name);
 
@@ -115,8 +120,8 @@ public void pushScreen(String name) {
 }
 ```
 
-Ein `BaseScreen` (letztlich auch nur ein `Screen`, aber dazu [[hier|Screens]] mehr) muss zuerst zum Spiel hinzugefügt werden (und wird dann mit relevanten Variablen "gefüttert") und dabei muss ein Name für den Screen vergeben werden. 
-Um den Screen dann später zum gerade aktiven Screen zu machen, kann dann die `pushScreen(String)`-Methode mit dem Namen des Screens als Parameter aufgerufen werden. Diese Methode kümmert sich auch darum, die Assets eines Screens zu laden (über `assetManager.load(pushedScreen);`), sofern diese nicht bereits anderweitig geladen wurden (bspw. durch einen [[LoadingScreen|Screens]]).
+Ein `BaseScreen` (letztlich auch nur ein `Screen`, aber dazu [[hier|Screens]] mehr) muss zuerst zum Spiel hinzugefügt werden und wird dann initialisiert, d.h. mit allen relevanten Variablen "gefüttert". Währenddesen muss ein Name für den Screen vergeben werden. 
+Um den Screen dann später zum gerade aktiven Screen zu machen, kann dann die `pushScreen(String)`-Methode mit dem Namen des Screens als Parameter aufgerufen werden. Diese Methode kümmert sich auch darum, die Assets eines Screens zu laden (über `assetManager.load(pushedScreen);`), sofern diese nicht bereits anderweitig geladen wurden (bspw. durch einen [[Loading Screen|Screens]]).
 
 Zum Spiel hinzugefügt werden die `Screens` in der **`create()`-Methode** von `ProjektGG`, die dafür zuständig ist, das komplette Spiel zu initialisieren. D.h. hier werden alle wichtigen Variablen (`spriteBatch`, `AssetManager`, `gameCamera`, `eventBus`, etc.) gesetzt.
 
