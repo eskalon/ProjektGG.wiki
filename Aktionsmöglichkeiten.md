@@ -1,5 +1,8 @@
 Jeder Spieler bekommt pro Runde eine bestimmte Anzahl an AP, mit denen er verschiedene Aktionen ausführen kann. Manche Aktionen erfordern auch Geld anstelle von AP.
 
+### Aktionen über das Charaktermenu
+* Mögliche Ehepartner anzeigen: Liefert eine Liste aller möglichen Ehepartner, nach verschiedenen Faktoren sortierbar
+
 ### Aktionen im eigenen Haus
 * **Bespitzelung:** Deckt [[Straftaten|Gesetze und Steuern]] des anderen Spielers auf
 * Verbesserung der eigenen **[[Fähigkeiten|Spieler]]**
