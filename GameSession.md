@@ -115,7 +115,7 @@ Dass die Methode im `AuthoritativeResultListener` genau dasselbe tut, wie die Me
 1. Der Client C teilt dem Server mit, dass er Haus H anzünden möchte
 2. Der Server prüft das (und bejaht es) und teilt anschließend allen Clienten mit, dass das Haus H brennt
 3. In seiner `update(long)` prüft der Server nun die nächste Zeit, ob ein Haus brennt. Das bejaht er für H und teilt dementsprechend allen Clienten mit, dass das Haus H X Schaden nimmt.
-4. Die Clienten andererseits prüfen das in ihrer `update(long)`-Methode _nicht_ (!), da die Entscheidungen vom Server getroffen werden und der Client als Slave letztlich nur die Ergebnisse des Servers umsetzt. Grund dafür ist folgendes:
+4. Die Clienten andererseits prüfen das in ihrer `update(long)`-Methode hingegen _nicht_ (!), da die Entscheidungen vom Server getroffen werden und der Client als Slave letztlich nur die Ergebnisse des Servers umsetzt. Grund dafür ist folgendes:
 Hätte ein weiterer Client D in letzter Sekunde das Haus gelöscht (bevor es fatalen Schaden genommen und damit zerstört worden wäre), hätte es sein können, dass er dies zwar dem Server mitteilt, dieser das auch bejaht, bei sich umsetzt und allen andere mitteilt – die anderen Clienten aber bei sich schon den Schaden angewendet haben und das Haus damit bei ihnen nicht mehr existiert.
 
 <br>
