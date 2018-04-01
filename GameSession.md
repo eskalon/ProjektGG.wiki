@@ -111,7 +111,7 @@ public class SlaveSession extends GameSession
 }
 ```
 
-Dass die Methode im `AuthoritativeResultListener` genau dasselbe tut, wie die Methode im `SlaveActionListener` ist dabei nicht immer so. Anders wäre es beispiel bei einer Aktion "Haus anzünden":
+Dass die Methode im `AuthoritativeResultListener` genau dasselbe tut, wie die Methode im `SlaveActionListener` ist aber nicht immer so. Anders wäre es beispielsweise bei einer Aktion "Haus anzünden":
 1. Der Client C teilt dem Server mit, dass er Haus H anzünden möchte
 2. Der Server prüft das (und bejaht es) und teilt anschließend allen Clienten mit, dass das Haus H brennt
 3. In seiner `update(long)` prüft der Server nun die nächste Zeit, ob ein Haus brennt. Das bejaht er für H und teilt dementsprechend allen Clienten mit, dass das Haus H X Schaden nimmt.
