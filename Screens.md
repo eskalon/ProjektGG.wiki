@@ -4,7 +4,7 @@ Dieser Eintrag liefert einen Überblick über alle Screens, die in ProjektGG ver
 * [**BaseScreen:**](https://github.com/eskalon/ProjektGG/blob/master/core/src/de/gg/screen/BaseScreen.java) Mutterklasse aller in ProjektGG verwendeten Screens ist `BaseScreen`. Grund dafür ist, dass `BaseScreen` zusammen mit der `ProjektGG`-Klasse automatisch dafür sorgt, dass Assets, die mit der `@Asset`-Annotation markiert sind, beim ersten Zeigen des Screens geladen werden.
 * [**BaseUIScreen:**](https://github.com/eskalon/ProjektGG/blob/master/core/src/de/gg/screen/BaseUIScreen.java) Das hier ist die Mutterklasse für alle Screens, die ein Scene2D-UI verwenden. `BaseUIScreen` erstellt beinhaltet eine `Stage`, um deren Rendering sich automatisch gekümmert wird. Außerdem gibt es eine abstrakte `initUI()`-Methode, in der Kindklassen ihre UI-Komponenten einrichten können. Das alles führt dazu, dass simple UI-Screens wie z.B. das Hauptmenu, nur die `initUI()`-Methode implementieren müssen, da das Rendern, etc. vom `BaseUIScreen` übernommen wird.
 
-* **BaseGameScreen:** Dieser Screen ist die Mutterklasse aller Ingame-Screens und ist z.Z. nur dafür zuständig, Chat-Events während des Spiels zu handhaben.
+* **BaseGameScreen:** Dieser Screen ist die Mutterklasse aller Ingame-Screens und erweitert selbst die `BaseUIScreen`-Klasse. Damit kümmert er sich um das UI der Spiel-Screens und ist außerdem noch dafür zuständig, die [[Spiel-Session|GameSession]] zu updaten und Chat-Events handzuhaben.
 * **BaseLoadingScreen:** Dieser Screen implementiert die grundlegenden Funktionen eines Loading Screens.
 
 ### Die richtigen Screens
