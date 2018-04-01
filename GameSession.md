@@ -1,4 +1,4 @@
-Die eigentliche Arbeit des Spiels läuft in den _GameSession_-Klassen ab. Die Mutterklasse _GameSession_ wird von _SlaveSession_ für den Clienten und von _AuthoritativeSession_ für den Server erweitert.
+Die eigentliche Arbeit des Spiels läuft in den `GameSession`-Klassen ab. Die Mutterklasse `GameSession` wird von `SlaveSession` für den Clienten und von `AuthoritativeSession` für den Server erweitert.
 
 ### `GameSession`
 Die `GameSession`-Klasse selbst hat zwei Aufgaben: (a) das Updaten des Runden-Timers und (b) das Beinhalten des momentanen Spielstandes.
@@ -47,7 +47,7 @@ protected synchronized void startNextRound() {
 }
 ```
 
-Die update()-Methode der Sessions wird in der `render(float)`-Methode der `BaseGameScreen`-Klasse aufgerufen, d.h. solange ein Ingame-Screen angezeigt wird, wird die `GameSession` geupdated. Wenn eine Runde zuende ist, also `update()` _true_ zurückgibt, dann wird auf den RoundEnd-Screen umgeleitet.
+Die update()-Methode der Sessions wird in der `render(float)`-Methode der `BaseGameScreen`-Klasse aufgerufen, d.h. solange ein Ingame-Screen angezeigt wird, wird die `GameSession` geupdated. Wenn eine Runde zuende ist, also `update()` _true_ zurückgibt, wird auf den RoundEnd-Screen umgeleitet.
 
 Außerdem beinhaltet die `GameSession` noch die folgenden zwei Variablen:
 ```java
@@ -117,6 +117,11 @@ Dass die Methode im `AuthoritativeResultListener` genau dasselbe tut, wie die Me
 3. In seiner `update(long)` prüft der Server nun die nächste Zeit, ob ein Haus brennt. Das bejaht er für H und teilt dementsprechend allen Clienten mit, dass das Haus H X Schaden nimmt.
 4. Die Clienten andererseits prüfen das in ihrer `update(long)`-Methode _nicht_ (!), da die Entscheidungen vom Server getroffen werden und der Client als Slave letztlich nur die Ergebnisse des Servers umsetzt. Grund dafür ist folgendes:
 Hätte ein weiterer Client D in letzter Sekunde das Haus gelöscht (bevor es fatalen Schaden genommen und damit zerstört worden wäre), hätte es sein können, dass er dies zwar dem Server mitteilt, dieser das auch bejaht, bei sich umsetzt und allen andere mitteilt – die anderen Clienten aber bei sich schon den Schaden angewendet haben und das Haus damit bei ihnen nicht mehr existiert.
+
+<br>
+
+### `GameServer` und `NetworkHandler` 
+Die beiden Klassen, die das tatsächliche Networking, also das Aufsetzen von Client und Server über Kryonet sowie den Verbindungsvorgang zwischen den beiden übernehmen, sind `GameServer` auf der Server-Seite und `NetworkHandler` auf der Client-Seite.
 
 <br>
 
