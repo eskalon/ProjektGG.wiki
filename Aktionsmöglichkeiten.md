@@ -9,6 +9,12 @@ Jeder Spieler bekommt pro Runde eine bestimmte Anzahl an AP, mit denen er versch
 * **Bestechung:** Zeitlich begrenzter Beliebtheits-Buff; evtl. auch konkreter Stimmenkauf möglich
 * **Erpressung:** Geldzahlung gegen die Geheimhaltung bestimmter Informationen
 
+### Aktionen im Betrieb
+* Güterproduktion
+* Erwerb von Karren und sofern diese zur Zeit im Betrieb sind auch das Beladen und Aussenden dieser
+* Professionsspezifische Dienstleistungsaktionen (z.B. Predigt halten)
+* Anstellen von Arbeitern: Dabei hat der jeweilige Meister die Auswahl zwischen 1-4 Angestellten, die sich in Handwerkskunst, Geschicklichkeit (= Unfallwahrscheinlickeit), Alter und Stärke (= Wahrscheinlichkeit nach Unfall auszufallen) unterscheiden
+
 ### Fremdes Haus
 * **Besuchen:** Ein freundliches Gespräch unter Spielern, bei dem die eine oder andere Information den Besitzer wechseln sowie eine Beziehung dauerhaft verbessert werden kann
 
