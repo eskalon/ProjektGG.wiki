@@ -129,3 +129,4 @@ Die beiden Klassen, die das tatsächliche Networking, also das Aufsetzen von Cli
 Weitere Informationen zur Umsetzung des Spiels sind u.a. hier zu finden:
 * **[[Entity Handling:|Entity Handling]]** Wo und wie werden die einzelnen Game-Entities gehandhabt?
 * **[[EventBus:|EventBus]]** Wie wird mit Callbacks umgegangen, v.a. wenn diese auf den Render-Thread zugreifen müssen?
+* **[[Input-Events:|Input-Events|]]** Wie können Input-Events abgefangen und verarbeitet werden?
