@@ -5,6 +5,7 @@ Es gibt die folgenden Straftatbestände:
 * Erpressung 
 * Beleidigung (Verbalinjurie)
 * Bestechung (durch Bestechenden), sowie Bestechlichkeit (des bestochenen Amtsträgers)
+* Hexerei
 * Entführung
 * Körperverletzung (Realinjurie)
 * Steuerhinterziehung (der Erbschaftssteuer)
