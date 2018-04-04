@@ -23,3 +23,16 @@ Jeder Spieler bekommt pro Runde eine bestimmte Anzahl an AP, mit denen er versch
 Verbrecherbanden können angeheuert werden gewisse unlautere Aktionen auszuführen:
 * **Verprügeln**
 * **Gift- bzw. Brandanschlag**
+
+### Aktionen mit anderen Charakteren
+Um andere Charaktere von etwas zu überzeugen bzw. damit Nichtspieler-Charaktere eine bestimmte Entscheidung treffen, muss folgende Bedingung erfüllt sein:
+`Grundbeliebtheit + temporäre Beliebtheitsmodifikatoren + Drohungswert + Ansehen + Stat-Modifier + NPC-Trait-Modifier + Eigennutzen + temporärer Rundenmodifier > 0`
+
+* **Grundbeliebtheit:** Beeinflusst durch (a) Ähnlichen Eigenschaften, (b) Verwandtschaftsgrad
+* **[[Temporäre Beliebtheitsmodifikatoren:|Spieler]]** Bestechung, Amtswahl, etc.
+* **Drohungswert:** Der Drohungswert berechnet sich aus den gefundenen Beweisen, die ein Spieler über den anderen Charakter besitzt
+* **[[Ansehen:|Spieler]]** u.a. momentanes Amt und richtige Amtsentscheidungen
+* **Stat-Modifier:** Bei selbst vorgebrachten Angeboten(bzw. allem was mündlich abläuft) Auswirkungen der Rhetorik-Fähigkeit
+* **PC-Trait-Modifier:** Jeder NPC hat einen [[Trait|Spieler]] inne, der jeweils bestimmte Entscheidungen beeinflusst
+* **Eigennutzen:** Welchen Nutzen der Charakter selbst aus der Aktion zieht: frei gewordenes Amt, unliebsamer Konkurrent ausgeschaltet, Straffälligkeit
+* **Temporärer Rundenmodifier:** Jede Runde wird ein Zufallsmodifier pro Charakter-Charakter-Beziehung "ausgewürfelt"; Umsetzung über Seid aus `characterId1`, `characterId2` und `roundCount`
