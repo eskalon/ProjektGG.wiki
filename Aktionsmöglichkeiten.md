@@ -33,7 +33,7 @@ Verbrecherbanden können angeheuert werden gewisse unlautere Aktionen auszuführ
 
 ### Aktionen mit anderen Charakteren
 Um andere Charaktere von etwas zu überzeugen bzw. damit Nichtspieler-Charaktere eine bestimmte Entscheidung treffen, muss folgende Bedingung erfüllt sein:
-`Grundbeliebtheit + temporäre Beliebtheitsmodifikatoren + Drohungswert + Ansehen + Stat-Modifier + NPC-Trait-Modifier + Eigennutzen + temporärer Rundenmodifier > 0`
+`Grundbeliebtheit + temporäre Beliebtheitsmodifikatoren + Drohungswert + Ansehen + Stat-Modifier + NPC-Trait-Modifier + Eigennutzen + Schwierigkeitsmodifier + temporärer Rundenmodifier > 0`
 
 * **Grundbeliebtheit:** Beeinflusst durch (a) Ähnlichen Eigenschaften, (b) Verwandtschaftsgrad
 * **[[Temporäre Beliebtheitsmodifikatoren:|Spieler]]** Bestechung, Amtswahl, etc.
@@ -42,4 +42,5 @@ Um andere Charaktere von etwas zu überzeugen bzw. damit Nichtspieler-Charaktere
 * **Stat-Modifier:** Bei selbst vorgebrachten Angeboten(bzw. allem was mündlich abläuft) Auswirkungen der Rhetorik-Fähigkeit
 * **PC-Trait-Modifier:** Jeder NPC hat einen [[Trait|Spieler]] inne, der jeweils bestimmte Entscheidungen beeinflusst
 * **Eigennutzen:** Welchen Nutzen der Charakter selbst aus der Aktion zieht: frei gewordenes Amt, unliebsamer Konkurrent ausgeschaltet, Straffälligkeit
+* **Schwierigkeitsmodifier:** Ein kleiner Modifier, der sich aus der Spiel-Schwierigkeit ergibt
 * **Temporärer Rundenmodifier:** Jede Runde wird ein Zufallsmodifier pro Charakter-Charakter-Beziehung "ausgewürfelt"; Umsetzung über Seid aus `characterId1`, `characterId2` und `roundCount`
