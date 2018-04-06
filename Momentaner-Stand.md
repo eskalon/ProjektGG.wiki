@@ -1,3 +1,5 @@
+Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um dann im Anschluss in einer gleichsam iterativen Arbeitsweise Stück für Stück die Gameplay-Funktionen zu implementieren.
+
 ### Technische Grundlagen
 - [x] Screen Management
 - [x] Automatisches Asset-Loading
