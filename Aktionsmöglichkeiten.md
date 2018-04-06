@@ -24,7 +24,7 @@ Jeder Spieler bekommt pro Runde eine bestimmte Anzahl an AP, mit denen er versch
 * Halten einer Rede auf dem **Marktplatz**: Verbessert die Beziehung zu den anderen Stadtbewohnern
 * Schmähgedichte ans **Schwarze Brett** heften
 * Beichte in der **Kirche**
-* Auf einem *abgelegenen Waldstück* können Wagemutige Hexerei praktizieren -> Items und Statuseffekte (für sich und andere)
+* Auf einem **abgelegenen Waldstück** können Wagemutige Hexerei praktizieren -> Items und Statuseffekte (für sich und andere)
 
 ### Zwielichtiges Eck
 Verbrecherbanden können angeheuert werden gewisse unlautere Aktionen auszuführen:
