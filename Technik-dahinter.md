@@ -1,1 +1,3 @@
-ProjektGG ist in Java geschrieben und verwendet das [libGDX](https://libgdx.badlogicgames.com/)-Framework sowie die Physics-Engine [Bullet](http://bulletphysics.org/wordpress/). Für den Netzwerk-Part wird eine angepasste Form von [Kryonet](https://github.com/crykn/kryonet) verwendet.
+ProjektGG ist in Java geschrieben und verwendet das [libGDX](https://libgdx.badlogicgames.com/)-Framework sowie die Physics-Engine [Bullet](http://bulletphysics.org/wordpress/). Für den Netzwerk-Part wird eine angepasste Form der bekannten [Kryonet-Bibliothek](https://github.com/crykn/kryonet) verwendet.
+
+Für QoL-Funktionen in Verbindung mit Java und den EventBus setzen wir auf [Guava](https://github.com/google/guava). Zur JSON-(De)Serialisierung  wird [Gson](https://github.com/google/gson) herangezogen.
