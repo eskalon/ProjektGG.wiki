@@ -13,14 +13,14 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
 
 ### Ausgestaltung des Feature-Scopes
 - [ ] **Item-Liste:**
-   - [ ] Eine (erstmal abschließende) Liste aller verfügbaren Items
+   - [ ] Eine abschließende Liste aller verfügbaren Items
    - [ ] Und ihrer Crafting-Rezepte (inklusive zuständiger Produktionsstätte)
    - [ ] Sowie der Marktstände, an denen sie ge- bzw. verkauft werden
 - [ ] **Professions-Liste:**
-   - [x] Eine Liste aller Professionen
+   - [x] Eine abschließende Liste aller Professionen
    - [ ] Die Ausarbeitung der Professionsnamen (nach jeweiliger Stufe)
 - [ ] **Gebäude-Liste:**
-   - [ ] Eine Liste aller Produktionsgebäude (inklusive Upgrade-Alternativen)
+   - [ ] Eine abschließende Liste aller Produktionsgebäude (inklusive Upgrade-Alternativen)
 - [ ] Das Hexerei-System fertig ausarbeiten
 
 <br>
