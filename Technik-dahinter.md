@@ -1,0 +1,1 @@
+ProjektGG ist in Java geschrieben und verwendet das [libGDX](https://libgdx.badlogicgames.com/)-Framework sowie die Physics-Engine [Bullet](http://bulletphysics.org/wordpress/). Für den Netzwerk-Part wird eine angepasste Form von [Kryonet](https://github.com/crykn/kryonet) verwendet.
