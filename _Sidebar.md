@@ -1,6 +1,7 @@
 # Inhaltsverzeichnis
 * **[[Home]]**
-* **[[Umsetzung|Technik dahinter]]**
+* **[[Momentaner Stand]]**
+* **[[Umsetzung]]**
    * [[Code Style]]
    * [[Einstieg in den Source Code]]
    * [[Entity Handling]]
@@ -9,7 +10,8 @@
    * [[Input-Events]]
    * [[Netzwerkarchitektur]]
    * [[Screens]]
-* **[[Planung|Feature-Überblick]]**
+   * [[Technik dahinter]]
+* **[[Features|Feature-Überblick]]**
    * [[Aktionsmöglichkeiten]]
    * [[Amtsübersicht]]
       * [[Ebene 1 (Bürger)]]
