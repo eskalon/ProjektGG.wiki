@@ -6,7 +6,7 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
 - [x] Ein Lobby-System
 - [x] Grundlagen der Netzwerksynchronisation über RMI
 - [x] Interaktion mit den 3D-Objekten
-- [ ] Ein einfach zu verwendender 3D-Renderer  [WIP]
+- [X] Ein einfach zu verwendender 3D-Renderer  [WIP]
 - [X] Die Entity-Datenstruktur, inkl. JSON-Loading  [WIP]
 
 <br>
