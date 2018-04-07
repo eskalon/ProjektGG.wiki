@@ -7,7 +7,7 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
 - [x] Grundlagen der Netzwerksynchronisation über RMI
 - [x] Interaktion mit den 3D-Objekten
 - [ ] Ein einfach zu verwendender 3D-Renderer  [WIP]
-- [ ] Die Entity-Datenstruktur, inkl. JSON-Loading  [WIP]
+- [X] Die Entity-Datenstruktur, inkl. JSON-Loading  [WIP]
 
 <br>
 
@@ -26,6 +26,7 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
 <br>
 
 ### Umsetzung der Spielmechanics
+- [ ] World Gen
 - [ ] Umsetzung der Produktionsfunktionalität
 - [ ] Umsetzung des Karren-Transports
 - [ ] Umsetzung der Marktsimulation
@@ -53,7 +54,7 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
 - [ ] Erb-Mechanics
 - [ ] Bau von Häusern
 - [ ] Verbesserung von Gebäuden (Nächstes Level, Diebstahlschutz, etc.)
-- [ ] Basic-KI für nicht-menschliche Spieler (!)
+- [ ] Basic-KI für nicht-menschliche _Spieler_ (siehe dazu [gdx-ai](https://github.com/libgdx/gdx-ai))
 - [ ] Religiöser Einfluss auf die Direktiven des Landes-Kabinetts
 - [ ] Zünfte
 
