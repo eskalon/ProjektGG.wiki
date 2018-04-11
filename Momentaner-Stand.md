@@ -3,24 +3,26 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
 ### Technische Grundlagen
 - [x] Screen Management
 - [x] Automatisches Asset-Loading
-- [x] Ein Lobby-System
+- [x] Ein Lobby-System, inklusive Chat-Funktionalität
 - [x] Grundlagen der Netzwerksynchronisation über RMI
+- [x] Synchronisation des Game-Loops
 - [x] Interaktion mit den 3D-Objekten
 - [X] Ein einfach zu verwendender 3D-Renderer
-- [X] Die Entity-Datenstruktur, inkl. JSON-Loading
+- [X] Die Entity-Datenstruktur
+- [X] JSON-Loading der Entities
 
 <br>
 
 ### Ausgestaltung des Feature-Scopes
 - [ ] **Item-Liste:**
-   - [ ] Eine abschließende Liste aller verfügbaren Items
+   - [ ] Eine _abschließende_ Liste aller verfügbaren Items
    - [ ] Und ihrer Crafting-Rezepte (inklusive zuständiger Produktionsstätte)
    - [ ] Sowie der Marktstände, an denen sie ge- bzw. verkauft werden
 - [ ] **Professions-Liste:**
-   - [x] Eine abschließende Liste aller Professionen
+   - [x] Eine _abschließende_ Liste aller Professionen
    - [ ] Die Ausarbeitung der Professionsnamen (nach jeweiliger Stufe)
 - [ ] **Gebäude-Liste:**
-   - [ ] Eine abschließende Liste aller Produktionsgebäude (inklusive Upgrade-Alternativen)
+   - [ ] Eine _abschließende_ Liste aller Produktionsgebäude (inklusive Upgrade-Alternativen)
 - [ ] Das Hexerei-System fertig ausarbeiten
 
 <br>
@@ -30,8 +32,8 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
 - [ ] Umsetzung der Produktionsfunktionalität
 - [ ] Umsetzung des Karren-Transports
 - [ ] Umsetzung der Marktsimulation
-- [ ] Benutzung von geeigneten Items
-- [ ] Umsetzung der grundlegenden Hausfunktionen (Skill-Verbesserung, Meistergrad-Upgrade)
+- [ ] Benutzung von geeigneten Items (Amulette, Tränke, etc.)
+- [ ] Umsetzung der grundlegenden In-House-Funktionen (Skill-Verbesserung, Meistergrad-Upgrade)
 - [ ] Charakter-Interaktionsmöglichkeiten (Heiraten)
 - [ ] Ämter
    - [ ] Wahlen
@@ -42,6 +44,7 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
    - [ ] Insb. auch durch das Anheuern von Schlägern
    - [ ] Bespitzelungssystem
    - [ ] Gerichtsverhandlungen
+- [ ] Steuer-System
 - [ ] Sozialstatus
    - [ ] Erlangen/Verleihen des Status
    - [ ] SO-Privilegien
@@ -49,7 +52,6 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
    - [ ] Hexerei
    - [ ] Beichte & Konvertieren
    - [ ] Schmähgedichte, Rede halten
-- [ ] Steuer-System
 - [ ] Auswirkungen von Alter und Gesundheit -> Tod
 - [ ] Erb-Mechanics
 - [ ] Bau von Häusern
