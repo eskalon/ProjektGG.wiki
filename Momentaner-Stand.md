@@ -6,10 +6,11 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
 - [x] Ein Lobby-System, inklusive Chat-Funktionalität
 - [x] Grundlagen der Netzwerksynchronisation über RMI
 - [x] Synchronisation des Game-Loops
+- [x] Update Ticks
 - [x] Interaktion mit den 3D-Objekten
-- [X] Ein einfach zu verwendender 3D-Renderer
-- [X] Die Entity-Datenstruktur
-- [X] JSON-Loading der Entities
+- [x] Ein einfach zu verwendender 3D-Renderer
+- [x] Die Entity-Datenstruktur
+- [x] JSON-Loading der Entities
 
 <br>
 
@@ -17,12 +18,12 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
 - [ ] **Item-Liste:**
    - [ ] Eine _abschließende_ Liste aller verfügbaren Items
    - [ ] Und ihrer Crafting-Rezepte (inklusive zuständiger Produktionsstätte)
-   - [ ] Sowie der Marktstände, an denen sie ge- bzw. verkauft werden
+   - [ ] Sowie der Marktstände, an denen sie ge- bzw. verkauft werden können
 - [ ] **Professions-Liste:**
    - [x] Eine _abschließende_ Liste aller Professionen
    - [ ] Die Ausarbeitung der Professionsnamen (nach jeweiliger Stufe)
 - [ ] **Gebäude-Liste:**
-   - [ ] Eine _abschließende_ Liste aller Produktionsgebäude (inklusive Upgrade-Alternativen)
+   - [ ] Eine _abschließende_ Liste aller Produktionsgebäude (inklusive Upgrade-Stufen)
 - [ ] Das Hexerei-System fertig ausarbeiten
 
 <br>
@@ -33,8 +34,8 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
 - [ ] Umsetzung des Karren-Transports
 - [ ] Umsetzung der Marktsimulation
 - [ ] Benutzung von geeigneten Items (Amulette, Tränke, etc.)
-- [ ] Umsetzung der grundlegenden In-House-Funktionen (Skill-Verbesserung, Meistergrad-Upgrade)
-- [ ] Charakter-Interaktionsmöglichkeiten (Heiraten)
+- [ ] Umsetzung der grundlegenden In-House-Funktionen (Skill-Verbesserung, Meistergrad-Upgrade, etc.)
+- [ ] Charakter-Interaktionsmöglichkeiten (Heiraten, Bestechen, etc.)
 - [ ] Ämter
    - [ ] Wahlen
    - [ ] Ämterprivilegien
@@ -55,7 +56,7 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
 - [ ] Auswirkungen von Alter und Gesundheit -> Tod
 - [ ] Erb-Mechanics
 - [ ] Bau von Häusern
-- [ ] Verbesserung von Gebäuden (Nächstes Level, Diebstahlschutz, etc.)
+- [ ] Verbesserung von Gebäuden (Nächste Ausbaustufe sowie kleinere Verbesserungen wie Diebstahlschutz, etc.)
 - [ ] Basic-KI für nicht-menschliche _Spieler_ (siehe dazu [gdx-ai](https://github.com/libgdx/gdx-ai))
 - [ ] Religiöser Einfluss auf die Direktiven des Landes-Kabinetts
 - [ ] Zünfte
