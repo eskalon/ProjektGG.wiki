@@ -4,7 +4,7 @@ Der verwendete Formatierungsstil für den Code ist **Eclipse 2.1**. Das bedeutet
 
 <br>
 
-Als File Encoding wird **UTF-8** als Line Delimiter **Unix** verwendet.
+Als File Encoding wird **UTF-8**, als Line Delimiter **Unix** verwendet.
 
 <br>
 
