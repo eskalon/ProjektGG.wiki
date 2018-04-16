@@ -4,7 +4,7 @@ Der verwendete Formatierungsstil für den Code ist **Eclipse 2.1**. Das bedeutet
 
 <br>
 
-![](https://pewn.de/image/users/damios/files/sample_formatting.png)
+![](https://www.dropbox.com/s/zgc4aiyrgf72cm1/sample_formatting.png?raw=1)
 
 <br>
 
