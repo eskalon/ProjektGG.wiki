@@ -4,6 +4,10 @@ Der verwendete Formatierungsstil für den Code ist **Eclipse 2.1**. Das bedeutet
 
 <br>
 
+![](https://pewn.de/image/users/damios/files/sample_formatting.png)
+
+<br>
+
 Als File Encoding wird **UTF-8**, als Line Delimiter **Unix** verwendet.
 
 <br>
