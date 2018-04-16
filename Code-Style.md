@@ -2,9 +2,8 @@
 Der verwendete Formatierungsstil für den Code baut auf dem built-in Style von **Eclipse** auf. Wesentliche Punkte sind folgende:
 * Indentation: **Tabs**
 * Maximum line width: **80**
-* Blank lines before first declaration within class: **1**
 
-Ein Profil für Eclipse kann [hier](https://www.dropbox.com/s/tj4eyblc8ecwdjs/code_style_profile.xml?dl=0) heruntergeladen werden.
+Ein Profil für Eclipse kann [hier](https://www.dropbox.com/s/j2tkak1dbqr3nu8/eclipse_formatter_profile.xml?dl=0) heruntergeladen werden.
 
 <br>
 
