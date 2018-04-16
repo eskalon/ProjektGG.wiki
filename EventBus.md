@@ -1,4 +1,13 @@
-Damit Ereignisse nicht umständlich über Listener-Interfaces und [Anonyme Klassen](https://docs.oracle.com/javase/tutorial/java/javaOO/anonymousclasses.html) ausgeliefert werden müssen, verwendet ProjektGG den [`EventBus`](https://github.com/google/guava/wiki/EventBusExplained) von [Guava](https://github.com/google/guava). Die Screen-Klassen registrieren sich dazu automatisch beim aktiv werden als momentaner Subscriber (und "unregistrieren" sich hinterher auch wieder):
+Damit Ereignisse nicht umständlich über Listener-Interfaces und [Anonyme Klassen](https://docs.oracle.com/javase/tutorial/java/javaOO/anonymousclasses.html) ausgeliefert werden müssen, verwendet ProjektGG den [`EventBus`](https://github.com/google/guava/wiki/EventBusExplained) von [Guava](https://github.com/google/guava). 
+
+<br>
+
+![](https://raw.githubusercontent.com/greenrobot/EventBus/master/EventBus-Publish-Subscribe.png)
+> ###### Ein Event wird zunächst gepostet, um dann im Anschluss vom Event-Bus an die registrierten Subscriber weitergegeben zu werden. Quelle: [greenrobot.org](https://raw.githubusercontent.com/greenrobot/EventBus/master/EventBus-Publish-Subscribe.png)
+
+<br>
+
+Die Screen-Klassen registrieren sich dazu automatisch beim aktiv werden als momentaner Subscriber (und "unregistrieren" sich hinterher auch wieder):
 ```java
 @Override
 public void show() {
@@ -10,6 +19,8 @@ public void hide() {
 	game.getEventBus().unregister(this);
 }
 ```
+
+
 
 <br>
 
