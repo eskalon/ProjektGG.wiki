@@ -13,7 +13,7 @@ Ein Profil für Eclipse kann [hier](https://www.dropbox.com/s/j2tkak1dbqr3nu8/ec
 
 ### File Encoding
 
-Als File Encoding wird **UTF-8**, als Line Delimiter **Unix** verwendet. Beides kann in Eclipse nach einem Rechtsklick auf das jeweilige Projekt und `Properties` > `Resource` festgelegt werden.
+Als File Encoding wird **UTF-8**, als Line Delimiter **Unix** verwendet. Beides kann in Eclipse nach einem Rechtsklick auf das jeweilige Projekt unter `Properties` > `Resource` festgelegt werden.
 
 <br>
 
