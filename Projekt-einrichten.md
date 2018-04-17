@@ -27,7 +27,7 @@ Das Repository auf Github wird über SSH geclont. Dazu muss ein lokaler SSH-Key 
 2. In diesem Repositories-Fenster auf das _Clone a git repository..._-Icon (am grünen Pfeil erkennbar) drücken 
 3. Folgenden String in das URI-Feld kopieren: `git@github.com:eskalon/ProjektGG.git`. Dadurch wird das ProjektGG-Repo über SSH geklont
 4. In der _Branch Selection_, die über einen Klick auf `Next` erscheint, einen Haken vor `master` setzen. Dadurch wird der master-Branch des Repositories geclont. Auf `Next` klicken.
-5. Im nun erscheinenden _Local Destination_-Dialog ein lokales Verzeichnis für den Git-Klon auswählen. Unten im _Configuration_-Teil als _Remote name_ `orgin` eingeben. Das ist in Zukunft der Name für das Ursprungs-Repository auf Github. Auf `Finish` klicken.
+5. Im nun erscheinenden _Local Destination_-Dialog ein lokales Verzeichnis für den Git-Klon auswählen. Unten im _Configuration_-Teil als _Remote name_ `origin` eingeben. Das ist in Zukunft der Name für das Ursprungs-Repository auf Github. Auf `Finish` klicken.
 
 ### Das Projekt importieren
 1. Nun unter `File` > `Import...` > `Gradle` > `Existing Gradle Project` auswählen. [Gradle](https://gradle.org/) ist das Build Tool, über das ProjektGG seine Abhängigkeiten handhabt und auch gepackt wird.
