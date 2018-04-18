@@ -51,3 +51,5 @@ Falls Eclipse keine lokale Java 9-Laufzeitumgebung bekannt ist, muss diese einge
 2. Beim ersten Start fragt Elipse nach der richtigen Main-Klasse. Hier muss _DesktopLauncher_ ausgewählt werden
 3. Ferner muss noch die _Run Configuration_ angepasst werden. Dazu nach einem Rechtsklick auf das _ProjektGG-desktop_-Projekt `Run As` > `Run Configurations...` auswählen
 4. Anschließend muss im _Arguments_-Tab das richtige _Working directory_ ausgewählt werden. Das klappt durch einen Klick auf `Other` > `Workspace...` > `ProjektGG-core` > `assets`
+
+Anschließend sollte noch der [[Code Style]] des Projekts in der IDE eingerichtet werden.
