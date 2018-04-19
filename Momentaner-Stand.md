@@ -7,6 +7,7 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
 - [x] Grundlagen der Netzwerksynchronisation über RMI
 - [x] Synchronisation des Game-Loops
 - [x] Update Ticks
+- [x] Grundlage des Game Processings in Systemen
 - [x] Interaktion mit den 3D-Objekten
 - [x] Ein einfach zu verwendender 3D-Renderer
 - [x] Die Entity-Datenstruktur
@@ -53,7 +54,7 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
    - [ ] Hexerei
    - [ ] Beichte & Konvertieren
    - [ ] Schmähgedichte, Rede halten
-- [ ] Auswirkungen von Alter und Gesundheit -> Tod
+- [x] Auswirkungen von Alter und Gesundheit -> Tod
 - [ ] Erb-Mechanics
 - [ ] Bau von Häusern
 - [ ] Verbesserung von Gebäuden (Nächste Ausbaustufe sowie kleinere Verbesserungen wie Diebstahlschutz, etc.)
