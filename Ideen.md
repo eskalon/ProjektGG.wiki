@@ -16,4 +16,4 @@ Zünfte sind Vereinigungen von Handwerkern, treten aber letztlich nur in einigen
 * Der Inhaber einer Profession mit dem jeweils höchsten Handwerkskunst-Wert ist Zunftmeister und verfügt damit über besondere Aktionen. Das Amt wird erst nach dem Tod des momentanen Zunftmeisters neu besetzt.
 
 ### Map-Editor
-Um das Erstellen von Maps zu erleichter und zu Veranschaulichen ist ein Map Editor unerlässlich. Ohne wird das Erstellen einer Map ein sehr aufwendiger und langer Prozess.
+Um das Erstellen von Maps zu erleichtern, ist es geplant, einen simplen Map-Editor bereitzustellen. Wesentliche Funktionen sind letztlich nur das Platzieren von Gebäuden und Props sowie der Export dieser Daten in das entsprechende JSON-Format von ProjektGG.
