@@ -32,7 +32,7 @@
 <br>
 
 ### Umsetzung der Spielmechanics
-- [ ] World Gen
+- [ ] World Gen [WIP]
 - [ ] Umsetzung der Produktionsfunktionalität
 - [ ] Umsetzung des Karren-Transports
 - [ ] Umsetzung der Marktsimulation
@@ -48,9 +48,9 @@
    - [ ] Insb. auch durch das Anheuern von Schlägern
    - [ ] Bespitzelungssystem
    - [ ] Gerichtsverhandlungen
-- [ ] Steuer-System
+- [ ] Steuer-System [WIP]
 - [ ] Sozialstatus
-   - [ ] Erlangen/Verleihen des Status
+   - [ ] Erlangen/Verleihen des Status [WIP]
    - [ ] SO-Privilegien
 - [ ] Sonstige Interaktionsmöglichkeiten
    - [ ] Hexerei
