@@ -1,4 +1,6 @@
-Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um dann im Anschluss in einer gleichsam iterativen Arbeitsweise Stück für Stück die Gameplay-Funktionen zu implementieren.
+**Nachdem nun die technischen Grundlagen für das Projekt gelegt wurden, ist unser nächstes Ziel in einer iterativen Arbeitsweise die einzelnen Spielmechaniken einzubauen. Zeitgleich arbeiten wir daran, den Feature-Scope in seiner abschließenden Fassung auszuarbeiten.**
+
+<br>
 
 ### Technische Grundlagen
 - [x] Screen Management
@@ -55,7 +57,7 @@ Momentanes Ziel ist es, die technischen Grundlagen für das Projekt zu legen, um
    - [ ] Beichte & Konvertieren
    - [ ] Schmähgedichte, Rede halten
 - [x] Auswirkungen von Alter und Gesundheit -> Tod
-- [ ] Erb-Mechanics
+- [ ] Erb-Mechanics [WIP]
 - [ ] Bau von Häusern
 - [ ] Verbesserung von Gebäuden (Nächste Ausbaustufe sowie kleinere Verbesserungen wie Diebstahlschutz, etc.)
 - [ ] Basic-KI für nicht-menschliche _Spieler_ (siehe dazu [gdx-ai](https://github.com/libgdx/gdx-ai))
