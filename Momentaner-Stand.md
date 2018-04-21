@@ -5,6 +5,7 @@
 ### Technische Grundlagen
 - [x] Screen Management
 - [x] Automatisches Asset-Loading
+- [x] Ein grundlegendes UI
 - [x] Ein Lobby-System, inklusive Chat-Funktionalität
 - [x] Grundlagen der Netzwerksynchronisation über RMI
 - [x] Synchronisation des Game-Loops
@@ -32,7 +33,7 @@
 <br>
 
 ### Umsetzung der Spielmechanics
-- [ ] World Gen [WIP]
+- [ ] World Gen **[WIP]**
 - [ ] Umsetzung der Produktionsfunktionalität
 - [ ] Umsetzung des Karren-Transports
 - [ ] Umsetzung der Marktsimulation
@@ -48,16 +49,16 @@
    - [ ] Insb. auch durch das Anheuern von Schlägern
    - [ ] Bespitzelungssystem
    - [ ] Gerichtsverhandlungen
-- [ ] Steuer-System [WIP]
+- [ ] Steuer-System **[WIP]**
 - [ ] Sozialstatus
-   - [ ] Erlangen/Verleihen des Status [WIP]
+   - [ ] Erlangen/Verleihen des Status **[WIP]**
    - [ ] SO-Privilegien
 - [ ] Sonstige Interaktionsmöglichkeiten
    - [ ] Hexerei
    - [ ] Beichte & Konvertieren
    - [ ] Schmähgedichte, Rede halten
 - [x] Auswirkungen von Alter und Gesundheit -> Tod
-- [ ] Erb-Mechanics [WIP]
+- [ ] Erb-Mechanics **[WIP]**
 - [ ] Bau von Häusern
 - [ ] Verbesserung von Gebäuden (Nächste Ausbaustufe sowie kleinere Verbesserungen wie Diebstahlschutz, etc.)
 - [ ] Basic-KI für nicht-menschliche _Spieler_ (siehe dazu [gdx-ai](https://github.com/libgdx/gdx-ai))
@@ -67,14 +68,14 @@
 <br>
 
 ### Assets
-- [ ] **Modelle der Wohnhäuser-Stufen**
-- [ ] **Modelle der öffentlichen Gebäude:**
+- [ ] Modelle der Wohnhäuser-Stufen
+- [ ] Modelle der öffentlichen Gebäude:
    - [ ] Rathaus
    - [ ] Marktplatz
    - [ ] Gefängis
    - [ ] Zunfthaus 
    - [ ] Finsteres Eck in der Stadt
-- [ ] **Modelle der Produktionsgebäude**
-- [ ] **Die Item-Texturen**
-- [ ] **Verschiedene City Props**, insb. viele Bäume (für den Wald)
-- [ ] **Ein vollständiger UI-Skin** [WIP]
+- [ ] Modelle der Produktionsgebäude
+- [ ] Die Item-Texturen
+- [ ] Verschiedene City Props, insb. viele Bäume (für den Wald)
+- [ ] Ein vollständiger UI-Skin **[WIP]**
