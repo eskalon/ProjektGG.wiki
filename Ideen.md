@@ -1,4 +1,6 @@
-Hier finden sich all die Ideen, die, ohne sie groß weiter auszuführen, für einen späteren Zeitpunkt der Entwicklung aufgehoben und in Erinnerung gehalten werden sollen.
+**Hier finden sich all die Ideen, die, ohne sie groß weiter auszuführen, für einen späteren Zeitpunkt der Entwicklung aufgehoben und in Erinnerung gehalten werden sollen.**
+
+<br>
 
 * Ausgefeilte Ehepartner-Wahl:
    * Geschenke eher an die Eltern, da diese auch zwangsverheiraten können
@@ -16,4 +18,4 @@ Zünfte sind Vereinigungen von Handwerkern, treten aber letztlich nur in einigen
 * Der Inhaber einer Profession mit dem jeweils höchsten Handwerkskunst-Wert ist Zunftmeister und verfügt damit über besondere Aktionen. Das Amt wird erst nach dem Tod des momentanen Zunftmeisters neu besetzt.
 
 ### Map-Editor
-Um das Erstellen von Maps zu erleichtern, ist es geplant, einen simplen Map-Editor bereitzustellen. Wesentliche Funktionen sind letztlich nur das Platzieren von Gebäuden und Props sowie der Export dieser Daten in das entsprechende JSON-Format von ProjektGG.
+Um das Erstellen von Maps zu erleichtern, ist es geplant, einen simplen Map-Editor bereitzustellen. Wesentliche Funktionen sind letztlich nur das Platzieren von Gebäuden und Props sowie der Export dieser Daten in das entsprechende JSON-Format von ProjektGG. Außerdem soll der Map-Editor das generieren der Minimap-Textur übernehmen.
