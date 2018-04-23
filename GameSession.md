@@ -1,10 +1,10 @@
 Die eigentliche Arbeit des Spiels läuft in den `GameSession`-Klassen ab. Die Mutterklasse `GameSession` wird von `SlaveSession` für den Clienten und von `AuthoritativeSession` für den Server erweitert.
 
 ### `GameSession`
-Die `GameSession`-Klasse selbst hat zwei Aufgaben: (a) das Updaten des Runden-Timers und (b) das Beinhalten des momentanen Spielstandes.
+Die `GameSession`-Klasse selbst hat drei Aufgaben: (a) das Updaten des Runden-Timers, (b) das Beinhalten des momentanen Spielstandes und (c) das Verarbeiten des Spiels.
 
 Die `update()`-Methode ermittelt zuerst das Zeit-Delta seit dem letzten update()-Aufruf. Dieses Delta wird dann zur Lauf-Zeit der momentanen Runde (`currentRoundTime`) addiert. Anschließend wird überprüft, ob die Runde um ist, d.h. die Laufzeit der momentanen Runde größer als die Dauer einer Runde ist (`currentRoundTime >= ROUND_DURATION`). Ist das der Fall, so wird grundsätzlich _true_ zurückgegeben. Allerdings wird noch über ein Flag (`waitingForNextRound`) sichergestellt, dass _true_ nur einmal pro Runde zurückgegeben wird. Um das Flag zu resetten, muss die `startNextRound()`-Methode aufgerufen werden.
-Ist die Runde noch nicht vorbei, so wird die `update(long)`-Methode (man beachte den Parameter!) aufgerufen. Diese muss allerdings erst von den Child-Klassen implementiert werden.
+Ist die Runde noch nicht vorbei, so wird die vergangene Zeit zunächst in Ticks umgerechnet. Ticks sind die Zeiteinheiten nach denen ein Verarbeitungsschritt stattfindet. Bei normaler Spielgeschwindigkeit gibt es pro Sekunde 10 Ticks, d.h. die `fixedUpdate()`-Methode, in der die Verarbeitung des Spiels stattfindet, wird 10 mal pro Sekunde aufgerufen. Wie das Game Processing in der `fixedUpdate()`-Methode abläuft, wird im nächsten Eintrag näher beschrieben.
 
 ``` java
 /**
@@ -30,7 +30,13 @@ public synchronized boolean update() {
 		}
 	} else {
 		// Runde läuft noch
-		update(delta);
+		updateTime += delta;
+
+		if (updateTime >= TICK_DURATION) {
+			updateTime -= TICK_DURATION;
+			currentTick++;
+			fixedUpdate();
+		}
 	}
 
 	return false;
@@ -40,10 +46,16 @@ public synchronized boolean update() {
  * Called after a round ended to start the next round.
  */
 protected synchronized void startNextRound() {
+        // resets the round timer
 	currentRound++;
 	currentRoundTime = 0;
 	lastTime = System.currentTimeMillis();
 	waitingForNextRound = false;
+
+	// resets the tick counter
+	currentTick = 0;
+
+	// [...]
 }
 ```
 
@@ -126,7 +138,4 @@ Die beiden Klassen, die das tatsächliche Networking, also das Aufsetzen von Cli
 <br>
 
 ### Wie geht's weiter 
-Weitere Informationen zur Umsetzung des Spiels sind u.a. hier zu finden:
-* **[[Entity Handling:|Entity Handling]]** Wo und wie werden die einzelnen Game-Entities gehandhabt?
-* **[[EventBus:|EventBus]]** Wie wird mit Callbacks umgegangen, v.a. wenn diese auf den Render-Thread zugreifen müssen?
-* **[[Input-Events:|Input-Events|]]** Wie können Input-Events abgefangen und verarbeitet werden?
+Wie das Processing des Spiels innerhalb der `fixedUpdate()`-Methode abläuft, wird [[hier|Game Processing]] erläutert.
