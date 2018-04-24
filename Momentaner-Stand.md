@@ -8,7 +8,7 @@
 - [x] Ein grundlegendes UI
 - [x] Ein Lobby-System, inklusive Chat-Funktionalität
 - [x] Grundlagen der Netzwerksynchronisation über RMI
-- [x] Synchronisation des Game-Loops
+- [x] Synchronisation des Game-Loops, auch mit verschiedenen Geschwindigkeiten
 - [x] Update Ticks
 - [x] Grundlage des Game Processings in Systemen
 - [x] Interaktion mit den 3D-Objekten
