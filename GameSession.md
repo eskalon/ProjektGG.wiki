@@ -132,6 +132,10 @@ Hätte ein weiterer Client D in letzter Sekunde das Haus gelöscht (bevor es fat
 
 <br>
 
+**Die Faustregel ist hier: Wird ein Entity-Wert (bspw. das Geld eines Spielers) geändert, so geschieht das nur über RMI, geht also immer vom Server aus.**
+
+<br>
+
 ### `GameServer` und `NetworkHandler` 
 Die beiden Klassen, die das tatsächliche Networking, also das Aufsetzen von Client und Server über Kryonet sowie den Verbindungsvorgang zwischen den beiden übernehmen, sind `GameServer` auf der Server-Seite und `NetworkHandler` auf der Client-Seite.
 
