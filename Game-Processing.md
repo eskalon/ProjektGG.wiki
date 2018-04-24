@@ -6,6 +6,8 @@ Die `fixedUpdate()`-Methode der `GameSession`-Klasse ist der Ort, an dem die Ver
 ### `ProcessingSystem`
 [ProcessingSystems, #isProcessedContinuously(), Tick-Rate]
 
+**Auch für die ProcessingSystems gilt: Veränderungen von Entity-Werten werden nur auf Server-Seite vorgenommen. Anschließend werden diese Änderungen dann über RMI synchronisiert. Ausnahme ist nur das RoundEndSystem (s.u.). Damit bleibt für die Client-Systeme nur wenig Raum: Im Wesentlichen weisen diese nur auf Ereignisse oder Interaktionsmöglichkeiten hin, ohne direkte Auswirkungen zu haben (bspw. eine Notification, wenn ein neues Amt frei ist).**
+
 <br>
 
 ### `RoundEndSystem`
