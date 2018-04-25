@@ -2,7 +2,16 @@
 
 <br>
 
-### Technische Grundlagen
+## Technische Grundlagen
+
+Die technischen Grundlagen sind im wesentlichen abgeschlossen und umfassen als wichtigste Punkte:
+* Die komplette Netzwerkarchitektur, inklusive Lobby-System (durch das Spieler ein Spiel hosten und andere Spieler dann diesem beitreten können) und Synchronisation von Spieleraktionen (d.h. wenn ein Spieler eine Aktion durchführt, kann diese zu anderen Nutzern synchronisiert werden)
+* Einen einfach zu verwendenden 3D-Renderer, der auch die Interaktion mit 3D-Objekten auf dem Bildschirm erlaubt (wodurch mit den Gebäuden in der Stadt interagiert werden kann)
+* Die Entity-Datenstruktur (d.h. wie das Spiel unter der Haube aufgebaut ist), inklusive Laden der Entities über JSON, was es auch den Nicht-Programmierern in unserem Team erlaubt, die relevanten Spielwerte anzupassen
+* Die Grundlagen für das GameProcessing, d.h. wie der Update-Loop abläuft (mit variablen Geschwindigkeiten), in welchen Intervallen bestimmte Aufgaben erledigt werden und wie das ganze synchron zum Server abläuft
+
+<br>
+
 - [x] Screen Management
 - [x] Automatisches Asset-Loading
 - [x] Ein grundlegendes UI
@@ -18,7 +27,12 @@
 
 <br>
 
-### Ausgestaltung des Feature-Scopes
+## Ausgestaltung des Feature-Scopes
+
+Bevor einige Funktionen vollständig implementiert werden können, ist es nötig, den entsprechenden Feature-Scope abschließend auszugestalten. Die meisten Listen liegen bereits in Entwurfs-Form vor, müssen allerdings an einigen Ecken noch abgerundet werden.
+
+<br>
+
 - [ ] **Item-Liste:**
    - [ ] Eine _abschließende_ Liste aller verfügbaren Items
    - [ ] Und ihrer Crafting-Rezepte (inklusive zuständiger Produktionsstätte)
@@ -32,7 +46,12 @@
 
 <br>
 
-### Umsetzung der Spielmechanics
+## Umsetzung der Spielmechanics
+
+Die Spielmechanics umzusetzen ist der eigentliche Kern der Entwicklung von ProjektGG. Diese Umsetzung läuft Hand in Hand mit der Entwicklung des UIs, damit die implementierten Funktionen den Nutzern auch zugänglich gemacht werden können. Gleichwohl in der unten stehenden Liste bislang nur wenige Punkte abgehackt sind, ist u.a. durch die Umsetzung der Entity-Datenstruktur und die damit verbundenen "Denkarbeit" bereits in vielen Bereichen wichtige Vorarbeit geleistet worden, sodass eine Implementierung letztlich nur noch von der Umsetzung der entsprechenden UI-Bereiche abhängt.  
+
+<br>
+
 - [ ] World Gen **[WIP]**
 - [ ] Umsetzung der Produktionsfunktionalität
 - [ ] Umsetzung des Karren-Transports
@@ -67,7 +86,12 @@
 
 <br>
 
-### Assets
+## Assets
+
+Im Gleichlauf zur restlichen Entwicklung wird an den Assets und damit hauptsächlich den 3D-Modellen für die Stadt gearbeitet.
+
+<br>
+
 - [ ] Modelle der Wohnhäuser-Stufen
 - [ ] Modelle der öffentlichen Gebäude:
    - [ ] Rathaus
