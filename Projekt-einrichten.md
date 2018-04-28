@@ -48,9 +48,9 @@ Falls Eclipse keine lokale Java 9-Laufzeitumgebung bekannt ist, muss diese einge
 ## Github-Account in Eclipse einrichten
 Damit die Commits auf Github dem richtigen Nutzer zugeordnet werden können, ist es notwendig, seinen Commit-Email in Eclipse richtig einzustellen. Das geht unter `Window` > `Preferences` > `Team` > `Git` > `Configuration`. Über  `Add Entry...` müssen dort die folgenden zwei Einträge hinzugefügt werden:
 * **Key:** "user.email"\
- **Value:** "GIHTUB_USER_NAME@users.noreply.github.com"
+ **Value:** "[GITHUB_USER_NAME]@users.noreply.github.com"
 * **Key:** "user.name"\
- **Value:** "GIHTUB_USER_NAME"
+ **Value:** "[GIHTUB_USER_NAME]"
 
 <br>
 
