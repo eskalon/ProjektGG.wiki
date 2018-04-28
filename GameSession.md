@@ -136,8 +136,8 @@ Hätte ein weiterer Client D in letzter Sekunde das Haus gelöscht (bevor es fat
 
 <br>
 
-### `GameServer` und `NetworkHandler` 
-Die beiden Klassen, die das tatsächliche Networking, also das Aufsetzen von Client und Server über Kryonet sowie den Verbindungsvorgang zwischen den beiden übernehmen, sind `GameServer` auf der Server-Seite und `NetworkHandler` auf der Client-Seite.
+### `GameServer` und `GameClient` 
+Die beiden Klassen, die das tatsächliche Networking, also das Aufsetzen von Client und Server über Kryonet sowie den Verbindungsvorgang zwischen den beiden übernehmen, sind `GameServer` auf der Server-Seite und `GameClient` auf der Client-Seite. Diese beiden Klassen beinhalten auch die jeweilige `GameSession` und sind ihrerseits Variablen von `ProjektGG`.
 
 <br>
 
