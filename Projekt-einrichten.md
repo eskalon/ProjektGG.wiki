@@ -45,6 +45,15 @@ Falls Eclipse keine lokale Java 9-Laufzeitumgebung bekannt ist, muss diese einge
 
 <br>
 
+## Github-Account in Eclipse einrichten
+Damit die Commits auf Github dem richtigen Nutzer zugeordnet werden können, ist es notwendig, seinen Commit-Email in Eclipse richtig einzustellen. Das geht unter `Window` > `Preferences` > `Team` > `Git` > `Configuration`. Über  `Add Entry...` müssen dort die folgenden zwei Einträge hinzugefügt werden:
+* **Key:** "user.email"\
+ **Value:** "GIHTUB_USER_NAME@users.noreply.github.com"
+* **Key:** "user.name"\
+ **Value:** "GIHTUB_USER_NAME"
+
+<br>
+
 ## Das Projekt starten
 1. Um das Projekt zu starten, muss zunächst das _ProjektGG-desktop_-Projekt mit einem Klick auf dieses im _Package-Explorer_ ausgewählt werden. Dann kann die Anwendung mit einem Klick auf den Run-Button gestartet werden:
 ![Das Run-Icon in Eclipse](https://i.stack.imgur.com/3EKdV.png)
