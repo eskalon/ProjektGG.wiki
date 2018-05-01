@@ -1,1 +1,0 @@
-Notification Animation: Banner, das sich von oben nach unten aufrollt
