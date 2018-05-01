@@ -11,6 +11,10 @@
    * Seeweg als möglicher Handelsweg -> Handel mit anderen Städten, besonders für Händler relevant
 * evtl. Geheimgesellschaften wie die Freimaurer (?)
 
+### User-Interface
+Notifications:
+* Banner, das sich von oben nach unten aufrollt
+
 ### Zünfte
 Zünfte sind Vereinigungen von Handwerkern, treten aber letztlich nur in einigen wenigen Situation zu Tage:
 * Stirbt ein Handwerker und hinterlässt dabei nur Schulden, so zahlt die Zunft eine Rente
