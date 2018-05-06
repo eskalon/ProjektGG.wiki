@@ -60,14 +60,14 @@ Die Spielmechanics umzusetzen ist der eigentliche Kern der Entwicklung von Proje
 - [ ] Umsetzung der grundlegenden In-House-Funktionen (Skill-Verbesserung, Meistergrad-Upgrade, etc.)
 - [ ] Charakter-Interaktionsmöglichkeiten (Heiraten, Bestechen, etc.)
 - [ ] Ämter
-   - [ ] Wahlen
+   - [ ] Wahlen **[WIP]**
    - [ ] Ämterprivilegien
    - [ ] Erlass von Gesetzen
 - [ ] Straftatensystem
    - [ ] Straftaten können verübt werden
    - [ ] Insb. auch durch das Anheuern von Schlägern
    - [ ] Bespitzelungssystem
-   - [ ] Gerichtsverhandlungen
+   - [ ] Gerichtsverhandlungen **[WIP]**
 - [ ] Steuer-System **[WIP]**
 - [ ] Sozialstatus
    - [ ] Erlangen/Verleihen des Status **[WIP]**
@@ -94,7 +94,7 @@ Im Gleichlauf zur restlichen Entwicklung wird an den Assets und damit hauptsäch
 
 - [ ] Modelle der Wohnhäuser-Stufen
 - [ ] Modelle der öffentlichen Gebäude:
-   - [ ] Rathaus
+   - [ ] Rathaus **[WIP]**
    - [ ] Marktplatz
    - [ ] Gefängis
    - [ ] Zunfthaus 
