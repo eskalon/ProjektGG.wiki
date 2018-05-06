@@ -17,6 +17,6 @@ Die `fixedUpdate()`-Methode der `GameSession`-Klasse ist der Ort, an dem die Ver
 
 ### Wie geht's weiter 
 Weitere Informationen zur Umsetzung des Spiels sind u.a. hier zu finden:
-* **[[Entity Handling:|Entity Handling]]** Warum verwendet ProjektGG kein ECS?
+* **[[Entity Handling:|Entity Handling]]** Wie werden Entities im Spiel gehandhabt?
 * **[[EventBus:|EventBus]]** Wie wird mit Callbacks umgegangen, v.a. wenn diese auf den Render-Thread zugreifen müssen?
 * **[[Input-Events:|Input-Events|]]** Wie können Input-Events abgefangen und verarbeitet werden?
