@@ -42,6 +42,10 @@ Bevor einige Funktionen vollständig implementiert werden können, ist es nötig
    - [ ] Die Ausarbeitung der Professionsnamen (nach jeweiliger Stufe)
 - [ ] Gebäude-Liste:
    - [ ] Eine _abschließende_ Liste aller Produktionsgebäude (inklusive Upgrade-Stufen)
+- [x] Das Ämtersystem ausarbeiten
+   - [x] Die Ämterhierarchie
+   - [x] Die Privilegien für jedes Amt
+- [ ] Die Sozialstatus fertig ausarbeiten **[WIP]**
 - [ ] Das Hexerei-System fertig ausarbeiten
 
 <br>
@@ -62,7 +66,7 @@ Die Spielmechanics umzusetzen ist der eigentliche Kern der Entwicklung von Proje
 - [ ] Ämter
    - [ ] Wahlen **[WIP]**
    - [ ] Ämterprivilegien
-   - [ ] Erlass von Gesetzen
+   - [ ] Erlass von Gesetzen **[WIP]**
 - [ ] Straftatensystem
    - [ ] Straftaten können verübt werden
    - [ ] Insb. auch durch das Anheuern von Schlägern
@@ -74,7 +78,7 @@ Die Spielmechanics umzusetzen ist der eigentliche Kern der Entwicklung von Proje
    - [ ] SO-Privilegien
 - [ ] Sonstige Interaktionsmöglichkeiten
    - [ ] Hexerei
-   - [ ] Beichte & Konvertieren
+   - [ ] Beichten & Konvertieren
    - [ ] Schmähgedichte, Rede halten
 - [x] Auswirkungen von Alter und Gesundheit -> Tod
 - [ ] Erb-Mechanics **[WIP]**
@@ -92,7 +96,7 @@ Im Gleichlauf zur restlichen Entwicklung wird an den Assets und damit hauptsäch
 
 <br>
 
-- [ ] Modelle der Wohnhäuser-Stufen
+- [ ] Modelle der Wohnhäuser-Stufen **[WIP]**
 - [ ] Modelle der öffentlichen Gebäude:
    - [ ] Rathaus **[WIP]**
    - [ ] Marktplatz
