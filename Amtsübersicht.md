@@ -17,3 +17,11 @@ In die Ämterlaufbahn einzusteigen macht neben der vielfältigen Berufswelt den 
 * Auf Landesebene werden Absetzungsanträge allein vom Landesherren entschieden.
 * Bürgermeister und Vorsitzender Richter haben eine Amtszeit von 3 bzw. 5 Jahren. D.h. nach dieser Zeitspanne verlieren sie das Amt automatisch und es wird neu ausgeschrieben. Die bisherigen Amtsinhaber können sich aber erneut bewerben.
 * Der Bürgermeister kann nicht abgewählt werden.
+
+<br>
+
+### Weiterführende Links
+Zu den Ämtern für...
+* [[Bürger (Ebene 1)|Ebene 1 (Bürger)]]
+* [[Patrizier (Ebene 2)|Ebene 2 (Patrizier)]]
+* [[Ritter (Ebene 3)|Ebene 3 (Ritter)]]
