@@ -13,9 +13,9 @@ Alle Methoden haben einen _boolean_ Return-Type, der angibt, ob das Input-Event 
 
 <br>
 
-Um einen `InputProcessor` zu registrieren, muss in einem Screen `game.getInputMultiplexer().addProcessor(inputProcessor)` aufgerufen werden. Hinter der Kulisse agiert ein Input-Multiplexer, der ein Input-Event der Reihe nach den in ihm registrierten `InputProcessor` übergibt, bis einer das Event verarbeitet (d.h. _true_ zurückgibt). Wieder entfernt werden kann ein Processor entweder über `game.getInputMultiplexer().removeProcessor(inputProcessor)` oder zusammen mit allen anderen registrierten über `game.getInputMultiplexer().removeInputProcessors()`.
+Um einen `InputProcessor` zu registrieren, muss in einem Screen `addInputProcessor(inputProcessor)` aufgerufen werden. Hinter der Kulisse agiert ein Input-Multiplexer, der ein Input-Event der Reihe nach den in ihm registrierten `InputProcessor`s übergibt, bis einer das Event verarbeitet (d.h. _true_ zurückgibt). Der BaseScreen kümmert sich automatisch darum, dass die `InputProcessor`s beim Anzeigen des Screens (`show()`) registriert und beim Verstecken des Screens (`hide()`) wieder unregistriert werden.
 
-Um Input-Events auf dem UI handzuhaben, muss die entsprechende Scene2D-Stage als Listener registriert werden. Das geschieht in `BaseUIScreens` automatisch in `show()`.
+Um Input-Events auf dem UI handzuhaben, muss die entsprechende Scene2D-Stage als Listener registriert werden. Auch das geschieht automatisch in den `BaseUIScreens`.
 
 <br>
 
