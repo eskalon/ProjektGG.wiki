@@ -1,22 +1,22 @@
-Dieser Eintrag beschreibt, wie das Projekt von Github geclont und in Eclipse eingerichtet werden kann.
+Dieser Eintrag beschreibt, wie das Projekt von Github geklont und in Eclipse eingerichtet werden kann.
 
 <br>
 
 ## Einen SSH-Key einrichten
-Das Repository auf Github wird über SSH geclont. Dazu muss ein lokaler SSH-Key im eigenen Github-Account hinterlegt werden. Sofern dies bereits für vorige Projekte erledigt wurde, kann dieser Schritt übersprungen werden.
+Das Repository auf Github wird über SSH geklont. Dazu muss im eigenen Github-Account ein SSH-Key hinterlegt werden, der es dem lokalen Computer erlaubt auf Github zu agieren. Sofern dies bereits für vorige Projekte erledigt wurde, kann dieser Schritt übersprungen werden.
 
-### Den SSH-Key lokal generieren
+### Den SSH-Key in Eclipse generieren
 1. Unter `Window` > `Preferences` > `General` > `Network Connections` > `SSH2` den Tab `Key Management` auswählen
 2. Über die Schaltfläche `Generate RSA Key...` kann dann ein neuer RSA-Schlüssel generiert werden
 3. In die `Passphrase` und `Confirm passphrase`-Felder ein Passwort für den Schlüssel eingeben. Dieses Passwort muss in Zukunft immer eingegeben werden, wenn mit dem _origin_-Repository (also dem auf Github) interagiert werden soll
-4. Den öffentlichen Schlüssel aus dem großen Textfeld kopieren
+4. Den öffentlichen Schlüssel aus dem großen Textfeld kopieren; dieser wird gleich noch benötigt
 5. Den privaten Schlüssel über die Schaltfläche `Save Private Key...` lokal speichern
 
 ### Den SSH-Key im Github-Account hinterlegen
 1. Die Einstellungen des eigenen Github-Accounts aufrufen ([github.com/settings/profile](https://github.com/settings/profile))
 2. Den Menupunkt `SSH and GPG keys` auswählen
 3. Rechts oben auf den `New SSH Key`-Button klicken
-4. Im nun erscheinenden Formular einen aussagekräftigen Namen für den Key (bspw. "PC XYZ – Eclipse") vergeben und den eben kopierten öffentlichen Schlüssel in das untere Feld einfügen
+4. Im nun erscheinenden Formular einen aussagekräftigen Namen für den Key (bspw. "PC 123 – Eclipse") vergeben und den eben kopierten öffentlichen Schlüssel in das untere Feld einfügen
 5. Den Schlüssel mit einem Klick auf `Add SSH key` speichern
 
 <br>
@@ -26,7 +26,7 @@ Das Repository auf Github wird über SSH geclont. Dazu muss ein lokaler SSH-Key 
 1. Über `Window` > `Show View` > `Other...` > `Git` > `Git Repositories` die _Git Repositories_-Ansicht anzeigen lassen
 2. In diesem Repositories-Fenster auf das _Clone a git repository..._-Icon (am grünen Pfeil erkennbar) drücken 
 3. Folgenden String in das URI-Feld kopieren: `git@github.com:eskalon/ProjektGG.git`. Dadurch wird das ProjektGG-Repo über SSH geklont
-4. In der _Branch Selection_, die über einen Klick auf `Next` erscheint, einen Haken vor `master` setzen. Dadurch wird der master-Branch des Repositories geclont. Auf `Next` klicken.
+4. In der _Branch Selection_, die über einen Klick auf `Next` erscheint, einen Haken vor `master` setzen. Dadurch wird der master-Branch des Repositories geklont. Auf `Next` klicken.
 5. Im nun erscheinenden _Local Destination_-Dialog ein lokales Verzeichnis für den Git-Klon auswählen. Unten im _Configuration_-Teil als _Remote name_ `origin` eingeben. Das ist in Zukunft der Name für das Ursprungs-Repository auf Github. Auf `Finish` klicken.
 
 ### Das Projekt importieren
@@ -46,16 +46,16 @@ Falls Eclipse keine lokale Java 9-Laufzeitumgebung bekannt ist, muss diese einge
 <br>
 
 ## Github-Account in Eclipse einrichten
-Damit die Commits auf Github dem richtigen Nutzer zugeordnet werden können, ist es notwendig, seinen Commit-Email in Eclipse richtig einzustellen. Das geht unter `Window` > `Preferences` > `Team` > `Git` > `Configuration`. Über  `Add Entry...` müssen dort die folgenden zwei Einträge hinzugefügt werden:
+Damit die Commits auf Github dem richtigen Nutzer zugeordnet werden können, ist es notwendig, seine Commit-Email in Eclipse richtig einzustellen. Das geht unter `Window` > `Preferences` > `Team` > `Git` > `Configuration`. Über  `Add Entry...` müssen dort die folgenden zwei Einträge ("GITHUB_USER_NAME" natürlich jeweils durch den eigenen Github-Nutzernamen ersetzt) hinzugefügt werden:
 * **Key:** "user.email"\
- **Value:** "[GITHUB_USER_NAME]@users.noreply.github.com"
+ **Value:** "GITHUB_USER_NAME@users.noreply.github.com"
 * **Key:** "user.name"\
- **Value:** "[GIHTUB_USER_NAME]"
+ **Value:** "GIHTUB_USER_NAME"
 
 <br>
 
 ## Das Projekt starten
-1. Um das Projekt zu starten, muss zunächst das _ProjektGG-desktop_-Projekt mit einem Klick auf dieses im _Package-Explorer_ ausgewählt werden. Dann kann die Anwendung mit einem Klick auf den Run-Button gestartet werden:
+1. Um das Projekt zu starten, muss zunächst das _ProjektGG-desktop_-Projekt mit einem Klick auf eben dieses im _Package-Explorer_ ausgewählt werden. Dann kann die Anwendung mit einem Klick auf den Run-Button gestartet werden:
 ![Das Run-Icon in Eclipse](https://i.stack.imgur.com/3EKdV.png)
 2. Beim ersten Start fragt Elipse nach der richtigen Main-Klasse. Hier muss _DesktopLauncher_ ausgewählt werden
 3. Ferner muss noch die _Run Configuration_ angepasst werden. Dazu nach einem Rechtsklick auf das _ProjektGG-desktop_-Projekt `Run As` > `Run Configurations...` auswählen
@@ -63,4 +63,4 @@ Damit die Commits auf Github dem richtigen Nutzer zugeordnet werden können, ist
 
 <br>
 
-Anschließend sollte noch der [[Code Style]] des Projekts in der IDE eingerichtet werden.
+Anschließend sollte noch der [[Code Style]] des Projekts in der IDE eingerichtet werden!
