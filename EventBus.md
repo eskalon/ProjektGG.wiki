@@ -8,6 +8,7 @@ Damit Ereignisse nicht umständlich über Listener-Interfaces und [Anonyme Klass
 <br>
 
 Die Screen-Klassen registrieren sich dazu automatisch beim aktiv werden als momentaner Subscriber (und "unregistrieren" sich hinterher auch wieder):
+
 ```java
 @Override
 public void show() {
@@ -20,12 +21,10 @@ public void hide() {
 }
 ```
 
-
-
 <br>
 
 Ein typischer Anwendungsfall des `EventBus` wäre folgender:
-Wenn ein Client in der Lobby seine Daten (bspw. sein Wappen) ändert, sendet er eine entsprechende Nachricht an den Server. Das ist nötig, da das [[RMI|Netzwerkarchitektur]] erst beim eigentlichen Spielstart, also nach dem Beenden der Lobby, eingerichtet wird.
+Wenn ein Client in der Lobby seine Daten (bspw. sein Wappen) ändert, sendet er eine entsprechende Nachricht (= Message) an den Server. Das ist nötig, da das [[RMI|Netzwerkarchitektur]] erst beim eigentlichen Spielstart, also nach dem Beenden der Lobby, eingerichtet wird.
 
 Der Server verteilt die empfangenen `PlayerChangedMessages` an alle Clienten weiter. Die Clienten registrieren, um die Nachrichten beim Empfang verarbeiten zu können, einen [`TypeListener`](https://github.com/crykn/kryonet#usage-of-the-typelistener), der die Messages nach Typ (= Klasse) weiter verteilt:
 ```java
@@ -35,13 +34,26 @@ client.start();
 TypeListener listener = new TypeListener();
 // PLAYER CHANGED
 listener.addTypeHandler(PlayerChangedMessage.class, (con, msg) -> {
+	// Diese Methode wird auf dem Clienten aufgerufen, wenn eine 
+	// PlayerChangedMessage empfangen wird 
 	eventBus.post(new PlayerChangedEvent(msg.getId(), msg.getPlayer()));
 });
 client.addListener(listener);
 ``` 
-Wie im obigen Codeschnipsel gesehen werden kann, postet der Client nach dem Empfang der `PlayerChangedMessage` ein entsprechendes Event (`PlayerChangedEvent`) an den EventBus, der das Event dann an den momentanen Screen (was der LobbyScreen sein sollte) weiter gibt. 
+Wie im obigen Codeschnipsel gesehen werden kann, postet der Client nach dem Empfang der `PlayerChangedMessage` ein entsprechendes Event (`PlayerChangedEvent`) an den EventBus, der das Event dann an den momentanen Screen (was in diesem Fall der `LobbyScreen` ist) weiter gibt:
+```java
+@Subscribe
+public void onPlayerChanged(PlayerChangedEvent event) {
+	// Wird aufgerufen, wenn ein PlayerChangedEvent geposted wird; updated
+	// das UI sowie die lokale Kopie des jeweiligen Spielers
+	players.put(event.getNetworkId(), event.getPlayer());
+	updateLobbyUI();
+}
+```
 
-Hier ergibt sich allerdings ein Problem: Der Listener läuft auf dem Thread des Clienten (der auf ankommende Nachrichten wartet) und das Posten des Events über den EventBus daher ebenfalls. Beim Verarbeiten einiger Events wird jedoch auf den OpenGL-Kontext zugegriffen (bspw. indem etwas am UI verändert wird), was nur auf dem Render-Thread erfolgen darf. Grund dafür ist, dass der [OpenGL-Kontext](https://www.khronos.org/opengl/wiki/OpenGL_Context) nur in einem Thread vorliegt und dementsprechend auch nur aus diesem auf den Kontext zugegriffen werden darf.
+<br>
+
+Hier ergibt sich allerdings ein Problem: Der TypeListener (s.o.) läuft auf dem Thread des Clienten (der auf ankommende Nachrichten wartet) und das Posten des Events über den EventBus daher ebenfalls. Beim Verarbeiten einiger Events wird jedoch auf den OpenGL-Kontext zugegriffen (bspw. indem etwas am UI verändert wird), was nur auf dem Render-Thread erfolgen darf. Grund dafür ist, dass der [OpenGL-Kontext](https://www.khronos.org/opengl/wiki/OpenGL_Context) nur in einem Thread vorliegt und dementsprechend auch nur aus diesem auf den Kontext zugegriffen werden darf.
 Um diese Schwierigkeiten zu umgehen, verwendet ProjektGG einen `EventQueueBus`, der Events solange queued, bis ein Call aus dem Render-Thread es ihm erlaubt, die Events an die entsprechenden Subscriber zu verteilen.
 ```java
 /**
