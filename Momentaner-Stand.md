@@ -56,35 +56,57 @@ Die Spielmechanics umzusetzen ist der eigentliche Kern der Entwicklung von Proje
 
 <br>
 
-- [ ] World Gen **[WIP]**
+In Arbeit sind zur Zeit zwei größere Themenbereiche, die jeweils beide einen zentralen Pfeiler des Gameplays repräsentieren: Die Item-, Produktions- und Handelsfunktionalität für den Wirtschafts-Aspekt des Spiels und die Wahl- und Gesetzes-Features im Rahmen des Politiksystems.
+
 - [ ] Umsetzung der Produktionsfunktionalität
-- [ ] Umsetzung des Karren-Transports
-- [ ] Umsetzung der Marktsimulation
-- [ ] Benutzung von geeigneten Items (Amulette, Tränke, etc.)
+   - [ ] Die Produktion von Gütern in den Betrieben 
+   - [ ] Das Lagern von Gütern
+   - [ ] Umsetzung des Karren-Transports
+- [ ] Darauf aufbauend: Umsetzung der Marktsimulation
+- [ ] Spieler-Inventar & Benutzung von geeigneten Items (Amulette, Tränke, etc.)
+- [ ] Ämter **[WIP]**
+   - [ ] Wahlen **[WIP]**
+      - [x] Abwahlen
+      - [ ] Neubesetzung von Ämtern **[WIP]**
+   - [ ] Erlass von Gesetzen und Dekreten **[WIP]**
+   - [ ] Sonstige Ämterprivilegien
+- [ ] Steuer-System, als erste Umsetzung der Gesetze **[WIP]**
+
+<br>
+
+Anschließend sollen der Bau und die Verbesserung von Gebäuden sowie die wesentlichen (Charakter-)Interaktionsmöglichkeiten (inkl. der Straftaten) umgesetzt werden.
+
+- [ ] Bau von Häusern
+- [ ] Verbesserung von Gebäuden (Nächste Ausbaustufe sowie kleinere Verbesserungen wie Diebstahlschutz, etc.)
 - [ ] Umsetzung der grundlegenden In-House-Funktionen (Skill-Verbesserung, Meistergrad-Upgrade, etc.)
 - [ ] Charakter-Interaktionsmöglichkeiten (Heiraten, Bestechen, etc.)
-- [ ] Ämter
-   - [ ] Wahlen **[WIP]**
-   - [ ] Ämterprivilegien
-   - [ ] Erlass von Gesetzen **[WIP]**
 - [ ] Straftatensystem
-   - [ ] Straftaten können verübt werden
+   - [ ] Verüben der einzelnen Straftaten
    - [ ] Insb. auch durch das Anheuern von Schlägern
    - [ ] Bespitzelungssystem
-   - [ ] Gerichtsverhandlungen **[WIP]**
-- [ ] Steuer-System **[WIP]**
+   - [ ] Gerichtsverhandlungen
+   - [ ] Ablass-Kauf
+
+<br>
+
+Die nachfolgenden Features werden entweder parallel dazu (an jeweils passenden Stellen) umgesetzt oder aber erst im Anschluss in Angriff genommen.
+
+- [ ] Basic-KI für nicht-menschliche _Spieler_ (siehe dazu [gdx-ai](https://github.com/libgdx/gdx-ai))
+- [ ] Handlungsmöglichkeiten für _Charaktere_ **[WIP]**
+- [ ]World Gen  **[WIP]**
+   - [ ] Spieler  **[WIP]**
+   - [x] Charaktere
+   - [ ] Gebäude
+- [ ] Charakter-Gesundheit
+   - [x] Alterung & Tod
+   - [ ] Erb-Mechanics **[WIP]**
 - [ ] Sozialstatus
    - [ ] Erlangen/Verleihen des Status **[WIP]**
    - [ ] SO-Privilegien
 - [ ] Sonstige Interaktionsmöglichkeiten
    - [ ] Hexerei
-   - [ ] Beichten & Konvertieren
+   - [ ] Konvertieren
    - [ ] Schmähgedichte, Rede halten
-- [x] Auswirkungen von Alter und Gesundheit -> Tod
-- [ ] Erb-Mechanics **[WIP]**
-- [ ] Bau von Häusern
-- [ ] Verbesserung von Gebäuden (Nächste Ausbaustufe sowie kleinere Verbesserungen wie Diebstahlschutz, etc.)
-- [ ] Basic-KI für nicht-menschliche _Spieler_ (siehe dazu [gdx-ai](https://github.com/libgdx/gdx-ai))
 - [ ] Religiöser Einfluss auf die Direktiven des Landes-Kabinetts
 - [ ] Zünfte
 
