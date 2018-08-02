@@ -12,18 +12,22 @@ Die technischen Grundlagen sind im Wesentlichen abgeschlossen und umfassen als w
 
 <br>
 
-- [x] Screen Management
-- [x] Automatisches Asset-Loading
-- [x] Ein grundlegendes UI
-- [x] Ein Lobby-System, inklusive Chat-Funktionalität
-- [x] Grundlagen der Netzwerksynchronisation über RMI
-- [x] Synchronisation des Game-Loops, auch mit verschiedenen Geschwindigkeiten
-- [x] Update Ticks
-- [x] Grundlage des Game Processings in Systemen
-- [x] Interaktion mit den 3D-Objekten
-- [x] Ein einfach zu verwendender 3D-Renderer
-- [x] Die Entity-Datenstruktur
-- [x] JSON-Loading der Entities
+- [x] Grundlegende Application-Funktionen
+   - [x] Screen Management
+   - [x] Automatisches Asset-Loading
+   - [x] Ein grundlegendes UI
+- [x] Multiplayer
+   - [x] Ein Lobby-System, inklusive Chat-Funktionalität
+   - [x] Grundlagen der Netzwerksynchronisation über RMI
+   - [x] Synchronisation des Game-Loops, auch mit verschiedenen Geschwindigkeiten
+- [x] Ingame-Processing & Entities
+   - [x] Die Entity-Datenstruktur
+   - [x] JSON-Loading der Entities
+   - [x] Update Ticks
+   - [x] Grundlage des Game Processings in Systemen
+- [x] Rendering, Sonstiges
+   - [x] Ein einfach zu verwendender 3D-Renderer
+   - [x] Interaktion mit den 3D-Objekten
 
 <br>
 
@@ -56,24 +60,27 @@ Die Spielmechanics umzusetzen ist der eigentliche Kern der Entwicklung von Proje
 
 <br>
 
-In Arbeit sind zur Zeit zwei größere Themenbereiche, die jeweils beide einen zentralen Pfeiler des Gameplays repräsentieren: Die Item-, Produktions- und Handelsfunktionalität für den Wirtschafts-Aspekt des Spiels sowie die Wahl- und Gesetzes-Features im Rahmen des Politiksystems.
+### Schritt 1: Politik & Wirtschaft
+In Arbeit sind zur Zeit zwei größere Themenbereiche, die jeweils beide einen zentralen Pfeiler des Gameplays repräsentieren: Die Item-, Produktions- und Handelsfunktionalität für den Wirtschafts-Aspekt des Spiels sowie die einzelnen Abstimmungs-Features im Rahmen des Politiksystems.
 
+- [ ] Ämter **[WIP]**
+   - [ ] Abstimmungen **[WIP]**
+      - [x] Abwahlen
+      - [ ] Neubesetzung von Ämtern **[WIP]**
+      - [ ] Erlass von Gesetzen und Dekreten **[WIP]**
+   - [ ] Sonstige Ämterprivilegien
+- [ ] Steuer-System, als erste Umsetzung der Gesetze **[WIP]**
 - [ ] Umsetzung der Produktionsfunktionalität
    - [ ] Die Produktion von Gütern in den Betrieben 
+   - [ ] Das Einstellen von Mitarbeitern
    - [ ] Das Lagern von Gütern
    - [ ] Umsetzung des Karren-Transports
 - [ ] Darauf aufbauend: Umsetzung der Marktsimulation
 - [ ] Spieler-Inventar & Benutzung von geeigneten Items (Amulette, Tränke, etc.)
-- [ ] Ämter **[WIP]**
-   - [ ] Wahlen **[WIP]**
-      - [x] Abwahlen
-      - [ ] Neubesetzung von Ämtern **[WIP]**
-   - [ ] Erlass von Gesetzen und Dekreten **[WIP]**
-   - [ ] Sonstige Ämterprivilegien
-- [ ] Steuer-System, als erste Umsetzung der Gesetze **[WIP]**
 
 <br>
 
+### Schritt 2: Gebäude & Interaktion
 Anschließend sollen der Bau und die Verbesserung von Gebäuden sowie die wesentlichen (Charakter-)Interaktionsmöglichkeiten (inkl. der Straftaten) umgesetzt werden.
 
 - [ ] Bau von Häusern
@@ -84,25 +91,35 @@ Anschließend sollen der Bau und die Verbesserung von Gebäuden sowie die wesent
    - [ ] Verüben der einzelnen Straftaten
    - [ ] Insb. auch durch das Anheuern von Schlägern
    - [ ] Bespitzelungssystem
-   - [ ] Gerichtsverhandlungen
+   - [ ] Gerichtsverhandlungen (auf dem Abstimmungssystem aufbauend, s.o.)
    - [ ] Ablass-Kauf
-
-<br>
-
-Die nachfolgenden Features werden entweder parallel dazu (an jeweils passenden Stellen) umgesetzt oder aber erst im Anschluss in Angriff genommen.
-
-- [ ] Basic-KI für nicht-menschliche _Spieler_ (siehe dazu [gdx-ai](https://github.com/libgdx/gdx-ai))
-- [ ] Handlungsmöglichkeiten für _Charaktere_ **[WIP]**
-- [ ] World Gen  **[WIP]**
-   - [ ] Spieler  **[WIP]**
-   - [x] Charaktere
-   - [ ] Gebäude
-- [ ] Charakter-Gesundheit
-   - [x] Alterung & Tod
-   - [ ] Erb-Mechanics **[WIP]**
 - [ ] Sozialstatus
    - [ ] Erlangen/Verleihen des Status **[WIP]**
    - [ ] SO-Privilegien
+
+<br>
+
+### Zeitgleich 
+Die im folgenden aufgeführten Features arbeiten eng mit den obigen Punkten zusammen. Daher werden sie während des gesamten Entwicklungsprozesses in einer iterativen Arbeitsweise stets den bereits implementierten Gameplay-Funktionen entsprechend erweitert.
+
+- [ ] KI für _Charaktere_ **[WIP]**
+   - [ ] Die einzelnen Handlungsmöglichkeiten implementieren **[WIP]**
+   - [x] Das Abstimmungsverhalten umsetzen
+   - [ ] Die Entscheidungen (stärker) über Traits beeinflussen
+- [ ] World Gen  **[WIP]**
+   - [ ] Spieler  **[WIP]**
+   - [x] Charaktere
+   - [ ] Gebäude **[WIP]**
+
+<br>
+
+### Sonstiges
+Im Anschluss an die Implementierung der obigen Features wird sich unser Fokus auf die Verbesserung und Verfeinerung des bereits Umgesetzten, entsprechend dem während der Play-Tests erhaltenen Feedback, sowie auf die nachfolgenden Funktionen richten:
+
+- [ ] Basic-KI für nicht-menschliche _Spieler_ (siehe dazu [gdx-ai](https://github.com/libgdx/gdx-ai))
+- [ ] Charakter-Gesundheit
+   - [x] Alterung & Tod
+   - [ ] Erb-Mechanics
 - [ ] Sonstige Interaktionsmöglichkeiten
    - [ ] Hexerei
    - [ ] Konvertieren
