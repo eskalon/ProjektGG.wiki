@@ -3,8 +3,8 @@ ProjektGG setzt auf eine zentralen Server, der eine _autoritative simulation_ de
 
 Zur Kommunikation wird _Remote Method Invocation_ ([RMI](https://de.wikipedia.org/wiki/Remote_Method_Invocation#Ablauf)) verwendet. Das bedeutet, dass der Server eine Methode auf dem Client aufrufen kann (und umgekehrt). Das erlaubt wiederum ein hohes Level an Abstraktion, da sich nicht um den Versand einzelner Pakete gekümmert werden muss, sowie einen durchgängig objektorientierten Programmierstil.
 
-![](http://www-ti.informatik.uni-tuebingen.de/~csp/cs2007/aufgabe2/client-server.jpg)
-> ###### Wie RMI angewendet aussieht. Quelle: [uni-tuebingen.de](http://www-ti.informatik.uni-tuebingen.de/~csp/cs2007/aufgabe2/client-server.jpg)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBk6ENtk_uzQnzg5guKpQ3ZgGwXiSlMTCa1eRza8GV4WHor2jE1A)
+> ###### Wie RMI angewendet aussieht. Quelle: [uni-tuebingen.de](http://www.ti.uni-tuebingen.de/fileadmin/assets/csp_ws0809/aufgabe2/aufgabe2a.pdf)
 
 <br>
 
