@@ -29,9 +29,8 @@ Nachdem alle Spieler in einer Lobby auf bereit gedrückt haben, wechselt das Spi
 * **GameInHouseScreen:** Dieser Screen ist dafür zuständig, das Innere eines Hauses während eines Spiels darzustellen.
 * **GameLoadingScreen:** Dieser Screen lädt alle Assets, nachdem eine Spiel-Partie gestartet wurde. Anschließend richtet er das Spiel auf dem Clienten (und sofern der Spieler Host ist auch auf dem Server) ein.
 * **GameMapScreen:** Dieser Screen ist der Ingame-Hautpscreen, da er die Map rendert.
-* **GameRoundendScreen:** Dieser Screen wird am Ende einer jeden ingame Runde angezeigt und gibt Informationen über das Rundenende (z.B. Lohnzahlungen, Steuern, verfügbare Aktionspunkte, etc.). Um von ihm wieder auf den `GameMapScreen` zu gelangen, müssen alle Spieler in einer Partie auf "Bereit" drücken.
-* **GameVoteScreen:** In diesem Bildschirm laufen Abstimmungen zu Beginn einer neuen Runde ab
-
+* **GameRoundendScreen:** Dieser Screen wird am Ende einer jeden ingame Runde angezeigt und gibt Informationen über das Rundenende (z.B. Lohnzahlungen, Steuern, verfügbare Aktionspunkte, etc.). Um von ihm wieder auf den `GameMapScreen` zu gelangen, müssen alle Spieler in einer Partie auf "Bereit" drücken. Stehen am Ende der Runde Abstimmungen aus, so wird stattdessen auf den `GameVoteScreen` weitergeleitet.
+* **GameVoteScreen:** In diesem Bildschirm laufen Abstimmungen zu Beginn einer neuen Runde ab. Sobald die Abstimmungen beendet sind, beginnt die nächste Runde und es wird auf den `GameMapScreen` gewechselt.
 <br>
 
 ### Wie geht's weiter?
