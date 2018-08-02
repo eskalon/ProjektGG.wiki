@@ -4,7 +4,7 @@
 
 ## Technische Grundlagen
 
-Die technischen Grundlagen sind im wesentlichen abgeschlossen und umfassen als wichtigste Punkte:
+Die technischen Grundlagen sind im Wesentlichen abgeschlossen und umfassen als wichtigste Punkte:
 * Die komplette **Netzwerkarchitektur**, inklusive Lobby-System (durch das Spieler ein Spiel hosten und andere Spieler dann diesem beitreten können) und Synchronisation von Spieleraktionen (d.h. wenn ein Spieler eine Aktion durchführt, kann diese zu anderen Nutzern synchronisiert werden)
 * Einen einfach zu verwendenden **3D-Renderer**, der auch die Interaktion mit 3D-Objekten auf dem Bildschirm erlaubt (wodurch mit den Gebäuden in der Stadt interagiert werden kann)
 * Die **Entity-Datenstruktur** (d.h. wie das Spiel unter der Haube aufgebaut ist), inklusive Laden der Entities über JSON, was es auch den Nicht-Programmierern in unserem Team erlaubt, die relevanten Spielwerte anzupassen
@@ -56,7 +56,7 @@ Die Spielmechanics umzusetzen ist der eigentliche Kern der Entwicklung von Proje
 
 <br>
 
-In Arbeit sind zur Zeit zwei größere Themenbereiche, die jeweils beide einen zentralen Pfeiler des Gameplays repräsentieren: Die Item-, Produktions- und Handelsfunktionalität für den Wirtschafts-Aspekt des Spiels und die Wahl- und Gesetzes-Features im Rahmen des Politiksystems.
+In Arbeit sind zur Zeit zwei größere Themenbereiche, die jeweils beide einen zentralen Pfeiler des Gameplays repräsentieren: Die Item-, Produktions- und Handelsfunktionalität für den Wirtschafts-Aspekt des Spiels sowie die Wahl- und Gesetzes-Features im Rahmen des Politiksystems.
 
 - [ ] Umsetzung der Produktionsfunktionalität
    - [ ] Die Produktion von Gütern in den Betrieben 
