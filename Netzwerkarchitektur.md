@@ -1,7 +1,7 @@
 ### Die Netzwerkarchitektur
 ProjektGG setzt auf eine zentralen Server, der eine _autoritative simulation_ des Spiels laufen lässt. Die einzelnen Clienten (_slaves_) senden dann ihre Aktionen (bspw. ein Button-Klick im UI, durch den ein Haus angezündet werden soll) an den Server. Dieser prüft zunächst, ob die Aktion auch tatsächlich stattfinden kann (oder ob der Client nur aufgrund veralteter Informationen davon ausgegangen ist). Anschließend sendet er das Ergebnis der Aktion (bspw. eine "Ein Haus brennt"-Nachricht an alle Clienten.
 
-Zur Kommunikation wird Remote Method Invocation ([RMI](https://de.wikipedia.org/wiki/Remote_Method_Invocation#Ablauf)) verwendet. Das bedeutet, dass der Server eine Methode auf dem Client aufrufen kann (und umgekehrt). Das erlaubt ein hohes Level an Abstraktion, da sich nicht um den Versandt einzelner Pakete gekümmert werden muss, sowie einen durchgängig objektorientierten Programmierstil.
+Zur Kommunikation wird _Remote Method Invocation_ ([RMI](https://de.wikipedia.org/wiki/Remote_Method_Invocation#Ablauf)) verwendet. Das bedeutet, dass der Server eine Methode auf dem Client aufrufen kann (und umgekehrt). Das erlaubt wiederum ein hohes Level an Abstraktion, da sich nicht um den Versand einzelner Pakete gekümmert werden muss, sowie einen durchgängig objektorientierten Programmierstil.
 
 ![](http://www-ti.informatik.uni-tuebingen.de/~csp/cs2007/aufgabe2/client-server.jpg)
 > ###### Wie RMI angewendet aussieht. Quelle: [uni-tuebingen.de](http://www-ti.informatik.uni-tuebingen.de/~csp/cs2007/aufgabe2/client-server.jpg)
