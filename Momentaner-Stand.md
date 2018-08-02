@@ -93,7 +93,7 @@ Die nachfolgenden Features werden entweder parallel dazu (an jeweils passenden S
 
 - [ ] Basic-KI für nicht-menschliche _Spieler_ (siehe dazu [gdx-ai](https://github.com/libgdx/gdx-ai))
 - [ ] Handlungsmöglichkeiten für _Charaktere_ **[WIP]**
-- [ ]World Gen  **[WIP]**
+- [ ] World Gen  **[WIP]**
    - [ ] Spieler  **[WIP]**
    - [x] Charaktere
    - [ ] Gebäude
