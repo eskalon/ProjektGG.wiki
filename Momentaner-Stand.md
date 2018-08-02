@@ -12,7 +12,7 @@ Die technischen Grundlagen sind im Wesentlichen abgeschlossen und umfassen als w
 
 <br>
 
-- [x] Grundlegende Application-Funktionen
+- [x] Grundlegende Application-Funktionen in Verbindung mit libGDX
    - [x] Screen Management
    - [x] Automatisches Asset-Loading
    - [x] Ein grundlegendes UI
@@ -76,7 +76,7 @@ In Arbeit sind zur Zeit zwei größere Themenbereiche, die jeweils beide einen z
    - [ ] Das Lagern von Gütern
    - [ ] Umsetzung des Karren-Transports
 - [ ] Darauf aufbauend: Umsetzung der Marktsimulation
-- [ ] Spieler-Inventar & Benutzung von geeigneten Items (Amulette, Tränke, etc.)
+- [ ] Spieler-Inventar & Benutzung von dazu geeigneten Items (Amulette, Tränke, etc.)
 
 <br>
 
@@ -102,7 +102,7 @@ Anschließend sollen der Bau und die Verbesserung von Gebäuden sowie die wesent
 ### Zeitgleich 
 Die im folgenden aufgeführten Features arbeiten eng mit den obigen Punkten zusammen. Daher werden sie während des gesamten Entwicklungsprozesses in einer iterativen Arbeitsweise stets den bereits implementierten Gameplay-Funktionen entsprechend erweitert.
 
-- [ ] KI für _Charaktere_ **[WIP]**
+- [ ] KI für Charaktere **[WIP]**
    - [ ] Die einzelnen Handlungsmöglichkeiten implementieren **[WIP]**
    - [x] Das Abstimmungsverhalten umsetzen
    - [ ] Die Entscheidungen (stärker) über Traits beeinflussen
