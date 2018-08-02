@@ -56,7 +56,7 @@ Damit die Commits auf Github dem richtigen Nutzer zugeordnet werden können, ist
 
 ## Das Projekt starten
 1. Um das Projekt zu starten, muss zunächst das _ProjektGG-desktop_-Projekt mit einem Klick auf eben dieses im _Package-Explorer_ ausgewählt werden. Dann kann die Anwendung mit einem Klick auf den Run-Button gestartet werden:
-![Das Run-Icon in Eclipse](https://www.dropbox.com/s/jp27y6x3udxggir/eclipse_run.png?raw=1)
+   ![Das Run-Icon in Eclipse](https://www.dropbox.com/s/jp27y6x3udxggir/eclipse_run.png?raw=1)
 2. Beim ersten Start fragt Elipse nach der richtigen Main-Klasse. Hier muss _DesktopLauncher_ ausgewählt werden
 3. Ferner muss noch die _Run Configuration_ angepasst werden. Dazu nach einem Rechtsklick auf das _ProjektGG-desktop_-Projekt `Run As` > `Run Configurations...` auswählen
 4. Anschließend muss im _Arguments_-Tab das richtige _Working directory_ ausgewählt werden. Das klappt durch einen Klick auf `Other` > `Workspace...` > `ProjektGG-core` > `assets`
