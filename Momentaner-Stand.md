@@ -102,30 +102,31 @@ Anschließend sollen der Bau und die Verbesserung von Gebäuden sowie die wesent
 ### Zeitgleich 
 Die im folgenden aufgeführten Features arbeiten eng mit den obigen Punkten zusammen. Daher werden sie während des gesamten Entwicklungsprozesses in einer iterativen Arbeitsweise stets den bereits implementierten Gameplay-Funktionen entsprechend erweitert.
 
-- [ ] KI für Charaktere **[WIP]**
-   - [ ] Die einzelnen Handlungsmöglichkeiten implementieren **[WIP]**
+- [ ] KI für _Charaktere_ (nicht nicht-menschliche _Spieler_!) **[WIP]**
+   - [ ] Die einzelnen Handlungsmöglichkeiten der Charaktere implementieren **[WIP]**
    - [x] Das Abstimmungsverhalten umsetzen
-   - [ ] Die Entscheidungen (stärker) über Traits beeinflussen
+   - [ ] Die Entscheidungen der Charaktere (stärker) über Traits beeinflussen
 - [ ] World Gen  **[WIP]**
    - [ ] Spieler  **[WIP]**
    - [x] Charaktere
    - [ ] Gebäude **[WIP]**
+- [ ] Charakter-Gesundheit
+   - [x] Alterung & Tod
+   - [ ] Erb-Mechanics
 
 <br>
 
 ### Sonstiges
 Im Anschluss an die Implementierung der obigen Features wird sich unser Fokus auf die Verbesserung und Verfeinerung des bereits Umgesetzten, entsprechend dem während der Play-Tests erhaltenen Feedback, sowie auf die nachfolgenden Funktionen richten:
 
-- [ ] Basic-KI für nicht-menschliche _Spieler_ (siehe dazu [gdx-ai](https://github.com/libgdx/gdx-ai))
-- [ ] Charakter-Gesundheit
-   - [x] Alterung & Tod
-   - [ ] Erb-Mechanics
-- [ ] Sonstige Interaktionsmöglichkeiten
-   - [ ] Hexerei
+- [ ] Basic-KI für nicht-menschliche _Spieler_ (siehe dazu [gdx-ai](https://github.com/libgdx/gdx-ai)), wodurch auch der Singleplayer einen (Wieder-)Spiel-Wert erhält
+- [ ] Ausgestaltung der Religionen:
+   - [ ] Religiöser Einfluss auf die Direktiven des Landes-Kabinetts
+   - [ ] Beeinflussung der kirchlichen Würdenträger -> "Gefallens-System"
    - [ ] Konvertieren
-   - [ ] Schmähgedichte, Rede halten
-- [ ] Religiöser Einfluss auf die Direktiven des Landes-Kabinetts
-- [ ] Zünfte
+- [ ] Die Zünfte als weitere "Alternative" zur weltlichen Ämterlaufbahn
+- [ ] Das Hexerei-System -> Items und Status-Effekte
+- [ ] Ruf-Interaktionsmöglichkeiten, u.a. Schmähgedichte und Reden halten
 
 <br>
 
