@@ -87,6 +87,7 @@ Anschließend sollen der Bau und die Verbesserung von Gebäuden sowie die wesent
 - [ ] Verbesserung von Gebäuden (Nächste Ausbaustufe sowie kleinere Verbesserungen wie Diebstahlschutz, etc.)
 - [ ] Umsetzung der grundlegenden In-House-Funktionen (Skill-Verbesserung, Meistergrad-Upgrade, etc.)
 - [ ] Charakter-Interaktionsmöglichkeiten (Heiraten, Bestechen, etc.)
+- [ ] Passend zu den einzelnen Aktionsmöglichkeiten das Skill-System umsetzen
 - [ ] Straftatensystem
    - [ ] Verüben der einzelnen Straftaten
    - [ ] Insb. auch durch das Anheuern von Schlägern
