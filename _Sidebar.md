@@ -30,3 +30,4 @@
    * [[Spieler]]
    * [[Stadt]]
    * [[Straftaten]]
+   * [[Zünfte]]
