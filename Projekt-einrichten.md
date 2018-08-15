@@ -36,11 +36,11 @@ Das Repository auf Github wird über SSH geklont. Dazu muss im eigenen Github-Ac
 4. Die Einstellungen im Options-Dialog können unverändert belassen werden. Sie bestimmen leidglich welche Gradle-Installation verwendet werden soll. Auf `Next` klicken.
 5. Warten, bis die Projekt-Struktur erkannt wurde. Falls der Gradle-Dämon verwendet wird, muss ggf. eine Firewall-Freigabe erfolgen. Anschließend auf `Finish` drücken. Nun sollten im Package-Explorer drei neue Projekte erschienen sein, das **Root-Projekt** für das Spiel, das **Core-Projekt** für den eigentlichen Spiel-Code und das **Desktop-Projekt**, welches den Desktop-Launcher, also die Klasse über die das Spiel auf Desktopgeräten gestartet wird, enthält. 
 
-### Java 9-Laufzeitumgebung einrichten
-Falls Eclipse keine lokale Java 9-Laufzeitumgebung bekannt ist, muss diese eingerichtet werden, bevor das Projekt gestartet werden kann.
-1. Zunächst muss eine Java 9-Laufzeitumgebung installiert werden. Heruntergeladen werden kann diese [hier](http://www.oracle.com/technetwork/java/javase/downloads/jre9-downloads-3848532.html)
+### Java-Laufzeitumgebung einrichten
+ProjektGG benötigt eine installierte Java-Laufzeitumgebung von 9+. Falls Eclipse keine solche bekannt ist, muss diese zunächst eingerichtet werden, bevor das Projekt gestartet werden kann.
+1. Zuerst muss die entsprechende Laufzeitumgebung installiert werden. Heruntergeladen werden kann diese [hier](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 2. Unter `Window` > `Preferences` > `Java` > `Installed JREs` über `Add...` kann die JRE dann zu Eclipse  hinzugefügt werden
-3. Dazu zunächst _Standard VM_ auswählen und anschließend unter _Java Home_ das Installationsverzeichnis der JRE angeben (bspw. "C:\Program Files\Java\jre-9.0.4"). `Finish` klicken.
+3. Dazu zunächst _Standard VM_ auswählen und anschließend unter _Java Home_ das Installationsverzeichnis der JRE angeben (bspw. "C:\Program Files\Java\jre-10.0.2"). `Finish` klicken.
 4. Abschließend auf den `Apply and Close`-Button rechts unten drücken
 
 <br>
