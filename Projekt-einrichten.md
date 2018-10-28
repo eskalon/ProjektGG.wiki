@@ -34,7 +34,7 @@ Das Repository auf Github wird über SSH geklont. Dazu muss im eigenen Github-Ac
 2. Sofern die Willkommens-Seite der Gradle-Integration erscheint, diese mit einem Klick auf `Next` überspringen
 3. Als _Project root direcotry_ den Ordner auswählen, in den vorhin das Github-Repo geclont wurde. Auf `Next` klicken.
 4. Die Einstellungen im Options-Dialog können unverändert belassen werden. Sie bestimmen leidglich welche Gradle-Installation verwendet werden soll. Auf `Next` klicken.
-5. Warten, bis die Projekt-Struktur erkannt wurde. Falls der Gradle-Dämon verwendet wird, muss ggf. eine Firewall-Freigabe erfolgen. Anschließend auf `Finish` drücken. Nun sollten im Package-Explorer drei neue Projekte erschienen sein, das **Root-Projekt** für das Spiel, das **Core-Projekt** für den eigentlichen Spiel-Code und das **Desktop-Projekt**, welches den Desktop-Launcher, also die Klasse über die das Spiel auf Desktopgeräten gestartet wird, enthält. 
+5. Warten, bis die Projekt-Struktur erkannt wurde. Falls der Gradle-Dämon verwendet wird, muss ggf. eine Firewall-Freigabe erfolgen. Anschließend auf `Finish` drücken. Nun sollten im Package-Explorer vier neue Projekte erschienen sein, das **Root-Projekt** für das Spiel, das **Engine-Projekt**, das **Game-Projekt** für den eigentlichen Spiel-Code und das **Desktop-Projekt**, welches den Desktop-Launcher, also die Klasse über die das Spiel auf Desktopgeräten gestartet wird, enthält. 
 
 ### Java-Laufzeitumgebung einrichten
 ProjektGG benötigt eine installierte Java-Laufzeitumgebung von 9+. Falls Eclipse keine solche bekannt ist, muss diese zunächst eingerichtet werden, bevor das Projekt gestartet werden kann.
@@ -48,9 +48,9 @@ ProjektGG benötigt eine installierte Java-Laufzeitumgebung von 9+. Falls Eclips
 ## Github-Account in Eclipse einrichten
 Damit die Commits auf Github dem richtigen Nutzer zugeordnet werden können, ist es notwendig, seine Commit-Email in Eclipse richtig einzustellen. Das geht unter `Window` > `Preferences` > `Team` > `Git` > `Configuration`. Über  `Add Entry...` müssen dort die folgenden zwei Einträge ("GITHUB_USER_NAME" natürlich jeweils durch den eigenen Github-Nutzernamen ersetzt) hinzugefügt werden:
 * **Key:** "user.email"\
- **Value:** "GITHUB_USER_NAME@users.noreply.github.com"
+ **Value:** "_GITHUB_USER_NAME_@users.noreply.github.com"
 * **Key:** "user.name"\
- **Value:** "GIHTUB_USER_NAME"
+ **Value:** "_GIHTUB_USER_NAME_"
 
 <br>
 
@@ -59,7 +59,7 @@ Damit die Commits auf Github dem richtigen Nutzer zugeordnet werden können, ist
    ![Das Run-Icon in Eclipse](https://www.dropbox.com/s/jp27y6x3udxggir/eclipse_run.png?raw=1)
 2. Beim ersten Start fragt Elipse nach der richtigen Main-Klasse. Hier muss _DesktopLauncher_ ausgewählt werden
 3. Ferner muss noch die _Run Configuration_ angepasst werden. Dazu nach einem Rechtsklick auf das _ProjektGG-desktop_-Projekt `Run As` > `Run Configurations...` auswählen
-4. Anschließend muss im _Arguments_-Tab das richtige _Working directory_ ausgewählt werden. Das klappt durch einen Klick auf `Other` > `Workspace...` > `ProjektGG-core` > `assets`
+4. Anschließend muss im _Arguments_-Tab das richtige _Working directory_ ausgewählt werden. Das klappt durch einen Klick auf `Other` > `Workspace...` > `ProjektGG-game` > `assets`
 
 <br>
 
