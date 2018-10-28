@@ -3,7 +3,7 @@ Der verwendete Formatierungsstil für den Code baut auf dem built-in Style von *
 * Indentation: **Tabs**
 * Maximum line width: **80**
 
-Ein Profil für Eclipse kann [hier](https://www.dropbox.com/s/j2tkak1dbqr3nu8/eclipse_formatter_profile.xml?dl=0) heruntergeladen werden. Der Import ist über `Window` > `Preferences` > `Java` > `Code Style` > `Formatter` > `Import...` möglich. Anschließend muss das Profil entweder als Default für den ganzen Workspace oder einzeln für die drei ProjektGG-Projekte festgelegt werden. Letzteres klappt über einen Rechtsklick auf das jeweilige Projekt und `Properties` > `Java Code Style` > `Formatter`. Hier können projekspezifische Einstellungen über einen Haken bei _Enable project specific settings_ aktiviert werden, und dann das jeweilige Profil unter _Active profile_ ausgewählt werden.
+Ein Profil für Eclipse kann [hier](https://www.dropbox.com/s/j2tkak1dbqr3nu8/eclipse_formatter_profile.xml?dl=0) heruntergeladen werden. Der Import ist über `Window` > `Preferences` > `Java` > `Code Style` > `Formatter` > `Import...` möglich. Anschließend muss das Profil entweder als Default für den ganzen Workspace oder einzeln für die vier ProjektGG-Projekte festgelegt werden. Letzteres klappt über einen Rechtsklick auf das jeweilige Projekt und `Properties` > `Java Code Style` > `Formatter`. Hier können projekspezifische Einstellungen über einen Haken bei _Enable project specific settings_ aktiviert werden, und dann das jeweilige Profil unter _Active profile_ ausgewählt werden.
 
 <br>
 
