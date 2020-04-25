@@ -9,4 +9,4 @@ Neben einem höheren Einkommen und weiteren politischen Einflussmöglichkeiten b
 ### Stufe VII
 > Kanzler
 
-* **Kanzler:** Strafrechtliche Immunität; Legt fest, ob andere Religionen als die des Landesherren toleriert werden, d.h. ob diese keinen Beziehungsmalus bekommen. Der Kanzler kann nur vom Landesherren ernannt werden. Dafür treffen ihn im Falle einer Machtübernahme die härtesten Folgen, d.h. idR die längste Gefängnisstrafe.
+* **Kanzler:** Strafrechtliche Immunität; Legt fest, ob andere Religionen als die des Landesherren toleriert werden, d.h. ob diese keinen Beziehungsmalus bekommen und welchen Einfluss diese auf die Entscheidungsmöglichkeiten der Grauen Eminenz nehmen. Der Kanzler kann nur vom Landesherren ernannt werden. Dafür treffen ihn im Falle einer Machtübernahme die härtesten Folgen, d.h. idR die längste Gefängnisstrafe.
