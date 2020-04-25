@@ -1,4 +1,4 @@
-![Bamberg](https://www.stadtwerke-bamberg.de/de/Kopfnavigation/Unternehmen/Headerbild/bamberg-stadtwerke-luftbild-1400.jpg)
+![Bamberg](https://www.stadtwerke-bamberg.de/fileadmin/_processed_/7/a/csm_Bamberg_Stadtbild_2ccbbf9d97.jpeg)
 > ###### Bamberg von oben. Quelle: [stadtwerke-bamberg.de](https://www.stadtwerke-bamberg.de/de/Kopfnavigation/Unternehmen/Headerbild/bamberg-stadtwerke-luftbild-1400.jpg)
 
 Die Stadt(ansicht) ist der Mittelpunkt des Spiels. Dort kann der Spieler verschiedene Gebäude besuchen und in diesen jeweils Aktionen ausführen. Die erste spielbare Stadt wird [Bamberg](https://de.wikipedia.org/wiki/Bamberg) sein, welche einen der größten unversehrt erhaltenen historischen Stadtkerne besitzt.
