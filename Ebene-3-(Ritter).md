@@ -3,8 +3,8 @@ Neben einem höheren Einkommen und weiteren politischen Einflussmöglichkeiten b
 ### Stufe VII
 > Marschall,  Graue Eminenz
 
-* **Marschall:** Strafrechtliche Immunität; Kann die Todesstrafe im ganzen Land erlauben
-* **Graue Eminenz:** Strafrechtliche Immunität; Legt fest, ob andere Religionen (als die des Landesherren toleriert werden), d.h. ob diese keinen Beziehungsmalus bekommen
+* **Marschall:** Strafrechtliche Immunität; Kann die Todesstrafe im ganzen Land erlauben; entscheidet im Kriegsfall über Ausnahmen von der Wehrpflicht (Zahlung anstelle der Chance, dass der Abkömmling sein Leben im Krieg verlieren könnte)
+* **Graue Eminenz:** Strafrechtliche Immunität; Legt fest, ob andere Religionen (als die des Landesherren toleriert werden), d.h. ob diese keinen Beziehungsmalus bekommen; kann gewisse ketzerische Items verbieten
 
 ### Stufe VII
 > Kanzler
