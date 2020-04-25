@@ -1,7 +1,6 @@
-Zünfte sind Vereinigungen von Handwerkern und stellen das "Endgame" hinsichtlich der erlernten Professionen dar. Zur Zeit ist es angedacht insgesamt nur eine Zunft professions-übergreifend für alle Berufsgruppen zu unterhalten.
+Zünfte sind Vereinigungen von Handwerkern und stellen das "Endgame" hinsichtlich der erlernten Professionen dar. Mehrere Professionen unterhalten gemeinsam eine Zunft; insgesamt soll es 3-4 Zünfte geben. Die Mitgliedschaft in einer Zunft ist freiwillig.
 
-* Stirbt ein Handwerker und hinterlässt dabei Schulden, so übernimmt die Zunft diese -> guter "Gameplay-Grund" für Schuld-Ablass
-* Jede Zunft hat einen Zunftmeister. Dieser hält das Amt normalerweise lebenslang inne.
-   * Nachdem ein alter Zunftmeister sein Amt verliert, wird automatisch derjenige Charakter neuer Zunftmeister, der den höchsten Handwerkskunst-Wert innehat. Nur Charaktere, die bereits in einer Profession Stufe 6 erreicht haben, können Zunftmeister werden.
-   * Der Zunftmeister kann ein Richteinkommen für Angestellte festlegen; Angestellte, die weniger verdienen, werden daraufhin einen Beziehungsmalus erhalten
-* Evtl. gibt es auch noch weitere Ämter innerhalb der Gilde (Kämmerer, etc.)
+* Die Zunftmitgliedschaft kostet jeweils alle 4 Jahre einen bestimmten Betrag, der vom Zunftmeister festgelegt wird
+* Im Gegenzug gibt es bestimmte Vorteile als Zunftmitglied: einmalige Rente, wenn der Charakter stirbt; Feuerversicherung (all diese Werte können vom Zunftmeister angepasst werden)
+* Alle 12 Jahre wird ein Zunftmeister bestimmt. Dies ist der Charakter mit dem höchsten Professionslevel; sofern mehrere Charaktere bereits die Stufe 6 einer Profession erreicht haben, gewinnt der Charakter mit dem höchsten Handwerkskunst-Wert. 
+* Die Zunft kann ferner ein Richteinkommen für Angestellte festlegen; Angestellte, die weniger verdienen, werden daraufhin einen Beziehungsmalus erhalten
