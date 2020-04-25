@@ -4,9 +4,9 @@ Neben einem höheren Einkommen und weiteren politischen Einflussmöglichkeiten b
 > Marschall,  Graue Eminenz
 
 * **Marschall:** Strafrechtliche Immunität; Kann die Todesstrafe im ganzen Land erlauben; entscheidet im Kriegsfall über Ausnahmen von der Wehrpflicht (Zahlung anstelle der Chance, dass der Abkömmling sein Leben im Krieg verlieren könnte)
-* **Graue Eminenz:** Strafrechtliche Immunität; Legt fest, ob andere Religionen (als die des Landesherren toleriert werden), d.h. ob diese keinen Beziehungsmalus bekommen; kann gewisse ketzerische Items verbieten
+* **Graue Eminenz:** Strafrechtliche Immunität; entscheidet ob der [[Kirchenzehnt|Gesetze und Steuern]] entrichtet werden muss; kann persönliche Beziehungen zur Kirche enorm verschlechtern. Die Graue Eminenz kann außerdem landesweite Verordnungen zu religiösen Materien erlassen. Einen entsprechenden Rahmen gegen die Kirchenvertreter der Konfession vor, die der Landesherr innehat.
 
 ### Stufe VII
 > Kanzler
 
-* **Kanzler:** Strafrechtliche Immunität; entscheidet ob der [[Kirchenzehnt|Gesetze und Steuern]] entrichtet werden muss; kann persönliche Beziehungen zur Kirche enorm verschlechtern; Der Kanzler kann außerdem landesweite Verordnungen zu religiösen Materien erlassen. Dazu orientiert er sich an den Meinungen der Kirchenvertreter der Konfession, die der Landesherr innehat. Der Kanzler kann nur vom Landesherren ernannt werden. Dafür treffen ihn im Falle einer Machtübernahme die härtesten Folgen, d.h. idR die längste Gefängnisstrafe.
+* **Kanzler:** Strafrechtliche Immunität; Legt fest, ob andere Religionen als die des Landesherren toleriert werden, d.h. ob diese keinen Beziehungsmalus bekommen. Der Kanzler kann nur vom Landesherren ernannt werden. Dafür treffen ihn im Falle einer Machtübernahme die härtesten Folgen, d.h. idR die längste Gefängnisstrafe.
