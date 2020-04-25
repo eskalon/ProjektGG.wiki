@@ -9,4 +9,4 @@ Neben einem höheren Einkommen und weiteren politischen Einflussmöglichkeiten b
 ### Stufe VII
 > Kanzler
 
-* **Kanzler:** Strafrechtliche Immunität; entscheidet ob der [[Kirchenzehnt|Gesetze und Steuern]] entrichtet werden muss; kann persönliche Beziehungen zur Kirche enorm verschlechtern; Der Kanzler kann außerdem landesweite Verordnungen zu religiösen Materien erlassen. Dazu orientiert er sich an den Meinungen der Kirchenvertreter der Konfession, die der Landesherr innehat. Denn Kanzler treffen im Falle einer Machtübernahme die härtesten Folgen.
+* **Kanzler:** Strafrechtliche Immunität; entscheidet ob der [[Kirchenzehnt|Gesetze und Steuern]] entrichtet werden muss; kann persönliche Beziehungen zur Kirche enorm verschlechtern; Der Kanzler kann außerdem landesweite Verordnungen zu religiösen Materien erlassen. Dazu orientiert er sich an den Meinungen der Kirchenvertreter der Konfession, die der Landesherr innehat. Der Kanzler kann nur vom Landesherren ernannt werden. Dafür treffen ihn im Falle einer Machtübernahme die härtesten Folgen, d.h. idR die längste Gefängnisstrafe.
