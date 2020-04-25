@@ -20,7 +20,7 @@ Jeder Spieler bekommt pro Runde eine bestimmte Anzahl an AP, mit denen er versch
 
 ### Andere Orte
 * Handel am **[[Marktplatz]]** sowie direkt in den Betrieben; beim Handeln können gefälschte Gewichte eingesetzt werden, um die Gewinnmarge zu erhöhen
-* Bewerbung zu um und Ausführung von [[Ämtern|Amtsübersicht]] im **Ratshaus**
+* Bewerbung zu und Ausführung von [[Ämtern|Amtsübersicht]] im **Ratshaus**
 * Halten einer Rede auf dem **Marktplatz**: Verbessert die Beziehung zu den anderen Stadtbewohnern
 * Schmähgedichte ans **Schwarze Brett** heften
 * Beichte in der **Kirche**
@@ -43,4 +43,4 @@ Um andere Charaktere von etwas zu überzeugen bzw. damit Nichtspieler-Charaktere
 * **NPC-Trait-Modifier:** Jeder NPC hat einen [[Trait|Spieler]] inne, der jeweils bestimmte Entscheidungen beeinflusst
 * **Eigennutzen:** Welchen Nutzen der Charakter selbst aus der Aktion zieht: frei gewordenes Amt, unliebsamer Konkurrent ausgeschaltet, Straffälligkeit
 * **Schwierigkeitsmodifier:** Ein kleiner Modifier, der sich aus der Spiel-Schwierigkeit ergibt
-* **Temporärer Rundenmodifier:** Jede Runde wird ein Zufallsmodifier pro Charakter-Charakter-Beziehung "ausgewürfelt"; Umsetzung über Seid aus `characterId1`, `characterId2` und `roundCount`
+* **Temporärer Rundenmodifier:** Jede Runde wird ein Zufallsmodifier pro Charakter-Charakter-Beziehung "ausgewürfelt"; Umsetzung über Seed aus `characterId1`, `characterId2` und `roundCount`
