@@ -1,4 +1,4 @@
-Neben einem höheren Einkommen und weiteren politischen Einflussmöglichkeiten bergen Ämter der Stufen 7 und 8 auch ein gesteigertes Risiko: kommt es während ihrer Amtszeit zu politischen Verwerfungen und infolgedessen zu einer Absetzung des Landesherren, so wird die ganze politische Führungsebene in den Vorruhestand geschickt: das hat nicht nur den Verlust des Amtes, sondern auch Kerker, finanzielle Einbußen (Rückzahlung des vorigen Lohns & Zahlungen zum Freikauf aus dem Kerker) sowie Ansehens-Mali zur Folge. Ohne gute Verbindungen und solides finanzielles Polster sollte sich ein Spieler also lieber nicht an den höchsten politischen Ämtern versuchen.
+Neben einem höheren Einkommen und weiteren politischen Einflussmöglichkeiten bergen Ämter der Stufen 7 und 8 auch ein gesteigertes Risiko: kommt es während ihrer Amtszeit zu politischen Verwerfungen und infolgedessen zu einer Absetzung des Landesherren, so wird die ganze politische Führungsebene in den Vorruhestand geschickt: das hat nicht nur den Verlust des Amtes, sondern auch Kerker, finanzielle Einbußen (Rückzahlung des vorigen Lohns & Zahlungen zum Freikauf aus dem Kerker nach einer bestimmten Anzahl von Jahren) sowie Ansehens-Mali zur Folge. Ohne gute Verbindungen und solides finanzielles Polster sollte sich ein Spieler also lieber nicht an den höchsten politischen Ämtern versuchen.
 
 ### Stufe VII
 > Marschall,  Graue Eminenz
@@ -9,4 +9,4 @@ Neben einem höheren Einkommen und weiteren politischen Einflussmöglichkeiten b
 ### Stufe VII
 > Kanzler
 
-* **Kanzler:** Strafrechtliche Immunität; entscheidet ob der [[Kirchenzehnt|Gesetze und Steuern]] entrichtet werden muss; kann persönliche Beziehungen zur Kirche enorm verschlechtern; Der Kanzler kann außerdem landesweite Verordnungen zu religiösen Materien erlassen. Dazu orientiert er sich an den Meinungen der Kirchenvertreter der Konfession, die der Landesherr innehat.
+* **Kanzler:** Strafrechtliche Immunität; entscheidet ob der [[Kirchenzehnt|Gesetze und Steuern]] entrichtet werden muss; kann persönliche Beziehungen zur Kirche enorm verschlechtern; Der Kanzler kann außerdem landesweite Verordnungen zu religiösen Materien erlassen. Dazu orientiert er sich an den Meinungen der Kirchenvertreter der Konfession, die der Landesherr innehat. Denn Kanzler treffen im Falle einer Machtübernahme die härtesten Folgen.
