@@ -1,5 +1,5 @@
 ### Entities und Types
-Im `de.gg.game.entity`-Package [...]
+Im `de.gg.game.model.entities`-Package [...]
 
 <br>
 
