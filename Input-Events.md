@@ -18,14 +18,22 @@ Alle Methoden haben einen _boolean_-Return-Type, der angibt, ob das Input-Event 
 
 <br>
 
-Um einen `InputProcessor` zu registrieren, muss in einem Screen `addInputProcessor(inputProcessor)` aufgerufen werden. Hinter der Kulisse agiert ein [Input-Multiplexer](https://github.com/libgdx/libgdx/wiki/Event-handling#inputmultiplexer), der ein Input-Event der Reihe nach den in ihm registrierten `InputProcessor`s übergibt, bis einer das Event verarbeitet (d.h. _true_ zurückgibt). Der `BaseScreen` kümmert sich automatisch darum, dass die `InputProcessor`s beim Anzeigen des Screens (`show()`) registriert und beim Verstecken des Screens (`hide()`) wieder unregistriert werden.
+Um einen `InputProcessor` zu registrieren, muss in einem Screen `addInputProcessor(inputProcessor)` aufgerufen werden. Hinter der Kulisse agiert ein [Input-Multiplexer](https://github.com/libgdx/libgdx/wiki/Event-handling#inputmultiplexer), der ein Input-Event der Reihe nach den in ihm registrierten `InputProcessor`s übergibt, bis einer das Event verarbeitet (d.h. _true_ zurückgibt). Der `ScreenManager kümmert sich automatisch darum, dass die `InputProcessor`s beim Anzeigen des Screens (`show()`) registriert und beim Verstecken des Screens (`hide()`) wieder unregistriert werden.
 
-Um Input-Events auf dem UI handzuhaben, muss die entsprechende Scene2D-Stage als Listener registriert werden. Auch das geschieht automatisch in den `BaseUIScreens`.
+Um Input-Events auf dem UI handzuhaben, muss die entsprechende Scene2D-Stage als Listener registriert werden. Auch das geschieht automatisch in den `AbstractGGUIScreen`.
 
-Ein `InputProcessor`, der Tastendrücke abfangen möchte und dabei konfigurierbare Tastenbelegungen verwendet, kann das `SettableKeysProcessor`-Interface implementieren. Der `BaseScreen` sorgt dann dafür, dass dem `InputProcessor` über die `loadKeybinds(GameSettings)`-Methode des Interfaces jeweils die aktuellsten Spiel-Einstellungen mitgeteilt werden.
+`InputProcessor`, die Tastendrücke abfangen möchte und dabei konfigurierbare Tastenbelegungen verwendet, sind gehalten sog. `KeyBindings` zu verwenden. Diese Objekte aktualisieren sich automatisch, wenn der Nutzer eine Taste umbelegt. 
+
+```java
+this.forwardKey = settings.getKeybind("cameraForward");
+```
+
+```java
+if (forwardKey.isTriggered(keycode))
+   // ...
+```
 
 <br>
 
 ### Beispiele
-* Zur grundlegenden Funktionsweise siehe [`GameInputMultiplexer`](https://github.com/eskalon/ProjektGG/blob/49652cb8d0d1456766ff25a8068681a0f48226f1/game/src/main/java/de/gg/game/input/ProjektGGInputMultiplexer.java)
-* Als weiterführende, komplexere Beispiele bieten sich [`MapMovementInputController`](https://github.com/eskalon/ProjektGG/blob/49652cb8d0d1456766ff25a8068681a0f48226f1/game/src/main/java/de/gg/game/input/MapMovementInputController.java) und [`MapSelectionInputController`](https://github.com/eskalon/ProjektGG/blob/49652cb8d0d1456766ff25a8068681a0f48226f1/game/src/main/java/de/gg/game/input/MapSelectionInputController.java) an. Ersterer verwendet eine `update()`-Methode um mit einem Time-Delta die Input-Events kontinuierlich auf die Kamera zu übertragen, letzterer benötigt eine `update()`-Methode um Einfach- von Doppelklicks unterscheiden zu können und verwendet im Übrigen den `EventBus`, um seine Input-Events weiterzuleiten.
+* Als Beispiele bieten etwa sich [`MapMovementInputController`](https://github.com/eskalon/ProjektGG/blob/master/game/src/main/java/de/gg/game/input/MapMovementInputController.java) und [`MapSelectionInputController`](https://github.com/eskalon/ProjektGG/blob/master/game/src/main/java/de/gg/game/input/MapSelectionInputController.java) an. Ersterer verwendet eine `update()`-Methode um mit einem Time-Delta die Input-Events kontinuierlich auf die Kamera zu übertragen, letzterer benötigt eine `update()`-Methode um Einfach- von Doppelklicks unterscheiden zu können und verwendet im Übrigen den `EventBus`, um seine Input-Events weiterzuleiten.
