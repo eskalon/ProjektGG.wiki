@@ -42,7 +42,7 @@ Bevor einige Funktionen vollständig implementiert werden können, ist es nötig
    - [ ] Und ihrer Crafting-Rezepte (inklusive zuständiger Produktionsstätte)
    - [ ] Sowie der Marktstände, an denen sie ge- bzw. verkauft werden können
 - [ ] Professions-Liste:
-   - [x] Eine _abschließende_ Liste aller Professionen
+   - [ ] Eine _abschließende_ Liste aller Professionen **[WIP]**
    - [ ] Die Ausarbeitung der Professionsnamen (nach jeweiliger Stufe)
 - [ ] Gebäude-Liste:
    - [ ] Eine _abschließende_ Liste aller Produktionsgebäude (inklusive Upgrade-Stufen)
