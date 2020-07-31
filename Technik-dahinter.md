@@ -1,3 +1,3 @@
-ProjektGG ist in Java geschrieben und verwendet das [libGDX](https://libgdx.badlogicgames.com/)-Framework. Für den Netzwerk-Part wird eine angepasste Form der bekannten [Kryonet-Bibliothek](https://github.com/crykn/kryonet) verwendet.
+ProjektGG ist in Java geschrieben und verwendet das [libGDX](https://libgdx.badlogicgames.com/)-Framework. Den grundlegenden Aufbau des Spiels liefert [eskalon-commons](https://github.com/eskalon/eskalon-commons), wobei das Bildschirm-Management von [libgdx-screenmanager](https://github.com/crykn/libgdx-screenmanager) übernommen wird. Für den Netzwerk-Part wird eine angepasste Form der bekannten [Kryonet-Bibliothek](https://github.com/crykn/kryonet) verwendet.
 
-Für QoL-Funktionen in Verbindung mit Java und den EventBus setzen wir auf [Guava](https://github.com/google/guava). Zur JSON-(De)Serialisierung  wird [Gson](https://github.com/google/gson) herangezogen.
+Für den EventBus setzen wir (noch) auf [Guava](https://github.com/google/guava). Zur JSON-(De)Serialisierung  wird [Gson](https://github.com/google/gson) herangezogen.
