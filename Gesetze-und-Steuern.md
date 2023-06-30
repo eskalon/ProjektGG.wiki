@@ -10,7 +10,7 @@ Die weltlichen Gesetze werden grundsätzlich vom gesamten Stadtrat beschlossen.
 * Folter als Mittel der Kooperationserzwingung erlauben
 
 **Finanzgesetze:**
-* Importzölle (werden beim Einführen von Handelsgütern erhoben)
+* Importzölle (werden beim Einführen von Handelsgütern erhoben; Spieler können versuchen diese zu umgehen)
 * Bausteuer (wird auf Baupreise erhoben)
 * Erbschaftssteuer (um diese zu umgehen, kann Geld versteckt werden)
 * Pachtgebühren (werden allein vom Kämmerer festgelegt)
