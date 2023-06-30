@@ -7,8 +7,7 @@ Die weltlichen Gesetze werden grundsätzlich vom gesamten Stadtrat beschlossen.
 * Strafbarkeit der [[Beleidigung|Straftaten]]
 * Strafbarkeit des Glücksspiels
 * Körperliche [[Strafen|Straftaten]] (d.h. Hiebe) erlaubt
-* Gerichtliche Zweikampf zur Streitbeilegung (gilt nur für Straftaten gegen Personen; kann vom Betroffenen nach Verhängen der Strafe als Alternative angeboten werden)
-* Folter als Mittel der Kooperationserzwingung erlauben
+* Gerichtliche Zweikampf zur Streitbeilegung (gilt nur für Straftaten gegen Personen; kann vom Ankläger nach Verhängen der Strafe als Alternative angeboten werden)
 
 **Finanzgesetze:**
 * Importzölle (werden beim Einführen von Handelsgütern erhoben; Spieler können versuchen diese zu umgehen)
@@ -19,8 +18,9 @@ Die weltlichen Gesetze werden grundsätzlich vom gesamten Stadtrat beschlossen.
 
 **Landesgesetze:**
 Auf Landeseben gibt es die folgenden Gesetze:
-* Höhe des Kirchenzehnts (wird zusammen mit der Erbschaftssteuer erhoben)
+* Höhe des Kirchenzehnts (wird dann zusammen mit der Erbschaftssteuer erhoben)
 * Todesstrafe erlaubt
+* Folter (peinliche Befragung) erlaubt
 
 ### Geistliche Regelungen
 Zu den geistlichen Regelungen vertreten die Würdenträgern der einzelnen Konfessionen bestimmte Positionen. Die Religion des Landesherren entscheidet dann, wessen Regelungen Anwendung finden.
