@@ -23,7 +23,7 @@ Auf Landeseben gibt es die folgenden Gesetze:
 * Todesstrafe erlaubt
 
 ### Geistliche Regelungen
-Zu den geistlichen Regelungen vertreten die Würdenträgern der einzelnen Konfessionen bestimmte Positionen. Der Kanzler entscheidet dann die Religon, deren Regelungen Anwendung finden.
+Zu den geistlichen Regelungen vertreten die Würdenträgern der einzelnen Konfessionen bestimmte Positionen. Die Religion des Landesherren entscheidet dann, wessen Regelungen Anwendung finden.
 * Verwendung von Tränken (minder schwere Form der Hexerei)
 * Kosten eines Ablasses (der Straftaten "wieder gut macht"); Kosten sind zusätzlich abhängig von der Schwere eines Vergehens; ein Ablassbrief kann erst nach einer gewissen Zeitspanne nach einer begangenen Tat erworben werden
 * Verbot des Besitzes von Büchern
