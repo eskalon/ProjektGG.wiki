@@ -3,7 +3,7 @@ Neben einem höheren Einkommen und weiteren politischen Einflussmöglichkeiten b
 ### Stufe VII
 > Marschall,  Justizrat
 
-* **Marschall:** Strafrechtliche Immunität; bekommt Leibwache; entscheidet im Kriegsfall über Ausnahmen von der Wehrpflicht (Zahlung anstelle der Chance, dass der Abkömmling sein Leben im Krieg verlieren könnte).
+* **Marschall:** Strafrechtliche Immunität; bekommt Leibwache; entscheidet im Kriegsfall über Ausnahmen von der Wehrpflicht (Zahlung anstelle der Chance, dass der Abkömmling sein Leben im Krieg verlieren könnte); kann Absetzung des Stadt-Hauptmanns verlangen
 * **Justizrat:** Strafrechtliche Immunität; bekommt Leibwache; kann die Todesstrafe sowie die Folter im ganzen Land erlauben
 
 ### Stufe VII
