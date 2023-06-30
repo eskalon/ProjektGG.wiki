@@ -1,14 +1,14 @@
 ### Stufe IV
-> Stadträte, Schöffe, Kerkermeister
+> Stadträte, Notar, Kerkermeister
 
 * **Stadtrat:** Die Stadträte sind, wie der Name schon sagt, Teil des Stadtrats und damit an den legislativen Prozessen der Stadt maßgeblich mit beteiligt. Dadurch können sie Einfluss auf die [[finanziellen Regelungen|Gesetze und Steuern]] und das [[Strafgesetz|Gesetze und Steuern]] nehmen.
-* **Schöffe:** Führt die Loswahl bei Pattsituationen in Kabinettswahlen durch.
-* **Kerkermeister:** Verwaltet das Stadtgefängnis (und damit die Haftbedingungen eingekerkerter Straftäter) und kann, wenn  während eines Gerichtsprozesses eine Kooperationserzwingung notwendig wird, die angewendeten Foltermethoden auswählen
+* **Notar:** Führt die Loswahl bei Pattsituationen in Kabinettswahlen durch.
+* **Kerkermeister:** Verwaltet das Stadtgefängnis (und damit die Haftbedingungen eingekerkerter Straftäter) und kann, wenn während eines Gerichtsprozesses eine Kooperationserzwingung notwendig wird, die angewendeten Foltermethoden auswählen
 
 ### Stufe V
 > Kämmerer, Richter
 
-* **Kämmerer:** Der Kämmerer wird vom Bürgermeister ernannt und nimmt dadurch eine hervorgehobene Stellung im Stadtrat ein. Ihm obliegt es, das Geld der Stadt zu verwalten (oder zu veruntreuen), die Pachtgebühren der Stadt festzulegen sowie die Kosten für das Bürgerrecht (innerhalb eines Rahmens) zu regeln. Außerdem kann er einzelnen Zinsgebern Strafzahlungen auferlegen, wenn diese des Zinswucher schuldig sind. Des Weiteren ist er Teil des Stadtrates und stimmt somit über Gesetze mit ab.
+* **Kämmerer:** Der Kämmerer wird vom Bürgermeister ernannt und nimmt dadurch eine hervorgehobene Stellung im Stadtrat ein. Ihm obliegt es, das Geld der Stadt zu verwalten (oder zu veruntreuen), die Pachtgebühren der Stadt festzulegen sowie die Kosten für das Bürgerrecht (innerhalb eines Rahmens) zu regeln. Außerdem kann er einzelnen Zinsgebern Strafzahlungen auferlegen, wenn diese des Zinswuchers schuldig sind. Des Weiteren ist er Teil des Stadtrates und stimmt somit über Gesetze mit ab.
 * **Richter:** Zusammen mit dem vorsitzenden Richter stimmen die Richter in Strafverfahren über das Schicksal der Angeklagten ab.
 
 ### Stufe VI
