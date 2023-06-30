@@ -1,3 +1,3 @@
 Auf Seiten der Kirche gibt es pro Konfession einen Kardinal. Dieser belohnt hinreichend fromme (und gut betuchte) Bürger für ihren "Einsatz für den Glauben". Möglich sind etwa die in­qui­si­to­rische Untersuchung einer unliebsamen Person, deren Exkommunikation oder gar die Heiligsprechung seiner selbst.
 
-Die Religion des Landesherren bestimmt des Weiteren die Landesreligion -> die Meinungen der Vertreter dieser Religion zu [[Nekromantie, Büchern und Tränken|Gesetze und Steuern]] beeinflusst die entsprechenden gesetzlichen Entscheidungen zu diesen (die die Graue Eminenz trifft).
+Die Religion des Landesherren bestimmt des Weiteren die Landesreligion -> die Meinungen der Vertreter dieser Religion zu [[Nekromantie, Büchern und Tränken|Gesetze und Steuern]] sind dann ausschlaggebend
