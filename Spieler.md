@@ -26,7 +26,7 @@ Die tatsächlichen Werte, die bspw. bei einem Handel oder vor Gericht Anwendung 
 * **Geschlecht**
 * **Geld**
 * **[[Amt|Amtsübersicht]]**
-* **[[Sozialer Status:|Sozialer Status]]** Nichtbürger, Bürger, Patrizier, Ritter (niederer Adel), Freiherr (titulierter Adel)
+* **[[Sozialer Status:|Sozialer Status]]** Beisasse, Bürger, Patrizier, Ritter (niederer Adel), Freiherr (titulierter Adel), Graf
 * **[[Höchste innegehabte Amtsstufe|Amtsübersicht]]**
 * **Ansehen:** gibt wieder, ob einer Person Vertrauen entgegen gebracht wird; beeinflusst hauptsächlich die Beliebtheit zu anderen Personen, fließt aber bei Gerichtsentscheidungen sowie Wahlen stärker ein; kann durch das Innehaben eines Amtes sowie Amtsentscheidungen verbessert werden; sinkt durch offenkundig fälschliche Amtsentscheidungen (bspw. falsche Verurteilungen; schikanöse Hausdurchsuchungen) sowie begangene Straftaten ab; wird auch temporär durch vorgetragene Reden am Marktplatz und Schmähgedichte beeinflusst
 * Temporäre **Beliebtheitsmodifikatoren** zu anderen Charakteren: erreichbar durch Bestechung, Geschenke, Gegenstimmen zur Abwahl etc. -> hat Auswirkungen auf die [[Entscheidungen der NPCs|Aktionsmöglichkeiten]]
