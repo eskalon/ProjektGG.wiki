@@ -4,9 +4,9 @@ Neben einem höheren Einkommen und weiteren politischen Einflussmöglichkeiten b
 > Marschall,  Justizrat
 
 * **Marschall:** Strafrechtliche Immunität; bekommt Leibwache; entscheidet im Kriegsfall über Ausnahmen von der Wehrpflicht (Zahlung anstelle der Chance, dass der Abkömmling sein Leben im Krieg verlieren könnte).
-* **Justizrat:** Strafrechtliche Immunität; bekommt Leibwache; kann die Todesstrafe im ganzen Land erlauben; setzt fest, ob ein [[Kirchenzehnt|Gesetze und Steuern]] erhoben wird.
+* **Justizrat:** Strafrechtliche Immunität; bekommt Leibwache; kann die Todesstrafe sowie die Folter im ganzen Land erlauben
 
 ### Stufe VII
 > Kanzler
 
-* **Kanzler:** Strafrechtliche Immunität; bekommt Leibwache; kann (kleineres) Bauwerk an Stadt stiften; entscheidet die Religion, der deren [[Regelungen|Gesetze und Steuern]] Anwendung finden; den Kanzler treffen im Falle einer Machtübernahme die härtesten Folgen, d.h. i.d.R. die längste Gefängnisstrafe.
+* **Kanzler:** Strafrechtliche Immunität; bekommt Leibwache; kann (kleineres) Bauwerk an Stadt stiften; setzt fest, ob ein [[Kirchenzehnt|Gesetze und Steuern]] erhoben wird sowie dessen Höhe; den Kanzler treffen im Falle einer Machtübernahme die härtesten Folgen, d.h. i.d.R. die längste Gefängnisstrafe.
