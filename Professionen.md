@@ -28,4 +28,4 @@ Diese Berufe können erst als zweite Profession, also nach (Fast-)Vollendung des
 * **Wegelagerer:** Überfällt Transporte (außerhalb der Stadt) und agiert damit als Gegenspieler des Händlers; kann außerdem äußerst riskante Entführungen vornehmen; kann Schutzgeld (v.a. von Händlern) erpressen
 
 ### Ressourcen
-Für die drei der ausschließlichen Produktionsberufe (Schmied, Steinmetz, Tischler) gibt es die Möglichkeit, eine entsprechende Ressourcen-Lokation von der Stadt zu pachten (Miene, Steinbruch, Waldstück), wodurch sich die Gewinnmarge dieser Berufe merklich erhöht.
+Für drei der ausschließlichen Produktionsberufe (Schmied, Steinmetz, Tischler) gibt es die Möglichkeit, eine entsprechende Ressourcen-Lokation von der Stadt zu pachten (Miene, Steinbruch, Waldstück), wodurch sich die Gewinnmarge dieser Berufe merklich erhöht.
