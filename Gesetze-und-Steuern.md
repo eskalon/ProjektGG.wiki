@@ -5,8 +5,9 @@ Die weltlichen Gesetze werden grundsätzlich vom gesamten Stadtrat beschlossen.
 
 **Strafgesetze:**
 * Strafbarkeit der [[Beleidigung|Straftaten]]
-* Körperliche [[Strafen|Straftaten]] (d.h. Hiebe)
-* Gerichtliche Zweikampf zur Streitbeilegung (kann dann vom Kläger als Alternative zum Richterurteil angeboten werden)
+* Strafbarkeit des Glücksspiels
+* Körperliche [[Strafen|Straftaten]] (d.h. Hiebe) erlaubt
+* Gerichtliche Zweikampf zur Streitbeilegung (gilt nur für Straftaten gegen Personen; kann vom Betroffenen nach Verhängen der Strafe als Alternative angeboten werden)
 * Folter als Mittel der Kooperationserzwingung erlauben
 
 **Finanzgesetze:**
@@ -16,9 +17,13 @@ Die weltlichen Gesetze werden grundsätzlich vom gesamten Stadtrat beschlossen.
 * Pachtgebühren (werden allein vom Kämmerer festgelegt)
 * Wucherzinssatz (bestimmt, ab welchem Zinssatz der Zinsgeber wegen Wuchers belangt werden kann; d.h. ab wann der Kämmerer Strafzahlungen verlangen kann)
 
+**Landesgesetze:**
+Auf Landeseben gibt es die folgenden Gesetze:
+* Höhe des Kirchenzehnts (wird zusammen mit der Erbschaftssteuer erhoben)
+* Todesstrafe erlaubt
+
 ### Geistliche Regelungen
-Zu den geistlichen Regelungen vertreten die Würdenträgern der einzelnen Konfessionen bestimmte Positionen. Die graue Eminenz kann dann entscheiden, ob und v.a. wessen einzelne Regelungen Anwendung finden. Dazu orientiert er sich an den Meinungen der tolerierten Religionen, welche wiederum der Kanzler bestimmt.
+Zu den geistlichen Regelungen vertreten die Würdenträgern der einzelnen Konfessionen bestimmte Positionen. Der Kanzler entscheidet dann die Religon, deren Regelungen Anwendung finden.
 * Verwendung von Tränken (minder schwere Form der Hexerei)
 * Kosten eines Ablasses (der Straftaten "wieder gut macht"); Kosten sind zusätzlich abhängig von der Schwere eines Vergehens; ein Ablassbrief kann erst nach einer gewissen Zeitspanne nach einer begangenen Tat erworben werden
-* Höhe des Kirchenzehnts (wird zusammen mit der Erbschaftssteuer erhoben); ob der Kirchenzehnt überhaupt bezahlt werden muss, entscheidet der Kanzler
 * Verbot des Besitzes von Büchern
