@@ -17,7 +17,7 @@ Diese Berufe sind direkt beim Start des Spiels für den Nutzer auswählbar.
 * **Wirt (eines Gasthauses):** Vermietet Zimmer; verkauft selbst hergestelltes Essen und Brauerzeugnisse
 
 ### Weiterführende Berufe
-Diese Berufe können erst als zweite Profession, also nach (Fast-)Vollendung des ersten Berufs, ausgewählt werden. Grund dafür sind entweder das hohe erforderliche Startkapital oder die notwendigen Ressourcen.
+Diese Berufe können erst als zweite Profession, also nach (Fast-)Vollendung des ersten Berufs, ausgewählt werden. Grund dafür sind entweder das hohe erforderliche Startkapital, eine benötigte Ausbildung oder die notwendigen Ressourcen.
 
 * **Bankier:** Verleiht Geld; Wechselt das Geld für den Händler
 * **Baumeister:** Kann von seinen Angestellten Gebäude aus Holzlatten und Steinen errichten lassen; Diese Häuser kosten dementsprechend keinen Anfangspreis; lohnt sich v.a. bei teureren Gebäuden
