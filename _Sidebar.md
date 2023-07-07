@@ -1,7 +1,7 @@
 # Inhaltsverzeichnis
 * **[[Home]]**
 * **[[Momentaner Stand]]**
-* **[[Umsetzung]]**
+* **Umsetzung**
    * [[Code Style]]
    * [[Einstieg in den Source Code]]
    * [[Entity Handling]]
@@ -13,7 +13,7 @@
    * [[Projekt einrichten]]
    * [[Screens]]
    * [[Technik dahinter]]
-* **[[Features|Feature-Überblick]]**
+* **Features**
    * [[Aktionsmöglichkeiten]]
    * [[Amtsübersicht]]
       * [[Ebene 1 (Bürger)]]
