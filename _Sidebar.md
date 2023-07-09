@@ -1,6 +1,5 @@
 # Inhaltsverzeichnis
 * **[[Home]]**
-* **[[Momentaner Stand]]**
 * **Umsetzung**
    * [[Code Style]]
    * [[Einstieg in den Source Code]]
