@@ -1,10 +1,10 @@
 Neben einem höheren Einkommen und weiteren politischen Einflussmöglichkeiten bergen Ämter der Stufen 7 und 8 auch ein gesteigertes Risiko: kommt es während ihrer Amtszeit zu politischen Verwerfungen und infolgedessen zu einer Absetzung des Landesherren, so muss auch die Inhaber der Hofämter die Konsequzen tragen: es kommt nicht nur zu einem Verlust des Amtes, sondern auch zu einem Aufenthalt im Kerker, finanzielle Einbußen (Rückzahlung des vorigen Lohns und Ablösezahlungen bei Entlass aus dem Kerker) sowie Ansehens-Mali. Ohne gute Verbindungen und solides finanzielles Polster sollte sich ein Spieler also lieber nicht an den höchsten politischen Ämtern versuchen.
 
 ### Stufe VII
-> Marschall,  Justizrat
+> Geheimrat,  Justizrat
 
-* **Marschall:** Strafrechtliche Immunität; bekommt Leibwache; entscheidet im Kriegsfall über Ausnahmen von der Wehrpflicht (Zahlung anstelle der Chance, dass der Abkömmling sein Leben im Krieg verlieren könnte); kann Absetzung des Stadt-Hauptmanns verlangen
-* **Justizrat:** Strafrechtliche Immunität; bekommt Leibwache; kann die Todesstrafe sowie die Folter im ganzen Land erlauben
+* **Geheimrat:** Strafrechtliche Immunität; bekommt Leibwache; bekommt einen eigenen Spitzel, den er nach seinem Belieben einsetzen kann; kann eine vorläufige Verhaftung anordnen; kann eine Person verprügeln lassen
+* **Justizrat:** Strafrechtliche Immunität; bekommt Leibwache; kann die Todesstrafe sowie die Folter im ganzen Land erlauben; außerdem kann er dem Landesherren vorschlagen eine verhängte Haftstrafe zu verkürzen; er kann zudem den Landesherren ersuchen jemanden zu verbannen
 
 ### Stufe VII
 > Kanzler
