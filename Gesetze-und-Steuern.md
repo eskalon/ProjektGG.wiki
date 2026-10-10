@@ -1,7 +1,7 @@
 Eine Übersicht über die im Spiel veränderbaren Gesetze (Game-Rules):
 
 ### Weltlich
-Die weltlichen Gesetze werden grundsätzlich vom gesamten Stadtrat beschlossen.
+Die weltlichen Gesetze werden grundsätzlich vom Stadtrat beschlossen.
 
 **Strafgesetze:**
 * Strafbarkeit der [[Beleidigung|Straftaten]]
