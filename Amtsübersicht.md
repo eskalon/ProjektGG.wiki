@@ -12,11 +12,10 @@ In die Ämterlaufbahn einzusteigen macht neben der vielfältigen Berufswelt den 
 ![Ämterübersicht](https://www.dropbox.com/s/khf2mwn8uo5cnm0/aemter.png?raw=1)
 
 **Besonderheiten:**
-* Die drei Stadträte (grün gestrichelt) werden von Ratsassistent, Ratsinformant und Hauptmann gewählt. Diese drei stimmen auch über deren Absetzung ab. Entsprechende Absetzungs-Anträge kommen aber weiterhin aus den Reihen der Stadtrats-Kammer.
+* Die drei Stadträte (grün gestrichelt) werden von Bürgermeister und Kämmerer zusammen gewählt.
 * Das Amt des Landesherren kann nicht erreicht werden.
 * Auf Landesebene werden Absetzungsanträge allein vom Landesherren entschieden.
-* Bürgermeister und Vorsitzender Richter haben eine Amtszeit von 3 bzw. 5 Jahren. D.h. nach dieser Zeitspanne verlieren sie das Amt automatisch und es wird neu ausgeschrieben. Die bisherigen Amtsinhaber können sich aber erneut bewerben.
-* Der Bürgermeister kann nicht abgewählt werden.
+* Der Vorsitzende Richter hat eine Amtszeit von vier Jahren. D.h. nach dieser Zeitspanne verliert er das Amt automatisch und es wird neu ausgeschrieben. Der bisherige Amtsinhaber kann sich aber erneut bewerben. Eine vorzeitige Abwahl ist nicht möglich.
 
 <br>
 
