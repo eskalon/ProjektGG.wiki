@@ -3,16 +3,16 @@
 
 * **Stadtrat:** Die Stadträte sind, wie der Name schon sagt, Teil des Stadtrats und damit an den legislativen Prozessen der Stadt maßgeblich mit beteiligt. Dadurch können sie Einfluss auf die [[finanziellen Regelungen|Gesetze und Steuern]] und das [[Strafgesetz|Gesetze und Steuern]] nehmen.
 * **Notar:** Führt die Loswahl bei Pattsituationen in Kabinettswahlen durch.
-* **Kerkermeister:** Verwaltet das Stadtgefängnis (und damit die Haftbedingungen eingekerkerter Straftäter) und kann, wenn während eines Gerichtsprozesses eine Kooperationserzwingung notwendig wird, die angewendeten Foltermethoden auswählen
+* **Kerkermeister:** Verwaltet das Stadtgefängnis (und damit die Haftbedingungen eingekerkerter Straftäter) und kann, wenn während eines Gerichtsprozesses eine Kooperationserzwingung notwendig wird, die angewendeten Foltermethoden auswählen.
 
 ### Stufe V
 > Kämmerer, Richter
 
-* **Kämmerer:** Der Kämmerer wird vom Bürgermeister ernannt und nimmt dadurch eine hervorgehobene Stellung im Stadtrat ein. Ihm obliegt es, das Geld der Stadt zu verwalten (oder zu veruntreuen), die Pachtgebühren der Stadt festzulegen sowie die Kosten für das Bürgerrecht (innerhalb eines Rahmens) zu regeln. Außerdem kann er einzelnen Zinsgebern Strafzahlungen auferlegen, wenn diese des Zinswuchers schuldig sind. Des Weiteren ist er Teil des Stadtrates und stimmt somit über Gesetze mit ab.
+* **Kämmerer:** Der Kämmerer wird vom Bürgermeister ernannt und nimmt dadurch eine hervorgehobene Stellung im Stadtrat ein. Ihm obliegt es, das Geld der Stadt zu verwalten (oder zu veruntreuen) und die Pachtgebühren der Stadt für ihre Grundstücke festzulegen. Außerdem kann er im Namen der Stadt Kredite vergeben. Er stimmt nicht mit über Gesetze mit ab.
 * **Richter:** Zusammen mit dem vorsitzenden Richter stimmen die Richter in Strafverfahren über das Schicksal der Angeklagten ab.
 
 ### Stufe VI
 > Bürgermeister, Vorsitzender Richter
 
-* **Bürgermeister:** Der Bürgermeister ist der höchste Vertreter der Stadt. Er hat eine Amtszeit von drei Jahren, d.h. sein Amt wird nach drei Jahren neu ausgeschrieben, und er besitzt strafrechtliche Immunität. Als Teil des Stadtrates ist er selbstverständlich ebenfalls an den [[legislativen Prozessen der Stadt|Gesetze und Steuern]] beteiligt. Außerdem kann der Bürgermeister (kleinere) temporäre Verordnungen erlassen, wie z.B. das Verhängen von Sperrstunden (der Markt macht früher zu) oder ein generelles Bauverbot.
-* **Vorsitzender Richter:** Der Vorsitzende Richter ist der höchste Vertreter der Judikativen. Er hat eine Amtszeit von fünf Jahren, d.h. sein Amt wird nach fünf Jahren neu ausgeschrieben, und er besitzt strafrechtliche Immunität. Er stimmt zusammen mit den anderen Richtern über das Schicksal der Angeklagten ab und ist alleine dafür zuständig, das verhängte [[Strafmaß|Straftaten]] festzulegen.
+* **Bürgermeister:** Der Bürgermeister ist der höchste Vertreter der Stadt. Als Teil des Stadtrates ist er selbstverständlich ebenfalls an den [[legislativen Prozessen der Stadt|Gesetze und Steuern]] beteiligt. Er verleiht zudem den Stadtschlüssel und kann die öffentliche Meinung über andere Personen beeinflussen.
+* **Vorsitzender Richter:** Der Vorsitzende Richter ist der höchste Vertreter der Judikativen. Er hat eine Amtszeit von vier Jahren, d.h. sein Amt wird nach dieser Zeit automatisch neu ausgeschrieben. Zuvor kann er nicht abgesetzt werden. Er stimmt zusammen mit den anderen Richtern über das Schicksal der Angeklagten ab und ist alleine dafür zuständig, das verhängte [[Strafmaß|Straftaten]] festzulegen.
