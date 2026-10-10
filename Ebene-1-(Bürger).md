@@ -13,6 +13,6 @@
 
 Die Ämter der dritten Stufe sind die höchsten in ihrem jeweiligen Kabinett und sind die ersten Ämter, die spezifische Aktionen mit sich bringen.
 
-* **Amtmann/Amtfrau:** Betriebsprüfung, um die Verwendung gefälschter Gewichte oder die Einfuhr unverzollter Waren aufzudecken, außerdem werden dabei Informationen über die aktuelle Produktion und den Warenbestand aufgedeckt und der Betrieb ist während der Durchsuchung stillgelegt; außerdem kostet die Prüfung den Betroffenen AP.
+* **Amtmann/Amtfrau:** Betriebsprüfung, um die Verwendung gefälschter Gewichte, die Einfuhr unverzollter Waren oder den Besitz illegaler Güter aufzudecken, außerdem werden dabei Informationen über die aktuelle Produktion und den Warenbestand aufgedeckt. Der Betrieb ist während der Durchsuchung stillgelegt; außerdem kostet die Prüfung den Betroffenen AP.
 * **Ratsinformant:** Dem Ratsinformanten steht ein Spitzel zur Verfügung, den er auf Kosten der Stadt nach seinem Belieben einsetzen kann
-* **Hauptmann:** Der Hauptmann steht der Stadtwache vor und er kann die Prioritäten dieser festlegen (Gebiet öfter/seltener patrouillieren). Außerdem kann er für einige Zeit eine Sperrstunde verhängen (der Markt macht früher zu; ggf. ist Verlassen des Hauses verboten). Er kann zudem jemanden durchsuchen lassen, was AP kostet und das Inventar auf verbotene Gegenstände durchsucht.
+* **Hauptmann:** Der Hauptmann steht der Stadtwache vor und er kann die Prioritäten dieser festlegen (Gebiet öfter/seltener patrouillieren). Außerdem kann er für einige Zeit eine Sperrstunde verhängen (das Verlassen des Hauses ist dann verboten). Er kann zudem jemanden durchsuchen lassen, was AP kostet und das Inventar auf verbotene Gegenstände durchsucht.
