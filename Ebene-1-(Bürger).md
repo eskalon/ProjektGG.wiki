@@ -11,8 +11,8 @@
 ### Stufe III
 > Amtmann/Amtfrau, Ratsinformant, Hauptmann
 
-Die Ämter der dritten Stufe sind die höchsten in ihrem jeweiligen Kabinett und wählen die Mitglieder des Stadtrats. Sie sind außerdem die ersten Ämter, die spezifische Aktionen mit sich bringen.
+Die Ämter der dritten Stufe sind die höchsten in ihrem jeweiligen Kabinett und sind die ersten Ämter, die spezifische Aktionen mit sich bringen.
 
-* **Amtmann/Amtfrau:** Betriebsprüfung, um die Verwendung gefälschter Gewichte oder die Einfuhr unverzollter Waren aufzudecken; Finanzprüfungen (einzelner Bürger), um das "Verstecken" von Geldern (zum Hintergehen der Erbschaftssteuer) aufzudecken
+* **Amtmann/Amtfrau:** Betriebsprüfung, um die Verwendung gefälschter Gewichte oder die Einfuhr unverzollter Waren aufzudecken, außerdem werden dabei Informationen über die aktuelle Produktion und den Warenbestand aufgedeckt und der Betrieb ist während der Durchsuchung stillgelegt; außerdem kostet die Prüfung den Betroffenen AP.
 * **Ratsinformant:** Dem Ratsinformanten steht ein Spitzel zur Verfügung, den er auf Kosten der Stadt nach seinem Belieben einsetzen kann
-* **Hauptmann:** Der Hauptmann kann auf Grundlage von mehr oder mindern vertrauenswürdigen Hinweisen Hausdurchsuchungen anordnen; Die Anforderungen an die Vertrauenswürdigkeit der Hinweise steigen mit dem öffentlichen Ansehen eines Spielers; Von den Durchsuchungen gänzlich ausgeschlossen sind alle Amtsträger mit einem Amt über Stufe 4
+* **Hauptmann:** Der Hauptmann steht der Stadtwache vor und er kann die Prioritäten dieser festlegen (Gebiet öfter/seltener patrouillieren). Außerdem kann er für einige Zeit eine Sperrstunde verhängen (der Markt macht früher zu; ggf. ist Verlassen des Hauses verboten). Er kann zudem jemanden durchsuchen lassen, was AP kostet und das Inventar auf verbotene Gegenstände durchsucht.
