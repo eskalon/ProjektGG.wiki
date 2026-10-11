@@ -17,7 +17,7 @@
    * [[Amtsübersicht]]
       * [[Ebene 1 (Bürger)]]
       * [[Ebene 2 (Patrizier)]]
-      * [[Ebene 3 (Ritter)]]
+      * [[Ebene 3 (Freiherr)]]
    * [[Gesetze und Steuern]]
    * [[Ideen]]
    * [[Items]]
