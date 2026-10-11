@@ -1,9 +1,13 @@
 Jeder Spieler bekommt pro Runde eine bestimmte Anzahl an AP, mit denen er verschiedene Aktionen ausführen kann. Manche Aktionen erfordern auch Geld anstelle von AP.
 
 ### Aktionen über das Charaktermenu
-* Mögliche Ehepartner anzeigen: Liefert eine Liste aller möglichen Ehepartner, nach verschiedenen Faktoren sortierbar
+* Mögliche Ehepartner anzeigen: Liefert eine Liste aller möglichen Ehepartner, nach verschiedenen Faktoren sortierbar -> im Anschluss sind verschiedene Aktionen möglich, mit denen der oder die Begehrte umworben werden kann
 * Arzt aufsuchen: gibt Informationen über die eigene Gesundheit, ermöglicht unter Umständen die Heilung bestimmter Krankheiten & Zustände
 * Advokat aufsuchen: zeigt die eigenen Straftaten an
+* Person beleidigen
+* Furcht einflößen
+
+Manche dieser Aktionen sind nur ab einem bestimmten sozialen Status möglich.
 
 Sofern der Spieler ein Amt innehat, kann er auch die entsprechenden Amtsaktionen ausführen. Dazu gehört immer auch:
 * Amt niederlegen
@@ -32,13 +36,15 @@ Sofern der Spieler ein Amt innehat, kann er auch die entsprechenden Amtsaktionen
 * Bewerbung zu und Ausführung von [[Ämtern|Amtsübersicht]] im **Ratshaus**; ebenso kann hier Anklage gegen andere Spieler erhoben werden
 * Halten einer Rede auf dem **Marktplatz**: Verbessert die Beziehung zu den anderen Stadtbewohnern
 * Schmähgedichte ans **Schwarze Brett** heften
-* Beichte in der **Kirche**
+* Beichte in der **Kirche** (bzw. bei Großinquisitor?)
 * Auf einem **abgelegenen Waldstück** können Wagemutige Hexerei praktizieren -> Items und Statuseffekte (für sich und andere)
 
 ### Zwielichtiges Eck
 Verbrecherbanden können angeheuert werden gewisse unlautere Aktionen auszuführen:
 * **Verprügeln**
 * **Gift- bzw. Brandanschlag**
+* **Leibwache anheuern**
+* **Wache für Gebäude anheuern**
 
 ### Aktionen mit anderen Charakteren
 Um andere Charaktere von etwas zu überzeugen bzw. damit Nichtspieler-Charaktere eine bestimmte Entscheidung treffen, muss folgende Bedingung erfüllt sein:
