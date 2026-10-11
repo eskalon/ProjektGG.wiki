@@ -1,6 +1,8 @@
 Der Spieler kann verschiedene Soziale Status erreichen:
+* _(Unfreier?)_
 * **Beisasse:** Das ist der anfängliche Status eines jeden Spielers
 * **Bürger:** Kann ab einem geringen Vermögen im [[Rathaus]] erworben werden
+* _(Großbürger?)_
 * **Patrizier:** Kann ab einem gewissen Vermögen im [[Rathaus]] erworben werden
 * **Edelmann:** Wird automatisch verliehen, sobald gewisses Vermögen, schonmal irgendein Amt und besserer Wohnsitz
 * **Ritter:** Angehöriger des Adels; wird durch den Ritterschlag (zumindest formal, letztlich aber doch nur eine Urkunde) durch einen Angehörigen des Hofes erhalten; wird automatisch ab einem gewissen Vermögen und einem angemessenen Wohnsitz verliehen
