@@ -9,4 +9,9 @@ Der Spieler kann verschiedene Soziale Status erreichen:
 * **Graf:** Angehöriger des Adels; wird automatisch durch den Landesherren verliehen, sobald ein Spieler eine Position im Kabinett des Landesherren innehatte
 * **Fürst:** Angehöriger des Adels; wird automatisch durch den Landesherren verliehen, sobald ein Spieler insgesamt 10 Jahre lang die Position des Kanzlers bekleidet hat
 
-Bis auf die anfänglichen vier Status werden die sozialen Status alle automatisch bei Erlangung eines gewissen Vermögens verliehen. Die vier Adelstitel werden folgendermaßen in einen Namen integriert: `[Vorname] [Titel] von [Nachname]`
+Bis auf die anfänglichen vier Status werden die sozialen Status alle automatisch bei Erlangung eines gewissen Vermögens verliehen. Die vier Adelstitel werden folgendermaßen in einen Namen integriert: `[Vorname] [Titel] von [Nachname]`.
+
+Höhere soziale Status bringen verschiedene Vorteile mit sich bzw. schalten verschiedene Dinge frei:
+* Besserer Wohnsitz erlaubt
+* Erhöhte Kreditwürdigkeit
+* Höhere Anzahl an besessenen Gebäude erlaubt 
