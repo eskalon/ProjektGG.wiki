@@ -2,12 +2,21 @@ Jeder Spieler bekommt pro Runde eine bestimmte Anzahl an AP, mit denen er versch
 
 ### Aktionen über das Charaktermenu
 * Mögliche Ehepartner anzeigen: Liefert eine Liste aller möglichen Ehepartner, nach verschiedenen Faktoren sortierbar
+* Arzt aufsuchen: gibt Informationen über die eigene Gesundheit, ermöglicht unter Umständen die Heilung bestimmter Krankheiten & Zustände
+* Advokat aufsuchen: zeigt die eigenen Straftaten an
+
+Sofern der Spieler ein Amt innehat, kann er auch die entsprechenden Amtsaktionen ausführen. Dazu gehört immer auch:
+* Amt niederlegen
+* Absetzung beantragen
 
 ### Aktionen im eigenen Haus
 * **Bespitzelung:** Deckt [[Straftaten|Gesetze und Steuern]] des anderen Spielers auf
 * Verbesserung der eigenen **[[Fähigkeiten|Spieler]]**
+* Neuen **Beruf erlernen/Beruf wechseln**
 * **Bestechung:** Zeitlich begrenzter Beliebtheits-Buff; evtl. auch konkreter Stimmenkauf möglich
 * **Erpressung:** Geldzahlung gegen die Geheimhaltung bestimmter Informationen
+* **Testament** aufsetzen
+* **Fest ausrichten:** steigert das eigene Ansehen
 
 ### Aktionen im Betrieb
 * Güterproduktion
@@ -19,8 +28,8 @@ Jeder Spieler bekommt pro Runde eine bestimmte Anzahl an AP, mit denen er versch
 * **Besuchen:** Ein freundliches Gespräch unter Spielern, bei dem die eine oder andere Information den Besitzer wechseln sowie eine Beziehung dauerhaft verbessert werden kann
 
 ### Andere Orte
-* Handel am **[[Marktplatz]]** sowie direkt in den Betrieben; beim Handeln können gefälschte Gewichte eingesetzt werden, um die Gewinnmarge zu erhöhen
-* Bewerbung zu und Ausführung von [[Ämtern|Amtsübersicht]] im **Ratshaus**
+* Handel am **[[Marktplatz]]** sowie direkt in den Betrieben; beim Handeln können gefälschte Gewichte (Item) eingesetzt werden, um die Gewinnmarge zu erhöhen
+* Bewerbung zu und Ausführung von [[Ämtern|Amtsübersicht]] im **Ratshaus**; ebenso kann hier Anklage gegen andere Spieler erhoben werden
 * Halten einer Rede auf dem **Marktplatz**: Verbessert die Beziehung zu den anderen Stadtbewohnern
 * Schmähgedichte ans **Schwarze Brett** heften
 * Beichte in der **Kirche**
