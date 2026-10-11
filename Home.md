@@ -10,6 +10,4 @@ Dieses Wiki soll einen Überblick über die geplanten Features von ProjektGG lie
 
 ### Die Umsetzung
 
-ProjektGG verwendet als Grundlage das Java-Framework [libGDX](https://libgdx.badlogicgames.com/) sowie eine angepasste Version von [Kryonet](https://github.com/crykn/kryonet). Mehr zur Technik dahinter ist [[hier|Technik dahinter]] zu finden. 
-
-Eine gute **Einführung in den Source Code** liefert  [[dieser Eintrag|Einstieg in den Source Code]].
+ProjektGG verwendet als Grundlage [libGDX](https://libgdx.com/) sowie darauf aufbauend [pancake](https://github.com/eskalon/pancake). Das Screen-Management wird von [libgdx-screenmanager](https://github.com/crykn/libgdx-screenmanager) übernommen. Für das Networking wird eine Fork von [KryoNet](https://github.com/crykn/kryonet) verwendet. 
