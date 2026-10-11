@@ -3,7 +3,7 @@
 
 * **Stadtrat:** Die Stadträte sind, wie der Name schon sagt, Teil des Stadtrats und damit an den legislativen Prozessen der Stadt maßgeblich mit beteiligt. Dadurch können sie Einfluss auf die [[finanziellen Regelungen|Gesetze und Steuern]] und das [[Strafgesetz|Gesetze und Steuern]] nehmen.
 * **Notar:** Führt die Loswahl bei Pattsituationen in Kabinettswahlen durch. Kann Beweise fabrizieren.
-* **Kerkermeister:** Verwaltet das Stadtgefängnis (und damit die Haftbedingungen eingekerkerter Straftäter) und kann, wenn während eines Gerichtsprozesses eine Kooperationserzwingung notwendig wird, die angewendeten Foltermethoden auswählen oder sogar eine Anwendung nur vortäuschen.
+* **Kerkermeister:** Verwaltet das Stadtgefängnis (und damit die Haftbedingungen eingekerkerter Straftäter) und kann, wenn während eines Gerichtsprozesses eine Kooperationserzwingung notwendig wird, die angewendeten Foltermethoden auswählen oder sogar eine Anwendung nur vortäuschen. Ab und an bekommt er Informationen über die Straftaten anderer Spieler
 
 ### Stufe V
 > Kämmerer, Richter
