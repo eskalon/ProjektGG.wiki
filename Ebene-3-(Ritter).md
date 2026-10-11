@@ -9,4 +9,4 @@ Die Ämter der Stufe 7 und 8 sind Teil des Endgames und damit schwieriger zu err
 ### Stufe VII
 > Kanzler
 
-* **Kanzler:** Strafrechtliche Immunität; bekommt Leibwache; kann (kleineres) Bauwerk an Stadt stiften; setzt fest, ob ein [[Kirchenzehnt|Gesetze und Steuern]] erhoben wird sowie dessen Höhe; den Kanzler treffen im Falle einer Machtübernahme die härtesten Folgen, d.h. i.d.R. die längste Gefängnisstrafe.
+* **Kanzler:** Strafrechtliche Immunität; bekommt Leibwache; kann verlangen, dass die Stadt ein Gesetz ändert; setzt fest, ob ein [[Kirchenzehnt|Gesetze und Steuern]] erhoben wird sowie dessen Höhe; den Kanzler treffen im Falle einer Machtübernahme die härtesten Folgen, d.h. i.d.R. die längste Gefängnisstrafe.
