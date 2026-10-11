@@ -1,3 +1,5 @@
-Auf Seiten der Kirche gibt es pro Konfession einen Kardinal. Dieser belohnt hinreichend fromme (und gut betuchte) Bürger für ihren "Einsatz für den Glauben". Möglich sind etwa die in­qui­si­to­rische Untersuchung einer unliebsamen Person, deren Exkommunikation oder gar die Heiligsprechung seiner selbst. Außerdem kann der Kardinal ein Wunder bewirken.
+Auf Seiten der Kirche gibt es pro Konfession einen Kardinal. Dieser belohnt hinreichend fromme (und gut betuchte) Bürger für ihren "Einsatz für den Glauben". Möglich ist etwa die Exkommunikation einer unliebsamen Person oder gar die Heiligsprechung seiner selbst. Außerdem kann der Kardinal ein Wunder bewirken.
 
 Die Religion des Landesherren bestimmt des Weiteren die Landesreligion -> die Meinungen der Vertreter dieser Religion zu [[Nekromantie, Büchern und Tränken|Gesetze und Steuern]] sind dann ausschlaggebend. Diese Meinungen können durch Eingaben an den Kardinal u.U. geändert werden.
+
+Unter dem Kardinal gibt es das Kirchenamt des Inquisitors/Hexenjäger, auf das sich jeder Großbürger (und höher) der einschlägigen Konfession bewerben kann. Es kann nicht gleichzeitig mit einem weltlichen Amt ausgeübt werden. Als Inquisitor können andere Personen untersucht vor den weltlichen Gerichten angeklagt und im öffentlichen Ansehen herabgesetzt werden.
