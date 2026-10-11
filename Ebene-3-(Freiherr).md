@@ -14,4 +14,4 @@ Die Ämter der dritten Ebene sind ein Teil des Endgames und damit schwieriger zu
 ### Stufe IX
 > Kanzler
 
-* **Kanzler:** Strafrechtliche Immunität; bekommt Leibwache; kann verlangen, dass die Stadt ein Gesetz ändert; setzt fest, ob ein [[Kirchenzehnt|Gesetze und Steuern]] erhoben wird sowie dessen Höhe; kann den Landesherren ersuchen jemandem den Freiherren-Titel abzuerkennen; den Kanzler treffen im Falle einer Machtübernahme die härtesten Folgen, d.h. i.d.R. die längste Gefängnisstrafe.
+* **Kanzler:** Strafrechtliche Immunität; bekommt Leibwache; kann verlangen, dass die Stadt ein Gesetz ändert; setzt fest, ob ein [[Kirchenzehnt|Gesetze und Steuern]] erhoben wird sowie dessen Höhe; kann den Landesherren ersuchen jemandem seinen Adeltstitel abzuerkennen (dann einige Jahre gesperrt, insb. relevant für Ritter, der automatisch verliehen wird); den Kanzler treffen im Falle einer Machtübernahme die härtesten Folgen, d.h. i.d.R. die längste Gefängnisstrafe.
