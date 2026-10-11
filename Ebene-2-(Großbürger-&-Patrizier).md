@@ -2,8 +2,8 @@
 > Stadträte, Notar, Kerkermeister
 
 * **Stadtrat:** Die Stadträte sind, wie der Name schon sagt, Teil des Stadtrats und damit an den legislativen Prozessen der Stadt maßgeblich mit beteiligt. Dadurch können sie Einfluss auf die [[finanziellen Regelungen|Gesetze und Steuern]] und das [[Strafgesetz|Gesetze und Steuern]] nehmen.
-* **Notar:** Führt die Loswahl bei Pattsituationen in Kabinettswahlen durch.
-* **Kerkermeister:** Verwaltet das Stadtgefängnis (und damit die Haftbedingungen eingekerkerter Straftäter) und kann, wenn während eines Gerichtsprozesses eine Kooperationserzwingung notwendig wird, die angewendeten Foltermethoden auswählen.
+* **Notar:** Führt die Loswahl bei Pattsituationen in Kabinettswahlen durch. Kann Beweise fabrizieren.
+* **Kerkermeister:** Verwaltet das Stadtgefängnis (und damit die Haftbedingungen eingekerkerter Straftäter) und kann, wenn während eines Gerichtsprozesses eine Kooperationserzwingung notwendig wird, die angewendeten Foltermethoden auswählen oder sogar eine Anwendung nur vortäuschen.
 
 ### Stufe V
 > Kämmerer, Richter
@@ -14,5 +14,5 @@
 ### Stufe VI
 > Bürgermeister, Vorsitzender Richter
 
-* **Bürgermeister:** Der Bürgermeister ist der höchste Vertreter der Stadt. Als Teil des Stadtrates ist er selbstverständlich ebenfalls an den [[legislativen Prozessen der Stadt|Gesetze und Steuern]] beteiligt. Er verleiht zudem den Stadtschlüssel und kann die öffentliche Meinung über andere Personen beeinflussen.
-* **Vorsitzender Richter:** Der Vorsitzende Richter ist der höchste Vertreter der Judikativen. Er hat eine Amtszeit von vier Jahren, d.h. sein Amt wird nach dieser Zeit automatisch neu ausgeschrieben. Zuvor kann er nicht abgesetzt werden. Er stimmt zusammen mit den anderen Richtern über das Schicksal der Angeklagten ab und ist alleine dafür zuständig, das verhängte [[Strafmaß|Straftaten]] festzulegen.
+* **Bürgermeister:** Der Bürgermeister ist der höchste Vertreter der Stadt. Er besitzt strafrechtliche Immunität während seiner Amtszeit. Als Teil des Stadtrates ist er selbstverständlich ebenfalls an den [[legislativen Prozessen der Stadt|Gesetze und Steuern]] beteiligt. Er verleiht zudem den Stadtschlüssel und kann die öffentliche Meinung über andere Personen beeinflussen. Außerdem kann er kleinere Gebäude bauen lassen (Brunnen, Statue, Wachposten).
+* **Vorsitzender Richter:** Der Vorsitzende Richter ist der höchste Vertreter der Judikativen. Er besitzt strafrechtliche Immunität während seiner Amtszeit und hat eine Amtszeit von vier Jahren, d.h. sein Amt wird nach dieser Zeit automatisch neu ausgeschrieben. Zuvor kann er nicht abgesetzt werden. Er stimmt zusammen mit den anderen Richtern über das Schicksal der Angeklagten ab und ist alleine dafür zuständig, das verhängte [[Strafmaß|Straftaten]] festzulegen.
