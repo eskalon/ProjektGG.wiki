@@ -2,16 +2,6 @@
 * **[[Home]]**
 * **Umsetzung**
    * [[Code Style]]
-   * [[Einstieg in den Source Code]]
-   * [[Entity Handling]]
-   * [[EventBus]]
-   * [[GameSession]]
-   * [[Game Processing]]
-   * [[Input-Events]]
-   * [[Netzwerkarchitektur]]
-   * [[Projekt einrichten]]
-   * [[Screens]]
-   * [[Technik dahinter]]
 * **Features**
    * [[Aktionsmöglichkeiten]]
    * [[Amtsübersicht]]
