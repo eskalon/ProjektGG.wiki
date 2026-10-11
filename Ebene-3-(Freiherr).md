@@ -3,13 +3,13 @@ Die Ämter der dritten Ebene sind ein Teil des Endgames und damit schwieriger zu
 ### Stufe VII
 > Geheimrat,  Justizrat
 
-* **Geheimrat:** bekommt Leibwache; bekommt einen eigenen Spitzel, den er nach seinem Belieben einsetzen kann; kann Unmut zwischen zwei Personen stiften; kann eine Person verprügeln lassen; kann gegen ihn eingesetzte Spitzel "umdrehen"; eigene Spitzel sind effektiver
-* **Justizrat:** bekommt Leibwache; kann die Todesstrafe sowie die Folter im ganzen Land erlauben; außerdem kann er dem Landesherren vorschlagen eine verhängte Haftstrafe zu verkürzen; er kann zudem den Landesherren ersuchen jemanden zu verbannen
+* **Geheimrat:** bekommt Leibwache; bekommt einen eigenen Spitzel, den er nach seinem Belieben einsetzen kann; kann Unmut zwischen zwei Personen stiften; kann eine Person verprügeln lassen; kann gegen ihn eingesetzte Spitzel "umdrehen"; eigene Spitzel sind effektiver; kann vergünstigt Intrigen-Fähigkeit trainieren
+* **Justizrat:** bekommt Leibwache; kann die Todesstrafe sowie die Folter im ganzen Land erlauben; außerdem kann er dem Landesherren vorschlagen eine verhängte Haftstrafe zu verkürzen; er kann zudem den Landesherren ersuchen jemanden zu verbannen; kann vergünstigt Rhetorik-Fähigkeit trainieren
 
 ### Stufe VII
 > Hofmarschall
 
-* **Hofmarschall:** bekommt Leibwache; kann eine vorläufige Verhaftung anordnen
+* **Hofmarschall:** bekommt Leibwache; kann eine vorläufige Verhaftung anordnen; kann vergünstigt Kampf-Fähigkeit trainieren
 
 ### Stufe IX
 > Kanzler
