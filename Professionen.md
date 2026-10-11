@@ -24,7 +24,7 @@ Diese Berufe können erst als zweite Profession, also nach (Fast-)Vollendung des
 * **Händler:** Kauft und verkauft verschiedenste Güter inner- und außerhalb der Stadt
 * **Hotelier**
 * **Medicus**
-* **Priester:** Neben Gottesdiensten und Ablassbriefen verdient der Priester sein Geld durch Weihwasser, Kerzen, etc.
+* **Laienprediger/Diakon/Vikar/Priester/Dekan/Weihbischof:** Neben Gottesdiensten und Ablassbriefen verdient der Priester sein Geld durch Weihwasser, Kerzen, etc.
 * **Wegelagerer:** Überfällt Transporte (außerhalb der Stadt) und agiert damit als Gegenspieler des Händlers; kann außerdem äußerst riskante Entführungen vornehmen; kann Schutzgeld (v.a. von Händlern) erpressen
 
 ### Ressourcen
