@@ -3,7 +3,7 @@ Die Ämter der dritten Ebene sind ein Teil des Endgames und damit schwieriger zu
 ### Stufe VII
 > Geheimrat,  Justizrat
 
-* **Geheimrat:** bekommt Leibwache; bekommt einen eigenen Spitzel, den er nach seinem Belieben einsetzen kann; kann Unmut zwischen zwei Personen stiften; kann eine Person verprügeln lassen; kann gegen ihn eingesetzte Spitzel "umdrehen"
+* **Geheimrat:** bekommt Leibwache; bekommt einen eigenen Spitzel, den er nach seinem Belieben einsetzen kann; kann Unmut zwischen zwei Personen stiften; kann eine Person verprügeln lassen; kann gegen ihn eingesetzte Spitzel "umdrehen"; eigene Spitzel sind effektiver
 * **Justizrat:** bekommt Leibwache; kann die Todesstrafe sowie die Folter im ganzen Land erlauben; außerdem kann er dem Landesherren vorschlagen eine verhängte Haftstrafe zu verkürzen; er kann zudem den Landesherren ersuchen jemanden zu verbannen
 
 ### Stufe VII
@@ -14,4 +14,4 @@ Die Ämter der dritten Ebene sind ein Teil des Endgames und damit schwieriger zu
 ### Stufe IX
 > Kanzler
 
-* **Kanzler:** Strafrechtliche Immunität; bekommt Leibwache; kann verlangen, dass die Stadt ein Gesetz ändert; setzt fest, ob ein [[Kirchenzehnt|Gesetze und Steuern]] erhoben wird sowie dessen Höhe; kann den Landesherren ersuchen jemandem seinen Adeltstitel abzuerkennen (dann einige Jahre gesperrt, insb. relevant für Ritter, der automatisch verliehen wird); den Kanzler treffen im Falle einer Machtübernahme die härtesten Folgen, d.h. i.d.R. die längste Gefängnisstrafe.
+* **Kanzler:** Strafrechtliche Immunität; bekommt zwei Leibwächter; kann verlangen, dass die Stadt ein Gesetz ändert; setzt fest, ob ein [[Kirchenzehnt|Gesetze und Steuern]] erhoben wird sowie dessen Höhe; kann den Landesherren ersuchen jemandem seinen Adeltstitel abzuerkennen (dann einige Jahre gesperrt, insb. relevant für Ritter, der automatisch verliehen wird); den Kanzler treffen im Falle einer Machtübernahme die härtesten Folgen, d.h. i.d.R. die längste Gefängnisstrafe.
