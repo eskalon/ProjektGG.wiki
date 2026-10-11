@@ -13,6 +13,7 @@ In die Ämterlaufbahn einzusteigen macht neben der vielfältigen Berufswelt den 
 
 **Besonderheiten:**
 * Die drei Stadträte (grün gestrichelt) werden von Bürgermeister und Kämmerer zusammen gewählt.
+* Der Bürgermeister wird von allen Bürger zusammen in verdeckter Wahl gewählt.
 * Das Amt des Landesherren kann nicht erreicht werden.
 * Auf Landesebene werden Absetzungsanträge allein vom Landesherren entschieden.
 * Der Vorsitzende Richter hat eine Amtszeit von vier Jahren. D.h. nach dieser Zeitspanne verliert er das Amt automatisch und es wird neu ausgeschrieben. Der bisherige Amtsinhaber kann sich aber erneut bewerben. Eine vorzeitige Abwahl ist nicht möglich.
