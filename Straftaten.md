@@ -15,7 +15,9 @@ Es gibt die folgenden Straftatbestände:
 * Bestechung
 * Unterschlagung (= Vergehen an der Stadtkasse)
 * Illegales Glücksspiel
-* Häresie (Ketzerei), Hexerei
 * Betrug durch die Verwendung gefälschter Gewichte (am Markt) oder Papiere (= gefälschter Status)
 
-Als Strafen kommen Hiebe (-Gesundheit), Geldstrafe (Reparation an Geschädigten sowie Strafzahlung an Stadt), Verlust des Bürgerrechts (nur für Bürger, Großbürger & Patrizier relevant), Kerker sowie Todesstrafe (sofern im Land erlaubt) in Betracht. Das Strafmaß wird vom [[vorsitzenden Richter|Ebene 2 (Patrizier)]] innerhalb eines gewissen Rahmens festgelegt. Die Todesstrafe kann (sofern sie im Land nicht verboten ist), nur bei einem einstimmigem Schuldspruch und den höchsten Verbrechen (Entführung, Mord) verhängt werden.
+**Gegen die kirchliche Ordnung:**
+* Häresie (Ketzerei), Hexerei
+
+Als Strafen kommen Hiebe (-Gesundheit), Geldstrafe (Reparation an Geschädigten sowie Strafzahlung an Stadt), Verlust des Bürgerrechts (nur für Bürger, Großbürger & Patrizier relevant), Kerker sowie Todesstrafe (sofern im Land erlaubt) in Betracht. Das Strafmaß wird vom [[vorsitzenden Richter|Ebene 2 (Großbürger & Patrizier)]] innerhalb eines gewissen Rahmens festgelegt. Die Todesstrafe kann (sofern sie im Land nicht verboten ist), nur bei einem einstimmigem Schuldspruch und den höchsten Verbrechen (Entführung, Mord) verhängt werden.
