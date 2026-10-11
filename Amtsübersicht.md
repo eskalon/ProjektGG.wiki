@@ -22,5 +22,5 @@ In die Ämterlaufbahn einzusteigen macht neben der vielfältigen Berufswelt den 
 ### Weiterführende Links
 Zu den Ämtern für...
 * [[Bürger (Ebene 1)|Ebene 1 (Bürger)]]
-* [[Patrizier (Ebene 2)|Ebene 2 (Patrizier)]]
-* [[Ritter (Ebene 3)|Ebene 3 (Ritter)]]
+* [[Großbürger & Patrizier (Ebene 2)|Ebene 2 (Großbürger & Patrizier)]]
+* [[Freiherr (Ebene 3)|Ebene 3 (Freiherr)]]
